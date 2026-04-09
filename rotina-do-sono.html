@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rotina do Sono – eBook Sono do Bebê | Colo de Mae</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream:'#FFF0F6', blush:'#FF85C2', rose:'#E8197D', sage:'#00C4A7', brown:'#7B2FBE', offwhite:'#FFFAFC', dark:'#1A0A2E',
+            navy:'#0F1C3F', midnight:'#070E22', star:'#A8C5FF', moon:'#FFD97D'
+          },
+          fontFamily: { serif:['"Playfair Display"','Georgia','serif'], sans:['Poppins','sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    html{scroll-behavior:smooth}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes shimmer{0%{background-position:-200% center}100%{background-position:200% center}}
+    @keyframes pulseBorder{0%,100%{box-shadow:0 0 0 0 rgba(232,25,125,.5)}50%{box-shadow:0 0 0 14px rgba(232,25,125,0)}}
+    @keyframes twinkle{0%,100%{opacity:.3;transform:scale(.8)}50%{opacity:1;transform:scale(1)}}
+    .animate-fade-up{animation:fadeUp .7s ease both}
+    .delay-100{animation-delay:.1s}.delay-200{animation-delay:.2s}.delay-300{animation-delay:.3s}
+    .gradient-text{background:linear-gradient(135deg,#E8197D 0%,#7B2FBE 55%,#00C4A7 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .sleep-gradient-text{background:linear-gradient(135deg,#A8C5FF 0%,#FFD97D 60%,#FF85C2 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .btn-shimmer{background:linear-gradient(270deg,#E8197D,#7B2FBE,#C4186A,#FF85C2,#E8197D);background-size:400% 400%;animation:shimmer 4s linear infinite}
+    .btn-pulse{animation:pulseBorder 2s ease-in-out infinite}
+    .glass{background:rgba(255,255,255,.55);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.35)}
+    .glass-dark{background:rgba(255,255,255,.08);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.12)}
+    .card-lift{transition:transform .25s ease,box-shadow .25s ease}
+    .card-lift:hover{transform:translateY(-6px);box-shadow:0 20px 48px rgba(58,46,46,.12)}
+    .card-lift-dark:hover{transform:translateY(-6px);box-shadow:0 20px 48px rgba(0,0,0,.4)}
+    details>summary{list-style:none}details>summary::-webkit-details-marker{display:none}
+    .star{width:3px;height:3px;border-radius:50%;background:#A8C5FF;position:absolute;animation:twinkle 2s ease-in-out infinite}
+  </style>
+</head>
+<body class="bg-midnight text-white font-sans antialiased">
+
+<!-- NAVBAR -->
+<header class="sticky top-0 z-50 bg-midnight/90 backdrop-blur-md border-b border-white/10">
+  <nav class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 text-white/50 hover:text-white text-sm font-medium transition-colors">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+      Voltar à loja
+    </a>
+    <a href="#" class="font-serif text-xl font-bold text-white">Colo de <span class="text-blush">Mae</span></a>
+    <a href="#oferta" class="btn-shimmer btn-pulse text-white text-sm font-semibold px-6 py-2.5 rounded-full shadow-lg hover:scale-105 transition-transform">Quero este produto</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="relative min-h-[92vh] flex items-center justify-center overflow-hidden">
+  <div class="absolute inset-0 bg-cover bg-center" style="background-image:url('https://patriciaroberta.com.br/wp-content/uploads/2024/12/bg1.webp')"></div>
+  <div class="absolute inset-0 bg-gradient-to-br from-midnight/85 via-navy/60 to-brown/20"></div>
+  <!-- Decorative stars -->
+  <div class="star" style="top:15%;left:10%;animation-delay:.3s;animation-duration:2.5s"></div>
+  <div class="star" style="top:25%;left:80%;animation-delay:.8s;width:4px;height:4px"></div>
+  <div class="star" style="top:60%;left:5%;animation-delay:1.2s"></div>
+  <div class="star" style="top:10%;left:55%;animation-delay:.5s;animation-duration:3s"></div>
+  <div class="star" style="top:40%;left:90%;animation-delay:1.7s;width:2px;height:2px"></div>
+  <div class="star" style="top:75%;left:70%;animation-delay:.2s"></div>
+  <div class="star" style="top:85%;left:30%;animation-delay:1s;animation-duration:2.8s;width:4px;height:4px"></div>
+  <div class="relative z-10 max-w-5xl mx-auto px-6 py-20 flex flex-col lg:flex-row items-center gap-12">
+    <div class="flex-1 text-center lg:text-left">
+      <span class="inline-block bg-moon/20 text-moon border border-moon/40 text-sm font-semibold px-4 py-1.5 rounded-full mb-6 animate-fade-up">🌙 Sono do Bebê</span>
+      <h1 class="font-serif text-4xl lg:text-5xl font-bold text-white leading-tight mb-6 animate-fade-up delay-100">
+        Descubra o Segredo para Fazer Seu Bebê <span class="sleep-gradient-text">Dormir Rápido e Tranquilo!</span>
+      </h1>
+      <p class="text-white/75 text-lg lg:text-xl mb-8 animate-fade-up delay-200 max-w-xl">
+        Transforme as noites da sua família com técnicas humanizadas e baseadas na ciência. Sem método do choro, sem abandono.
+      </p>
+      <div class="flex flex-wrap gap-3 justify-center lg:justify-start mb-10 animate-fade-up delay-200">
+        <span class="glass-dark text-white text-sm px-4 py-2 rounded-full">✅ Humanizado</span>
+        <span class="glass-dark text-white text-sm px-4 py-2 rounded-full">✅ Baseado em ciência</span>
+        <span class="glass-dark text-white text-sm px-4 py-2 rounded-full">✅ Acesso imediato</span>
+      </div>
+      <a href="#oferta" class="btn-shimmer btn-pulse text-white font-bold px-10 py-4 rounded-2xl shadow-xl hover:scale-105 transition-transform inline-block animate-fade-up delay-300">
+        QUERO O EBOOK DO SONO AGORA 🌙
+      </a>
+    </div>
+    <div class="flex-shrink-0 animate-fade-up delay-200">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/12/MockUp-mochup-com-luz.webp" alt="Rotina do Sono mockup" class="w-72 lg:w-96 drop-shadow-2xl" />
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF STRIP -->
+<section class="bg-navy/80 py-5 border-t border-white/10">
+  <div class="max-w-5xl mx-auto px-6 flex flex-wrap items-center justify-center gap-6 text-sm font-medium text-white">
+    <span class="flex items-center gap-2">⭐ <strong>4.9/5</strong> de avaliação</span>
+    <span class="text-white/30">|</span>
+    <span class="flex items-center gap-2">👶 <strong>+7.000 famílias</strong> transformadas</span>
+    <span class="text-white/30">|</span>
+    <span class="flex items-center gap-2">🌙 Noites <strong>transformadas</strong></span>
+    <span class="text-white/30">|</span>
+    <span class="flex items-center gap-2">✅ <strong>7 dias</strong> de garantia</span>
+  </div>
+</section>
+
+<!-- PAIN POINTS -->
+<section class="py-20 bg-navy">
+  <div class="max-w-3xl mx-auto px-6 text-center">
+    <h2 class="font-serif text-3xl lg:text-4xl font-bold mb-4 text-white">Você se reconhece <span class="sleep-gradient-text">nessas situações?</span></h2>
+    <p class="text-white/60 mb-12 text-lg">Uma noite mal dormida muda tudo — para você e para o bebê.</p>
+    <div class="grid gap-4 text-left">
+      <div class="glass-dark rounded-2xl p-5 flex items-start gap-4 card-lift card-lift-dark">
+        <span class="text-2xl">😴</span>
+        <p class="text-white/80">Acorda várias vezes na madrugada e não consegue mais voltar a dormir direito</p>
+      </div>
+      <div class="glass-dark rounded-2xl p-5 flex items-start gap-4 card-lift card-lift-dark">
+        <span class="text-2xl">🤱</span>
+        <p class="text-white/80">Bebê só dorme no colo, no peito ou balançando — e acorda assim que você tenta deitar</p>
+      </div>
+      <div class="glass-dark rounded-2xl p-5 flex items-start gap-4 card-lift card-lift-dark">
+        <span class="text-2xl">😰</span>
+        <p class="text-white/80">Dorme na cama compartilhada por exaustão (não por escolha) — e não sabe como mudar</p>
+      </div>
+      <div class="glass-dark rounded-2xl p-5 flex items-start gap-4 card-lift card-lift-dark">
+        <span class="text-2xl">⏰</span>
+        <p class="text-white/80">Quando a noite chega, a ansiedade toma conta — "como vai ser hoje?"</p>
+      </div>
+      <div class="glass-dark rounded-2xl p-5 flex items-start gap-4 card-lift card-lift-dark">
+        <span class="text-2xl">🪫</span>
+        <p class="text-white/80">Você não tem mais tempo para você mesma — a exaustão dominou sua vida</p>
+      </div>
+    </div>
+    <p class="mt-10 text-white/50 text-lg">Você e seu bebê merecem <strong class="text-moon">noites de descanso</strong> de verdade.</p>
+  </div>
+</section>
+
+<!-- PRODUCT SECTION -->
+<section class="py-20 bg-midnight">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="text-center mb-14">
+      <h2 class="font-serif text-3xl lg:text-4xl font-bold text-white mb-4">O que você vai <span class="sleep-gradient-text">aprender</span></h2>
+      <p class="text-white/60 text-lg">Técnicas humanizadas para transformar o sono de toda a família</p>
+    </div>
+
+    <!-- Image carousel -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-16">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/12/pexels-rdne-6849529.webp" alt="Bebê dormindo" class="rounded-2xl w-full h-56 object-cover shadow-lg card-lift" />
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/12/pexels-rdne-6849539.webp" alt="Rotina do sono" class="rounded-2xl w-full h-56 object-cover shadow-lg card-lift" />
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/12/pexels-wildlittlethingsphoto-27177505.webp" alt="Mãe e bebê" class="rounded-2xl w-full h-56 object-cover shadow-lg card-lift" />
+    </div>
+
+    <!-- 4 Pillars -->
+    <div class="grid md:grid-cols-2 gap-6 mb-16">
+      <div class="glass-dark rounded-2xl p-6 flex gap-5 card-lift card-lift-dark">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/12/classic-alarm-clock.webp" alt="Técnicas" class="w-20 h-20 flex-shrink-0 rounded-xl object-contain" />
+        <div>
+          <p class="text-moon text-xs font-semibold uppercase tracking-wide mb-2">⏰ Técnicas comprovadas</p>
+          <p class="text-white/75 text-sm">Saiba como ajudar seu bebê a adormecer em minutos sem choros ou stress — de forma gentil e respeitosa.</p>
+        </div>
+      </div>
+      <div class="glass-dark rounded-2xl p-6 flex gap-5 card-lift card-lift-dark">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/12/dreamy-moon-with-stars.webp" alt="Ambiente ideal" class="w-20 h-20 flex-shrink-0 rounded-xl object-contain" />
+        <div>
+          <p class="text-star text-xs font-semibold uppercase tracking-wide mb-2">🌙 Ambiente ideal</p>
+          <p class="text-white/75 text-sm">Descubra como ajustes simples na iluminação, temperatura e sons podem melhorar drasticamente o sono.</p>
+        </div>
+      </div>
+      <div class="glass-dark rounded-2xl p-6 flex gap-5 card-lift card-lift-dark">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/12/Camada-2.webp" alt="Ciência do sono" class="w-20 h-20 flex-shrink-0 rounded-xl object-contain" />
+        <div>
+          <p class="text-blush text-xs font-semibold uppercase tracking-wide mb-2">🧠 Ciência do sono</p>
+          <p class="text-white/75 text-sm">Entenda as necessidades do sono do bebê em cada fase do desenvolvimento e como respeitá-las.</p>
+        </div>
+      </div>
+      <div class="glass-dark rounded-2xl p-6 flex gap-5 card-lift card-lift-dark">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/12/3-1.webp" alt="Rotina saudável" class="w-20 h-20 flex-shrink-0 rounded-xl object-contain" />
+        <div>
+          <p class="text-sage text-xs font-semibold uppercase tracking-wide mb-2">📅 Rotina saudável</p>
+          <p class="text-white/75 text-sm">Transforme o sono de forma natural e humanizada, respeitando o bebê e o ritmo da família.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Why different -->
+    <div class="glass-dark rounded-3xl p-8 text-center">
+      <h3 class="font-serif text-2xl font-bold text-white mb-6">Por que este método é diferente?</h3>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="flex flex-col items-center gap-3">
+          <span class="text-3xl">🔬</span>
+          <p class="font-semibold text-white">Baseado em pesquisas científicas</p>
+          <p class="text-white/55 text-sm">Cada técnica é fundamentada em estudos sobre sono infantil e desenvolvimento neurológico</p>
+        </div>
+        <div class="flex flex-col items-center gap-3">
+          <span class="text-3xl">📋</span>
+          <p class="font-semibold text-white">Simples de aplicar</p>
+          <p class="text-white/55 text-sm">Orientações práticas e diretas — sem jargão técnico, sem complicação</p>
+        </div>
+        <div class="flex flex-col items-center gap-3">
+          <span class="text-3xl">💛</span>
+          <p class="font-semibold text-white">Sem choro, sem abandono</p>
+          <p class="text-white/55 text-sm">Método 100% humanizado que respeita o bebê e fortalece o vínculo familiar</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="py-20 bg-navy">
+  <div class="max-w-5xl mx-auto px-6">
+    <h2 class="font-serif text-3xl lg:text-4xl font-bold text-center mb-14 text-white">Famílias que <span class="sleep-gradient-text">dormem bem</span> hoje</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="glass-dark rounded-2xl p-7 card-lift card-lift-dark">
+        <div class="flex gap-1 mb-4">
+          <span class="text-moon">★★★★★</span>
+        </div>
+        <p class="text-white/70 italic mb-6">"Finalmente, meu filho dorme bem e eu consigo descansar. Este eBook mudou nossa vida completamente! Não acreditava que pudesse ser tão simples."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-blush/20 flex items-center justify-center text-blush font-bold">M</div>
+          <div>
+            <p class="font-semibold text-sm text-white">Mariana</p>
+            <p class="text-white/40 text-xs">Mãe do Enzo, 8 meses</p>
+          </div>
+        </div>
+      </div>
+      <div class="glass-dark rounded-2xl p-7 card-lift card-lift-dark">
+        <div class="flex gap-1 mb-4">
+          <span class="text-moon">★★★★★</span>
+        </div>
+        <p class="text-white/70 italic mb-6">"Eu achava impossível melhorar o sono de gêmeos, mas as técnicas realmente funcionam! Em 2 semanas ambos dormem 5 horas seguidas."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-star/20 flex items-center justify-center text-star font-bold">G</div>
+          <div>
+            <p class="font-semibold text-sm text-white">Gabriela</p>
+            <p class="text-white/40 text-xs">Mãe de gêmeos, 1 ano</p>
+          </div>
+        </div>
+      </div>
+      <div class="glass-dark rounded-2xl p-7 card-lift card-lift-dark">
+        <div class="flex gap-1 mb-4">
+          <span class="text-moon">★★★★★</span>
+        </div>
+        <p class="text-white/70 italic mb-6">"A massagem e as dicas de rotina foram um divisor de águas aqui em casa. Minha filha dorme sozinha agora e acorda feliz toda manhã."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-sage/20 flex items-center justify-center text-sage font-bold">C</div>
+          <div>
+            <p class="font-semibold text-sm text-white">Clara</p>
+            <p class="text-white/40 text-xs">Mãe da Lua, 14 meses</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BONUSES -->
+<section class="py-20 bg-midnight">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="text-center mb-14">
+      <span class="inline-block bg-rose/20 text-rose border border-rose/30 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">🎁 Bônus Exclusivos</span>
+      <h2 class="font-serif text-3xl lg:text-4xl font-bold text-white">Você ainda ganha <span class="text-blush">3 bônus</span> especiais</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="glass-dark rounded-2xl p-6 flex flex-col items-center text-center gap-4 card-lift card-lift-dark">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/12/Camada-0999.webp" alt="Bonus 1" class="w-32 h-32 rounded-xl object-contain" />
+        <div>
+          <p class="text-blush text-xs font-semibold uppercase tracking-wide mb-2">Bônus #1</p>
+          <h3 class="font-semibold text-lg text-white leading-tight mb-2">Checklist do Ambiente Perfeito para o Sono</h3>
+          <p class="text-white/55 text-sm">Ajuste cada detalhe do quarto para um descanso mais tranquilo e profundo</p>
+          <p class="text-sage font-semibold text-sm mt-3">GRÁTIS</p>
+        </div>
+      </div>
+      <div class="glass-dark rounded-2xl p-6 flex flex-col items-center text-center gap-4 card-lift card-lift-dark">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/12/dreamy-moon-with-stars-499.webp" alt="Bonus 2" class="w-32 h-32 rounded-xl object-contain" />
+        <div>
+          <p class="text-blush text-xs font-semibold uppercase tracking-wide mb-2">Bônus #2</p>
+          <h3 class="font-semibold text-lg text-white leading-tight mb-2">Guia de Técnicas de Relaxamento</h3>
+          <p class="text-white/55 text-sm">Massagens, músicas e métodos comprovados que ajudam o bebê a relaxar</p>
+          <p class="text-sage font-semibold text-sm mt-3">GRÁTIS</p>
+        </div>
+      </div>
+      <div class="glass-dark rounded-2xl p-6 flex flex-col items-center text-center gap-4 card-lift card-lift-dark">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/12/rb_2767999.webp" alt="Bonus 3" class="w-32 h-32 rounded-xl object-contain" />
+        <div>
+          <p class="text-blush text-xs font-semibold uppercase tracking-wide mb-2">Bônus #3</p>
+          <h3 class="font-semibold text-lg text-white leading-tight mb-2">Planejador de Rotina Personalizado</h3>
+          <p class="text-white/55 text-sm">Organize os horários do bebê de forma prática e adaptável à sua rotina</p>
+          <p class="text-sage font-semibold text-sm mt-3">GRÁTIS</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section id="oferta" class="py-20 bg-navy">
+  <div class="max-w-4xl mx-auto px-6">
+    <div class="text-center mb-12">
+      <span class="inline-block bg-rose/20 text-rose border border-rose/30 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">🌙 Oferta Especial</span>
+      <h2 class="font-serif text-3xl lg:text-4xl font-bold text-white mb-4">Comece a transformar as noites <span class="sleep-gradient-text">da sua família hoje</span></h2>
+    </div>
+    <div class="bg-midnight rounded-3xl shadow-2xl overflow-hidden border border-white/10">
+      <div class="flex flex-col lg:flex-row">
+        <div class="lg:w-1/2 p-8 flex items-center justify-center bg-gradient-to-br from-navy to-midnight">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/12/MockUp-geral.webp" alt="Rotina do Sono mockup geral" class="w-full max-w-xs" />
+        </div>
+        <div class="lg:w-1/2 p-8 flex flex-col justify-center">
+          <h3 class="font-serif text-2xl font-bold text-white mb-2">eBook Rotina do Sono</h3>
+          <p class="text-white/55 mb-6">Método humanizado completo + 3 bônus exclusivos</p>
+          <div class="mb-6">
+            <p class="text-white/40 text-sm mb-2">Parcelado em</p>
+            <p class="text-white/40 text-lg">12x de <strong class="text-star text-2xl">R$9,70</strong></p>
+            <p class="text-white/40 text-sm mt-2">ou à vista por</p>
+            <p class="text-blush text-4xl font-bold">R$97</p>
+            <p class="text-sage text-sm font-medium mt-1">Acesso imediato após o pagamento</p>
+          </div>
+          <div class="flex flex-col gap-2 mb-6">
+            <div class="flex items-center gap-2 text-sm text-white/55">
+              <svg class="w-4 h-4 text-sage flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              eBook completo com método humanizado
+            </div>
+            <div class="flex items-center gap-2 text-sm text-white/55">
+              <svg class="w-4 h-4 text-sage flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              3 bônus incluídos gratuitamente
+            </div>
+            <div class="flex items-center gap-2 text-sm text-white/55">
+              <svg class="w-4 h-4 text-sage flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Acesso imediato · 100% digital
+            </div>
+            <div class="flex items-center gap-2 text-sm text-white/55">
+              <svg class="w-4 h-4 text-sage flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Garantia de 7 dias sem questionamentos
+            </div>
+          </div>
+          <a href="#" class="btn-shimmer btn-pulse text-white font-bold px-10 py-4 rounded-2xl shadow-xl hover:scale-105 transition-transform inline-block text-center text-lg">
+            QUERO O EBOOK DO SONO AGORA 🌙
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- GUARANTEE -->
+    <div class="mt-12 bg-midnight/80 rounded-2xl p-8 border border-sage/20 flex flex-col md:flex-row items-center gap-8 text-center md:text-left">
+      <div class="text-6xl flex-shrink-0">🛡️</div>
+      <div>
+        <h3 class="font-serif text-2xl font-bold text-white mb-3">Garantia de 7 dias</h3>
+        <p class="text-white/60">Se seu bebê não apresentar melhora no sono nos primeiros 7 dias de aplicação, devolvemos 100% do valor pago. Sem perguntas, sem burocracia. Nós confiamos totalmente no resultado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-20 bg-midnight">
+  <div class="max-w-2xl mx-auto px-6">
+    <h2 class="font-serif text-3xl font-bold text-center mb-12 text-white">Dúvidas <span class="sleep-gradient-text">frequentes</span></h2>
+    <div class="space-y-4">
+      <details class="glass-dark rounded-2xl p-6 group card-lift card-lift-dark">
+        <summary class="flex items-center justify-between cursor-pointer font-semibold text-white">
+          Serve para qual idade de bebê?
+          <svg class="w-5 h-5 text-blush transition-transform group-open:rotate-45 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <p class="text-white/60 mt-4">Do recém-nascido até os 3 anos. O eBook tem seções específicas para cada faixa etária, respeitando as necessidades de sono de cada fase do desenvolvimento.</p>
+      </details>
+      <details class="glass-dark rounded-2xl p-6 group card-lift card-lift-dark">
+        <summary class="flex items-center justify-between cursor-pointer font-semibold text-white">
+          É método do choro?
+          <svg class="w-5 h-5 text-blush transition-transform group-open:rotate-45 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <p class="text-white/60 mt-4">Não! 100% humanizado, sem abandono e sem deixar o bebê chorar sozinho. Todas as técnicas respeitam o vínculo entre mãe e bebê e priorizam a segurança emocional da criança.</p>
+      </details>
+      <details class="glass-dark rounded-2xl p-6 group card-lift card-lift-dark">
+        <summary class="flex items-center justify-between cursor-pointer font-semibold text-white">
+          E se eu não tiver rotina nenhuma?
+          <svg class="w-5 h-5 text-blush transition-transform group-open:rotate-45 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <p class="text-white/60 mt-4">Perfeito! O guia foi criado justamente para recomeçar do zero. Você receberá um passo a passo completo para construir uma rotina do zero, de forma gradual e adaptada à sua realidade.</p>
+      </details>
+      <details class="glass-dark rounded-2xl p-6 group card-lift card-lift-dark">
+        <summary class="flex items-center justify-between cursor-pointer font-semibold text-white">
+          Quando vejo os primeiros resultados?
+          <svg class="w-5 h-5 text-blush transition-transform group-open:rotate-45 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <p class="text-white/60 mt-4">Muitas mães relatam melhora significativa já na primeira semana de aplicação. Os resultados variam de acordo com a consistência na aplicação das técnicas e a idade do bebê.</p>
+      </details>
+      <details class="glass-dark rounded-2xl p-6 group card-lift card-lift-dark">
+        <summary class="flex items-center justify-between cursor-pointer font-semibold text-white">
+          Vale a pena para gêmeos?
+          <svg class="w-5 h-5 text-blush transition-transform group-open:rotate-45 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <p class="text-white/60 mt-4">Sim! O eBook inclui estratégias específicas para múltiplos — sincronização de rotinas e técnicas adaptadas para quando você precisa dormir mais de um bebê ao mesmo tempo.</p>
+      </details>
+    </div>
+
+    <!-- Final CTA -->
+    <div class="text-center mt-14">
+      <a href="#oferta" class="btn-shimmer btn-pulse text-white font-bold px-10 py-4 rounded-2xl shadow-xl hover:scale-105 transition-transform inline-block text-lg">
+        QUERO O EBOOK DO SONO AGORA 🌙
+      </a>
+      <p class="text-white/30 text-sm mt-4">12x de R$9,70 ou R$97 à vista · Acesso imediato · Garantia de 7 dias</p>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-dark text-white/50 text-center py-10 text-sm border-t border-white/10"><p>© 2025 Colo de Mae. Todos os direitos reservados.</p></footer>
+
+</body>
+</html>

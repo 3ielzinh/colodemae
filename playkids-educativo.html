@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlayKids Educativo – Jogos Educativos no Celular | Colo de Mae</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { cream:'#FFF0F6', blush:'#FF85C2', rose:'#E8197D', sage:'#00C4A7', brown:'#7B2FBE', offwhite:'#FFFAFC', dark:'#1A0A2E' },
+        fontFamily: { serif:['"Playfair Display"','Georgia','serif'], sans:['Poppins','sans-serif'] }
+      }}
+    }
+  </script>
+  <style>
+    html{scroll-behavior:smooth}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes shimmer{0%{background-position:-200% center}100%{background-position:200% center}}
+    @keyframes pulseBorder{0%,100%{box-shadow:0 0 0 0 rgba(232,25,125,.5)}50%{box-shadow:0 0 0 14px rgba(232,25,125,0)}}
+    .animate-fade-up{animation:fadeUp .7s ease both}
+    .delay-200{animation-delay:.2s}
+    .gradient-text{background:linear-gradient(135deg,#E8197D 0%,#7B2FBE 55%,#00C4A7 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .btn-shimmer{background:linear-gradient(270deg,#E8197D,#7B2FBE,#C4186A,#FF85C2,#E8197D);background-size:400% 400%;animation:shimmer 4s linear infinite}
+    .btn-pulse{animation:pulseBorder 2s ease-in-out infinite}
+    .card-lift{transition:transform .25s ease,box-shadow .25s ease}
+    .card-lift:hover{transform:translateY(-6px);box-shadow:0 20px 48px rgba(58,46,46,.12)}
+    details>summary{list-style:none}details>summary::-webkit-details-marker{display:none}
+  </style>
+</head>
+<body class="bg-offwhite text-dark font-sans antialiased">
+<header class="sticky top-0 z-50 bg-offwhite/90 backdrop-blur-md border-b border-blush">
+  <nav class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 text-brown/70 hover:text-brown text-sm font-medium">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+      Voltar à loja
+    </a>
+    <span class="font-serif text-xl font-bold text-brown">Colo de <span class="text-rose">Mae</span></span>
+    <a href="#oferta" class="btn-shimmer btn-pulse text-white text-sm font-semibold px-6 py-2.5 rounded-full shadow-lg hover:scale-105 transition-transform">Quero agora</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="relative bg-gradient-to-br from-violet-600 via-purple-700 to-indigo-800 text-white overflow-hidden">
+  <div class="absolute inset-0 opacity-10" style="background-image:radial-gradient(circle at 20% 80%,rgba(255,255,255,0.4) 0%,transparent 50%),radial-gradient(circle at 80% 20%,rgba(255,255,255,0.3) 0%,transparent 50%);"></div>
+  <div class="relative max-w-5xl mx-auto px-6 py-20 flex flex-col lg:flex-row items-center gap-12">
+    <div class="flex-1 text-center lg:text-left animate-fade-up">
+      <span class="inline-block bg-white/20 backdrop-blur-sm text-white text-sm font-semibold px-4 py-1.5 rounded-full mb-6">🎮 Educativo</span>
+      <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-6">
+        Jogos Educativos que Fazem Seus Filhos Aprenderem sem Perceber — e <span class="text-yellow-300">Pedem para Jogar Mais!</span>
+      </h1>
+      <p class="text-lg text-purple-100 mb-8 max-w-xl mx-auto lg:mx-0">
+        Sem compras dentro do app, sem conteúdo inapropriado. Aprendizado real em 10 minutos por dia no celular.
+      </p>
+      <div class="flex flex-wrap gap-3 justify-center lg:justify-start mb-10">
+        <span class="bg-white/15 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-medium">✅ Android e iPhone</span>
+        <span class="bg-white/15 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-medium">✅ Acesso vitalício</span>
+        <span class="bg-white/15 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-medium">✅ Sem compras in-app</span>
+      </div>
+      <a href="#oferta" class="btn-shimmer btn-pulse inline-block text-white font-bold text-lg px-10 py-4 rounded-full shadow-xl hover:scale-105 transition-transform">
+        QUERO OS JOGOS EDUCATIVOS AGORA 🎮
+      </a>
+    </div>
+    <div class="flex-1 flex justify-center animate-fade-up delay-200">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/Mockup-principal-2.webp" alt="PlayKids Educativo Mockup" class="w-full max-w-md drop-shadow-2xl" />
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF STRIP -->
+<section class="bg-gradient-to-r from-rose via-brown to-sage py-5">
+  <div class="max-w-5xl mx-auto px-6 flex flex-wrap justify-center gap-6 text-white font-semibold text-sm sm:text-base">
+    <span>⭐ 4.9/5</span>
+    <span class="opacity-40">|</span>
+    <span>👧 +5.000 crianças</span>
+    <span class="opacity-40">|</span>
+    <span>🎮 Jogos educativos</span>
+    <span class="opacity-40">|</span>
+    <span>✅ 7 dias de garantia</span>
+  </div>
+</section>
+
+<!-- PAIN POINTS -->
+<section class="bg-cream py-20">
+  <div class="max-w-4xl mx-auto px-6">
+    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-center text-dark mb-4">
+      O problema com os jogos normais:
+    </h2>
+    <p class="text-center text-dark/60 mb-12">Você já passou por algumas dessas situações?</p>
+    <div class="grid sm:grid-cols-2 gap-6">
+      <div class="bg-white rounded-2xl p-6 shadow-sm card-lift flex items-start gap-4">
+        <span class="text-3xl">📱</span>
+        <p class="text-dark/80 font-medium">Filho passa horas no celular sem aprender absolutamente nada</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm card-lift flex items-start gap-4">
+        <span class="text-3xl">💸</span>
+        <p class="text-dark/80 font-medium">Jogos fazem compras dentro do app sem você perceber</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm card-lift flex items-start gap-4">
+        <span class="text-3xl">😱</span>
+        <p class="text-dark/80 font-medium">Conteúdo inapropriado para a idade aparece sem aviso</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm card-lift flex items-start gap-4">
+        <span class="text-3xl">😤</span>
+        <p class="text-dark/80 font-medium">Quando você pede para parar, vira uma guerra</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT / SOLUTION -->
+<section class="bg-white py-20">
+  <div class="max-w-5xl mx-auto px-6">
+    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-center mb-4">
+      <span class="gradient-text">Jogos Que Ensinam de Verdade</span>
+    </h2>
+    <p class="text-center text-dark/60 mb-14">Aprendizado real, diversão garantida — sem os riscos dos jogos comuns</p>
+
+    <div class="grid sm:grid-cols-3 gap-6 mb-14">
+      <div class="rounded-2xl overflow-hidden shadow-md card-lift">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/Galaxy-Tab-S7-1.webp" alt="PlayKids Educativo Jogo 1" class="w-full object-cover" />
+      </div>
+      <div class="rounded-2xl overflow-hidden shadow-md card-lift">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/iPad-PRO-11-3.webp" alt="PlayKids Educativo Jogo 2" class="w-full object-cover" />
+      </div>
+      <div class="rounded-2xl overflow-hidden shadow-md card-lift">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/Galaxy-Tab-S7-.webp" alt="PlayKids Educativo Jogo 3" class="w-full object-cover" />
+      </div>
+    </div>
+
+    <div class="flex justify-center mb-14">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/Mockup-2.webp" alt="PlayKids Educativo em dispositivos" class="w-full max-w-2xl rounded-2xl shadow-lg" />
+    </div>
+
+    <div class="bg-cream rounded-2xl p-8">
+      <h3 class="font-serif text-2xl font-bold text-center mb-6">Por que os pais adoram o PlayKids Educativo</h3>
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="flex items-center gap-3"><span class="text-rose font-bold text-xl">✅</span><span class="font-medium">Não ocupam espaço no celular</span></div>
+        <div class="flex items-center gap-3"><span class="text-rose font-bold text-xl">✅</span><span class="font-medium">Funcionam em qualquer Android/iPhone</span></div>
+        <div class="flex items-center gap-3"><span class="text-rose font-bold text-xl">✅</span><span class="font-medium">Sem compras dentro do app</span></div>
+        <div class="flex items-center gap-3"><span class="text-rose font-bold text-xl">✅</span><span class="font-medium">Aprendizado garantido</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="bg-cream py-20">
+  <div class="max-w-5xl mx-auto px-6">
+    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-center mb-4">O que as mães estão dizendo</h2>
+    <p class="text-center text-dark/60 mb-12">Mais de 5.000 crianças já estão aprendendo e se divertindo</p>
+    <div class="grid sm:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl p-7 shadow-sm card-lift">
+        <div class="flex mb-3">
+          <span class="text-yellow-400 text-lg">★★★★★</span>
+        </div>
+        <p class="text-dark/80 italic mb-5">"Ela aprendeu as letras brincando! Vai para a escola super animada agora."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-violet-500 to-purple-700 flex items-center justify-center text-white font-bold text-sm">M</div>
+          <div>
+            <p class="font-semibold text-dark text-sm">Mariane</p>
+            <p class="text-xs text-dark/50">Mãe da Larissa, 6 anos</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-7 shadow-sm card-lift">
+        <div class="flex mb-3">
+          <span class="text-yellow-400 text-lg">★★★★★</span>
+        </div>
+        <p class="text-dark/80 italic mb-5">"Substituímos o YouTube por esses jogos. A diferença foi imediata."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-rose to-brown flex items-center justify-center text-white font-bold text-sm">R</div>
+          <div>
+            <p class="font-semibold text-dark text-sm">Roberto e Camila</p>
+            <p class="text-xs text-dark/50">Pais satisfeitos</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-7 shadow-sm card-lift">
+        <div class="flex mb-3">
+          <span class="text-yellow-400 text-lg">★★★★★</span>
+        </div>
+        <p class="text-dark/80 italic mb-5">"Recomendo para todas as mães. Learning through play funciona de verdade!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-sage to-brown flex items-center justify-center text-white font-bold text-sm">B</div>
+          <div>
+            <p class="font-semibold text-dark text-sm">Professora Beatriz</p>
+            <p class="text-xs text-dark/50">Pedagoga</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BONUSES -->
+<section class="bg-white py-20">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="text-center mb-12">
+      <span class="inline-block bg-rose/10 text-rose text-sm font-bold px-4 py-1.5 rounded-full mb-4">🎁 BÔNUS EXCLUSIVOS</span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-dark">Você também leva de bônus:</h2>
+      <p class="text-dark/60 mt-3">3 bônus especiais incluídos sem custo adicional</p>
+    </div>
+    <div class="grid sm:grid-cols-3 gap-8">
+      <div class="bg-cream rounded-2xl overflow-hidden shadow-md card-lift">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/iPad-PRO-11-packexpress.my_.canva_.site-2.webp" alt="Kit Jogos em Inglês" class="w-full object-cover" />
+        <div class="p-6">
+          <span class="text-rose text-xs font-bold uppercase tracking-wider">Bônus #1</span>
+          <h3 class="font-serif font-bold text-lg mt-1 mb-2">Kit Jogos em Inglês</h3>
+          <p class="text-sm text-dark/60 mb-3">Jogos para aprender inglês brincando</p>
+          <div class="flex items-center gap-2">
+            <span class="text-dark/40 line-through text-sm">R$147</span>
+            <span class="bg-rose text-white text-xs font-bold px-2 py-0.5 rounded-full">GRÁTIS</span>
+          </div>
+        </div>
+      </div>
+      <div class="bg-cream rounded-2xl overflow-hidden shadow-md card-lift">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/iPad-PRO-11-luanavicios.my_.canva_.site_.png" alt="Mini Games Cristãos" class="w-full object-cover" />
+        <div class="p-6">
+          <span class="text-rose text-xs font-bold uppercase tracking-wider">Bônus #2</span>
+          <h3 class="font-serif font-bold text-lg mt-1 mb-2">Mini Games Cristãos</h3>
+          <p class="text-sm text-dark/60 mb-3">Histórias bíblicas leves e educativas (versão mobile)</p>
+          <div class="flex items-center gap-2">
+            <span class="text-dark/40 line-through text-sm">R$97</span>
+            <span class="bg-rose text-white text-xs font-bold px-2 py-0.5 rounded-full">GRÁTIS</span>
+          </div>
+        </div>
+      </div>
+      <div class="bg-cream rounded-2xl overflow-hidden shadow-md card-lift">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/Galaxy-Tab-S7-luanavicios.my_.canva_.site_.webp" alt="Histórias com Atividades Premium" class="w-full object-cover" />
+        <div class="p-6">
+          <span class="text-rose text-xs font-bold uppercase tracking-wider">Bônus #3</span>
+          <h3 class="font-serif font-bold text-lg mt-1 mb-2">Histórias com Atividades Premium</h3>
+          <p class="text-sm text-dark/60 mb-3">Histórias exclusivas com atividades de reforço</p>
+          <div class="flex items-center gap-2">
+            <span class="text-dark/40 line-through text-sm">R$67</span>
+            <span class="bg-rose text-white text-xs font-bold px-2 py-0.5 rounded-full">GRÁTIS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section id="oferta" class="bg-dark py-20">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <span class="inline-block bg-yellow-400/20 text-yellow-300 text-sm font-bold px-4 py-1.5 rounded-full mb-6">🚀 OFERTA DE LANÇAMENTO</span>
+    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mb-4">Tudo isso por um valor incrível</h2>
+    <p class="text-yellow-300 font-semibold mb-10">Oferta de lançamento para as 50 primeiras mães</p>
+
+    <div class="flex flex-col lg:flex-row gap-10 items-center">
+      <div class="flex-1">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/Mockup-oferta.webp" alt="Oferta PlayKids Educativo" class="w-full max-w-sm mx-auto drop-shadow-2xl" />
+      </div>
+      <div class="flex-1">
+        <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-8">
+          <div class="space-y-3 mb-8 text-left">
+            <div class="flex items-center gap-3 text-white/90"><span class="text-sage font-bold text-xl">✅</span><span>Acesso vitalício aos jogos educativos</span></div>
+            <div class="flex items-center gap-3 text-white/90"><span class="text-sage font-bold text-xl">✅</span><span>Bônus #1 — Kit Jogos em Inglês (R$147)</span></div>
+            <div class="flex items-center gap-3 text-white/90"><span class="text-sage font-bold text-xl">✅</span><span>Bônus #2 — Mini Games Cristãos (R$97)</span></div>
+            <div class="flex items-center gap-3 text-white/90"><span class="text-sage font-bold text-xl">✅</span><span>Bônus #3 — Histórias Premium (R$67)</span></div>
+          </div>
+
+          <div class="mb-8">
+            <p class="text-white/50 text-sm mb-1">De <span class="line-through">R$441</span></p>
+            <p class="text-white/70 text-lg mb-1">Hoje apenas</p>
+            <p class="text-5xl font-bold text-white">R$79<span class="text-2xl">,90</span></p>
+          </div>
+
+          <a href="#" class="btn-shimmer btn-pulse block w-full text-white font-bold text-lg py-5 rounded-2xl shadow-xl hover:scale-105 transition-transform text-center">
+            QUERO OS JOGOS EDUCATIVOS AGORA 🎮
+          </a>
+          <p class="text-white/40 text-xs mt-4">🔒 Pagamento 100% seguro • Acesso imediato após confirmação</p>
+
+          <div class="mt-6 flex justify-center">
+            <img src="https://patriciaroberta.com.br/wp-content/uploads/2023/09/garantia-selo.png" alt="Garantia 7 dias" class="w-28 opacity-90" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<section class="bg-cream py-16">
+  <div class="max-w-3xl mx-auto px-6 text-center">
+    <div class="bg-white rounded-3xl p-10 shadow-sm">
+      <div class="text-5xl mb-4">🛡️</div>
+      <h2 class="font-serif text-2xl sm:text-3xl font-bold mb-4">Garantia de 7 Dias</h2>
+      <p class="text-dark/70 text-lg leading-relaxed">
+        Se travar, ocupar espaço ou seu filho não gostar, devolvemos <strong>tudo</strong> — sem burocracia, sem perguntas. Você tem 7 dias para testar com total segurança.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="bg-white py-20">
+  <div class="max-w-3xl mx-auto px-6">
+    <h2 class="font-serif text-3xl font-bold text-center mb-10">Perguntas Frequentes</h2>
+    <div class="space-y-4">
+      <details class="bg-cream rounded-2xl overflow-hidden group">
+        <summary class="flex justify-between items-center px-6 py-5 cursor-pointer font-semibold text-dark select-none">
+          <span>Funciona em qual celular?</span>
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <div class="px-6 pb-5 text-dark/70">Em todos! Android e iPhone. Jogos ultra leves.</div>
+      </details>
+      <details class="bg-cream rounded-2xl overflow-hidden group">
+        <summary class="flex justify-between items-center px-6 py-5 cursor-pointer font-semibold text-dark select-none">
+          <span>Meu filho de 3 anos consegue usar?</span>
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <div class="px-6 pb-5 text-dark/70">Sim! Para crianças de 3 a 10 anos.</div>
+      </details>
+      <details class="bg-cream rounded-2xl overflow-hidden group">
+        <summary class="flex justify-between items-center px-6 py-5 cursor-pointer font-semibold text-dark select-none">
+          <span>Quanto tempo por dia?</span>
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <div class="px-6 pb-5 text-dark/70">10 a 20 minutos já são suficientes para aprendizado real.</div>
+      </details>
+      <details class="bg-cream rounded-2xl overflow-hidden group">
+        <summary class="flex justify-between items-center px-6 py-5 cursor-pointer font-semibold text-dark select-none">
+          <span>Os jogos têm anúncios?</span>
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <div class="px-6 pb-5 text-dark/70">Não! Ambiente totalmente seguro sem anúncios.</div>
+      </details>
+      <details class="bg-cream rounded-2xl overflow-hidden group">
+        <summary class="flex justify-between items-center px-6 py-5 cursor-pointer font-semibold text-dark select-none">
+          <span>Posso usar em tablet também?</span>
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <div class="px-6 pb-5 text-dark/70">Sim! Funciona em qualquer dispositivo com internet.</div>
+      </details>
+    </div>
+
+    <div class="text-center mt-12">
+      <a href="#oferta" class="btn-shimmer btn-pulse inline-block text-white font-bold text-lg px-12 py-5 rounded-full shadow-xl hover:scale-105 transition-transform">
+        QUERO OS JOGOS EDUCATIVOS AGORA 🎮
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-dark text-white/50 text-center py-10 text-sm"><p>© 2025 Colo de Mae. Todos os direitos reservados.</p></footer>
+</body>
+</html>

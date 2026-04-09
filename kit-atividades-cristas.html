@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passatempos Bíblicos – Kit de Atividades Cristãs | Colo de Mae</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { cream:'#FFF0F6', blush:'#FF85C2', rose:'#E8197D', sage:'#00C4A7', brown:'#7B2FBE', offwhite:'#FFFAFC', dark:'#1A0A2E' },
+        fontFamily: { serif:['"Playfair Display"','Georgia','serif'], sans:['Poppins','sans-serif'] }
+      }}
+    }
+  </script>
+  <style>
+    html{scroll-behavior:smooth}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes shimmer{0%{background-position:-200% center}100%{background-position:200% center}}
+    @keyframes pulseBorder{0%,100%{box-shadow:0 0 0 0 rgba(232,25,125,.5)}50%{box-shadow:0 0 0 14px rgba(232,25,125,0)}}
+    .animate-fade-up{animation:fadeUp .7s ease both}
+    .delay-200{animation-delay:.2s}
+    .gradient-text{background:linear-gradient(135deg,#E8197D 0%,#7B2FBE 55%,#00C4A7 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .btn-shimmer{background:linear-gradient(270deg,#E8197D,#7B2FBE,#C4186A,#FF85C2,#E8197D);background-size:400% 400%;animation:shimmer 4s linear infinite}
+    .btn-pulse{animation:pulseBorder 2s ease-in-out infinite}
+    .card-lift{transition:transform .25s ease,box-shadow .25s ease}
+    .card-lift:hover{transform:translateY(-6px);box-shadow:0 20px 48px rgba(58,46,46,.12)}
+    details>summary{list-style:none}details>summary::-webkit-details-marker{display:none}
+  </style>
+</head>
+<body class="bg-offwhite text-dark font-sans antialiased">
+<header class="sticky top-0 z-50 bg-offwhite/90 backdrop-blur-md border-b border-blush">
+  <nav class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 text-brown/70 hover:text-brown text-sm font-medium">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+      Voltar à loja
+    </a>
+    <span class="font-serif text-xl font-bold text-brown">Colo de <span class="text-rose">Mae</span></span>
+    <a href="#oferta" class="btn-shimmer btn-pulse text-white text-sm font-semibold px-6 py-2.5 rounded-full shadow-lg hover:scale-105 transition-transform">Quero agora</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="relative text-white overflow-hidden">
+  <div class="absolute inset-0">
+    <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/BG-INICIO.webp" alt="" class="w-full h-full object-cover" />
+    <div class="absolute inset-0 bg-gradient-to-br from-indigo-900/85 via-purple-900/80 to-rose/70"></div>
+  </div>
+  <div class="relative max-w-5xl mx-auto px-6 py-20 flex flex-col lg:flex-row items-center gap-12">
+    <div class="flex-1 text-center lg:text-left animate-fade-up">
+      <span class="inline-block bg-white/20 backdrop-blur-sm text-white text-sm font-semibold px-4 py-1.5 rounded-full mb-6">✝️ Fé &amp; Aprendizado</span>
+      <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-6">
+        Transforme a Jornada Espiritual dos Seus Filhos com <span class="text-yellow-300">Atividades Bíblicas Divertidas!</span>
+      </h1>
+      <p class="text-lg text-purple-100 mb-8 max-w-xl mx-auto lg:mx-0">
+        O kit de atividades cristãs mais vendido do Brasil — 8 tipos de passatempos que ensinam sobre Deus enquanto as crianças brincam!
+      </p>
+      <div class="flex flex-wrap gap-3 justify-center lg:justify-start mb-10">
+        <span class="bg-white/15 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-medium">✅ Imprime em casa</span>
+        <span class="bg-white/15 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-medium">✅ 4 a 12 anos</span>
+        <span class="bg-white/15 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-medium">✅ 80% de desconto hoje</span>
+      </div>
+      <a href="#oferta" class="btn-shimmer btn-pulse inline-block text-white font-bold text-lg px-10 py-4 rounded-full shadow-xl hover:scale-105 transition-transform">
+        CLIQUE AQUI E GARANTA O SEU ✝️
+      </a>
+    </div>
+    <div class="flex-1 flex justify-center animate-fade-up delay-200">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/mockup-geral.webp" alt="Kit de Atividades Cristãs Mockup" class="w-full max-w-md drop-shadow-2xl" />
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF STRIP -->
+<section class="bg-gradient-to-r from-rose via-brown to-sage py-5">
+  <div class="max-w-5xl mx-auto px-6 flex flex-wrap justify-center gap-6 text-white font-semibold text-sm sm:text-base">
+    <span>⭐ 4.9/5</span>
+    <span class="opacity-40">|</span>
+    <span>✝️ +15.000 famílias</span>
+    <span class="opacity-40">|</span>
+    <span>🖨️ 8 tipos de atividades</span>
+    <span class="opacity-40">|</span>
+    <span>✅ 7 dias de garantia</span>
+  </div>
+</section>
+
+<!-- PAIN POINTS -->
+<section class="bg-cream py-20">
+  <div class="max-w-4xl mx-auto px-6">
+    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-center text-dark mb-4">
+      Como mãe cristã, você já sentiu isso?
+    </h2>
+    <p class="text-center text-dark/60 mb-12">Você não está sozinha — milhares de mães passam por isso</p>
+    <div class="grid sm:grid-cols-2 gap-6">
+      <div class="bg-white rounded-2xl p-6 shadow-sm card-lift flex items-start gap-4">
+        <span class="text-3xl">😔</span>
+        <p class="text-dark/80 font-medium">Dificuldade para tornar o ensino bíblico interessante para as crianças</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm card-lift flex items-start gap-4">
+        <span class="text-3xl">📺</span>
+        <p class="text-dark/80 font-medium">Conteúdo religioso infantil costuma ser monótono e desengaja</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm card-lift flex items-start gap-4">
+        <span class="text-3xl">💰</span>
+        <p class="text-dark/80 font-medium">Materiais cristãos de qualidade são caros e se esgotam rápido</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm card-lift flex items-start gap-4">
+        <span class="text-3xl">⏰</span>
+        <p class="text-dark/80 font-medium">Falta tempo para preparar atividades bíblicas criativas do zero</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT / SOLUTION -->
+<section class="bg-white py-20">
+  <div class="max-w-5xl mx-auto px-6">
+    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-center mb-4">
+      <span class="gradient-text">8 Passatempos Bíblicos Incluídos</span>
+    </h2>
+    <p class="text-center text-dark/60 mb-14">Cada atividade foi criada para engajar as crianças enquanto aprendem sobre Deus</p>
+
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-5 mb-16">
+      <div class="card-lift rounded-2xl overflow-hidden shadow-md text-center">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/Mockup-SOPA-DE-LETRINHAS.webp" alt="Sopa de Letrinhas Bíblica" class="w-full object-cover" />
+        <div class="p-3">
+          <p class="font-semibold text-sm text-dark">Sopa de Letrinhas Bíblica</p>
+        </div>
+      </div>
+      <div class="card-lift rounded-2xl overflow-hidden shadow-md text-center">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/Mockup-10-MANDAMENTOS.webp" alt="Criptograma dos 10 Mandamentos" class="w-full object-cover" />
+        <div class="p-3">
+          <p class="font-semibold text-sm text-dark">Criptograma dos 10 Mandamentos</p>
+        </div>
+      </div>
+      <div class="card-lift rounded-2xl overflow-hidden shadow-md text-center">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/Mockup-PALAVRAS-CRUZADAS.webp" alt="Palavras Cruzadas Bíblicas" class="w-full object-cover" />
+        <div class="p-3">
+          <p class="font-semibold text-sm text-dark">Palavras Cruzadas Bíblicas</p>
+        </div>
+      </div>
+      <div class="card-lift rounded-2xl overflow-hidden shadow-md text-center">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/Mockup-LIGUE-OS-PONTOS.webp" alt="Ligue os Pontos" class="w-full object-cover" />
+        <div class="p-3">
+          <p class="font-semibold text-sm text-dark">Ligue os Pontos</p>
+        </div>
+      </div>
+      <div class="card-lift rounded-2xl overflow-hidden shadow-md text-center">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/Mockup-LABIRINTO-BIBLICOS.webp" alt="Labirintos Bíblicos" class="w-full object-cover" />
+        <div class="p-3">
+          <p class="font-semibold text-sm text-dark">Labirintos Bíblicos</p>
+        </div>
+      </div>
+      <div class="card-lift rounded-2xl overflow-hidden shadow-md text-center">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/Mockup-ENCONTRE-AS-DIFERENCAS.webp" alt="Encontre as Diferenças" class="w-full object-cover" />
+        <div class="p-3">
+          <p class="font-semibold text-sm text-dark">Encontre as Diferenças</p>
+        </div>
+      </div>
+      <div class="card-lift rounded-2xl overflow-hidden shadow-md text-center">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/Mockup-COMPLETE-O-VERSICULO.webp" alt="Complete o Versículo" class="w-full object-cover" />
+        <div class="p-3">
+          <p class="font-semibold text-sm text-dark">Complete o Versículo</p>
+        </div>
+      </div>
+      <div class="card-lift rounded-2xl overflow-hidden shadow-md text-center">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/Mockup-CACA-PALAVRA.webp" alt="Caça-Palavras Bíblico" class="w-full object-cover" />
+        <div class="p-3">
+          <p class="font-semibold text-sm text-dark">Caça-Palavras Bíblico</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex justify-center mb-16">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/medium-shot-cartoony-jesus-christ-2.webp" alt="Jesus Cristo ilustração" class="w-full max-w-sm rounded-2xl shadow-lg" />
+    </div>
+
+    <!-- HOW IT WORKS -->
+    <div class="bg-cream rounded-3xl p-10 mb-16">
+      <h3 class="font-serif text-2xl sm:text-3xl font-bold text-center mb-10">Como funciona?</h3>
+      <div class="grid sm:grid-cols-3 gap-8 text-center">
+        <div class="flex flex-col items-center gap-4">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/ICONE-EMAIL.webp" alt="Email" class="w-16 h-16 object-contain" />
+          <div>
+            <div class="bg-rose text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm mx-auto mb-2">1</div>
+            <h4 class="font-bold text-dark">Chega no e-mail</h4>
+            <p class="text-sm text-dark/60 mt-1">Você recebe o PDF imediatamente após a compra</p>
+          </div>
+        </div>
+        <div class="flex flex-col items-center gap-4">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/ICONE-IMPRESSORA.webp" alt="Impressora" class="w-16 h-16 object-contain" />
+          <div>
+            <div class="bg-brown text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm mx-auto mb-2">2</div>
+            <h4 class="font-bold text-dark">Você imprime</h4>
+            <p class="text-sm text-dark/60 mt-1">Em qualquer impressora comum em casa ou gráfica</p>
+          </div>
+        </div>
+        <div class="flex flex-col items-center gap-4">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/ICONE-CRIANCAS.webp" alt="Crianças" class="w-16 h-16 object-contain" />
+          <div>
+            <div class="bg-sage text-white w-8 h-8 rounded-full flex items-center justify-center font-bold text-sm mx-auto mb-2">3</div>
+            <h4 class="font-bold text-dark">Realiza as atividades</h4>
+            <p class="text-sm text-dark/60 mt-1">As crianças aprendem brincando com diversão garantida</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BENEFITS -->
+    <div>
+      <h3 class="font-serif text-2xl sm:text-3xl font-bold text-center mb-10">Benefícios do Kit</h3>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-6 text-center">
+        <div class="bg-cream rounded-2xl p-6 flex flex-col items-center gap-3 card-lift">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/CANETINHA.webp" alt="Aprendizado Divertido" class="w-14 h-14 object-contain" />
+          <p class="font-semibold text-sm text-dark">Aprendizado Divertido</p>
+        </div>
+        <div class="bg-cream rounded-2xl p-6 flex flex-col items-center gap-3 card-lift">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/LAMPADA.webp" alt="Desenvolvimento Cognitivo" class="w-14 h-14 object-contain" />
+          <p class="font-semibold text-sm text-dark">Desenvolvimento Cognitivo</p>
+        </div>
+        <div class="bg-cream rounded-2xl p-6 flex flex-col items-center gap-3 card-lift">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/FE.webp" alt="Fortalecimento da Fé" class="w-14 h-14 object-contain" />
+          <p class="font-semibold text-sm text-dark">Fortalecimento da Fé</p>
+        </div>
+        <div class="bg-cream rounded-2xl p-6 flex flex-col items-center gap-3 card-lift">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/RELOGIO.webp" alt="Tempo de Qualidade" class="w-14 h-14 object-contain" />
+          <p class="font-semibold text-sm text-dark">Tempo de Qualidade</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="bg-cream py-20">
+  <div class="max-w-5xl mx-auto px-6">
+    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-center mb-4">O que as famílias estão dizendo</h2>
+    <p class="text-center text-dark/60 mb-12">Mais de 15.000 famílias já transformaram o ensino bíblico em casa</p>
+
+    <div class="grid sm:grid-cols-3 gap-6 mb-14">
+      <div class="bg-white rounded-2xl p-7 shadow-sm card-lift">
+        <div class="flex mb-3">
+          <span class="text-yellow-400 text-lg">★★★★★</span>
+        </div>
+        <p class="text-dark/80 italic mb-5">"Meus filhos não deixam de fazer as atividades bíblicas antes de dormir. Uma tradição linda!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-rose to-brown flex items-center justify-center text-white font-bold text-sm">A</div>
+          <div>
+            <p class="font-semibold text-dark text-sm">Amanda</p>
+            <p class="text-xs text-dark/50">Mãe de 2, SP</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-7 shadow-sm card-lift">
+        <div class="flex mb-3">
+          <span class="text-yellow-400 text-lg">★★★★★</span>
+        </div>
+        <p class="text-dark/80 italic mb-5">"Usei na escola dominical e as crianças ficaram completamente engajadas. Recomendo muito!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-brown to-sage flex items-center justify-center text-white font-bold text-sm">C</div>
+          <div>
+            <p class="font-semibold text-dark text-sm">Pastora Cleide</p>
+            <p class="text-xs text-dark/50">Líder da escola dominical</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-7 shadow-sm card-lift">
+        <div class="flex mb-3">
+          <span class="text-yellow-400 text-lg">★★★★★</span>
+        </div>
+        <p class="text-dark/80 italic mb-5">"Nossos filhos aprenderam os 10 Mandamentos brincando. Incrível!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-sage to-rose flex items-center justify-center text-white font-bold text-sm">M</div>
+          <div>
+            <p class="font-semibold text-dark text-sm">Marcos e Sandra</p>
+            <p class="text-xs text-dark/50">Pais satisfeitos</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Activity Screenshots -->
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/Captura-de-tela-2024-10-23-155459.webp" alt="Atividade bíblica 1" class="rounded-xl shadow-md card-lift" />
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/Captura-de-tela-2024-10-23-155529.webp" alt="Atividade bíblica 2" class="rounded-xl shadow-md card-lift" />
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/Captura-de-tela-2024-10-23-155601.webp" alt="Atividade bíblica 3" class="rounded-xl shadow-md card-lift" />
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/Captura-de-tela-2024-10-23-155642.webp" alt="Atividade bíblica 4" class="rounded-xl shadow-md card-lift" />
+    </div>
+  </div>
+</section>
+
+<!-- BONUSES -->
+<section class="bg-white py-20">
+  <div class="max-w-4xl mx-auto px-6">
+    <div class="text-center mb-12">
+      <span class="inline-block bg-rose/10 text-rose text-sm font-bold px-4 py-1.5 rounded-full mb-4">🎁 BÔNUS EXCLUSIVOS</span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-dark">2 Jogos Bíblicos de Bônus</h2>
+      <p class="text-dark/60 mt-3">Incluso sem custo adicional no seu kit</p>
+    </div>
+
+    <div class="flex justify-center mb-10">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/MOCHUP-BONUS.webp" alt="Bônus Kit Atividades Cristãs" class="w-full max-w-lg rounded-2xl shadow-lg" />
+    </div>
+
+    <div class="grid sm:grid-cols-2 gap-6">
+      <div class="bg-cream rounded-2xl p-7 card-lift border-2 border-rose/20">
+        <div class="text-4xl mb-3">🎲</div>
+        <span class="text-rose text-xs font-bold uppercase tracking-wider">Bônus #1 — GRÁTIS</span>
+        <h3 class="font-serif font-bold text-xl mt-2 mb-3">Adedonha Bíblica</h3>
+        <p class="text-dark/70">Jogo de categorias bíblicas com letra sorteada. Divertido para toda a família aprender sobre a Bíblia de forma lúdica.</p>
+      </div>
+      <div class="bg-cream rounded-2xl p-7 card-lift border-2 border-brown/20">
+        <div class="text-4xl mb-3">🃏</div>
+        <span class="text-brown text-xs font-bold uppercase tracking-wider">Bônus #2 — GRÁTIS</span>
+        <h3 class="font-serif font-bold text-xl mt-2 mb-3">Quem Sou Eu?</h3>
+        <p class="text-dark/70">Jogo tipo tabuleiro com personagens bíblicos. As crianças adivinham qual personagem são com dicas da Bíblia.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section id="oferta" class="bg-dark py-20">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <span class="inline-block bg-red-500/20 text-red-300 text-sm font-bold px-4 py-1.5 rounded-full mb-6">⏰ Somente hoje com 80% de desconto</span>
+    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mb-4">Garanta o seu kit agora!</h2>
+    <p class="text-white/60 mb-10">Mais de 15.000 famílias já garantiram o seu — não perca essa oportunidade</p>
+
+    <div class="flex flex-col lg:flex-row gap-10 items-center">
+      <div class="flex-1">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/mockup-PARA-VALOR-FINAL.webp" alt="Oferta Kit Atividades Cristãs" class="w-full max-w-sm mx-auto drop-shadow-2xl" />
+      </div>
+      <div class="flex-1">
+        <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-8">
+          <div class="mb-8">
+            <div class="flex items-center justify-center gap-3 mb-2">
+              <span class="bg-red-500 text-white text-xs font-bold px-3 py-1 rounded-full">80% OFF</span>
+              <span class="text-white/50 text-lg line-through">R$459</span>
+            </div>
+            <p class="text-white/70 text-lg mb-1">Hoje apenas</p>
+            <p class="text-6xl font-bold text-white">R$27</p>
+            <p class="text-white/50 text-sm mt-2">Acesso imediato ao PDF completo</p>
+          </div>
+
+          <a href="#" class="btn-shimmer btn-pulse block w-full text-white font-bold text-lg py-5 rounded-2xl shadow-xl hover:scale-105 transition-transform text-center mb-2">
+            CLIQUE AQUI E GARANTA O SEU ✝️
+          </a>
+          <p class="text-red-400 text-sm font-semibold mt-2">⏰ Somente hoje com 80% de desconto</p>
+          <p class="text-white/40 text-xs mt-3">🔒 Pagamento 100% seguro • PDF entregue por e-mail imediatamente</p>
+
+          <div class="mt-6 flex justify-center">
+            <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/10/7-dias-GARANTIA.webp" alt="Garantia 7 dias" class="w-28 opacity-90" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<section class="bg-cream py-16">
+  <div class="max-w-3xl mx-auto px-6 text-center">
+    <div class="bg-white rounded-3xl p-10 shadow-sm">
+      <div class="text-5xl mb-4">🛡️</div>
+      <h2 class="font-serif text-2xl sm:text-3xl font-bold mb-4">Garantia de 7 Dias</h2>
+      <p class="text-dark/70 text-lg leading-relaxed">
+        Satisfação Garantida ou <strong>100% do seu dinheiro de volta</strong>. Se por qualquer motivo você não ficar satisfeita, basta nos enviar uma mensagem dentro de 7 dias e devolvemos tudo.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="bg-white py-20">
+  <div class="max-w-3xl mx-auto px-6">
+    <h2 class="font-serif text-3xl font-bold text-center mb-10">Perguntas Frequentes</h2>
+    <div class="space-y-4">
+      <details class="bg-cream rounded-2xl overflow-hidden group">
+        <summary class="flex justify-between items-center px-6 py-5 cursor-pointer font-semibold text-dark select-none">
+          <span>Para qual faixa etária?</span>
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <div class="px-6 pb-5 text-dark/70">4 a 12 anos.</div>
+      </details>
+      <details class="bg-cream rounded-2xl overflow-hidden group">
+        <summary class="flex justify-between items-center px-6 py-5 cursor-pointer font-semibold text-dark select-none">
+          <span>Como funciona?</span>
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <div class="px-6 pb-5 text-dark/70">PDF enviado por e-mail, você imprime e usa.</div>
+      </details>
+      <details class="bg-cream rounded-2xl overflow-hidden group">
+        <summary class="flex justify-between items-center px-6 py-5 cursor-pointer font-semibold text-dark select-none">
+          <span>Preciso de impressora especial?</span>
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <div class="px-6 pb-5 text-dark/70">Não! Qualquer impressora comum.</div>
+      </details>
+      <details class="bg-cream rounded-2xl overflow-hidden group">
+        <summary class="flex justify-between items-center px-6 py-5 cursor-pointer font-semibold text-dark select-none">
+          <span>Posso imprimir várias vezes?</span>
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <div class="px-6 pb-5 text-dark/70">Sim! Imprima quantas vezes quiser.</div>
+      </details>
+      <details class="bg-cream rounded-2xl overflow-hidden group">
+        <summary class="flex justify-between items-center px-6 py-5 cursor-pointer font-semibold text-dark select-none">
+          <span>Serve para escola dominical?</span>
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <div class="px-6 pb-5 text-dark/70">Sim! Perfeito para grupos cristãos de crianças.</div>
+      </details>
+    </div>
+
+    <div class="text-center mt-12">
+      <a href="#oferta" class="btn-shimmer btn-pulse inline-block text-white font-bold text-lg px-12 py-5 rounded-full shadow-xl hover:scale-105 transition-transform">
+        CLIQUE AQUI E GARANTA O SEU ✝️
+      </a>
+      <p class="text-dark/50 text-sm mt-4">⏰ Somente hoje com 80% de desconto</p>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-dark text-white/50 text-center py-10 text-sm"><p>© 2025 Colo de Mae. Todos os direitos reservados.</p></footer>
+</body>
+</html>

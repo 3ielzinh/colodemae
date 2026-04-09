@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desfralde sem Trauma – Kit Visual | Colo de Mae</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream:    '#FFF0F6',
+            blush:    '#FF85C2',
+            rose:     '#E8197D',
+            sage:     '#00C4A7',
+            brown:    '#7B2FBE',
+            offwhite: '#FFFAFC',
+            dark:     '#1A0A2E',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans:  ['Poppins', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    html{scroll-behavior:smooth}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes shimmer{0%{background-position:-200% center}100%{background-position:200% center}}
+    @keyframes pulseBorder{0%,100%{box-shadow:0 0 0 0 rgba(232,25,125,.5)}50%{box-shadow:0 0 0 14px rgba(232,25,125,0)}}
+    .animate-fade-up{animation:fadeUp .7s ease both}
+    .delay-100{animation-delay:.1s}.delay-200{animation-delay:.2s}.delay-300{animation-delay:.3s}
+    .gradient-text{background:linear-gradient(135deg,#E8197D 0%,#7B2FBE 55%,#00C4A7 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .btn-shimmer{background:linear-gradient(270deg,#E8197D,#7B2FBE,#C4186A,#FF85C2,#E8197D);background-size:400% 400%;animation:shimmer 4s linear infinite}
+    .btn-pulse{animation:pulseBorder 2s ease-in-out infinite}
+    .glass{background:rgba(255,255,255,.55);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.35)}
+    .card-lift{transition:transform .25s ease,box-shadow .25s ease}
+    .card-lift:hover{transform:translateY(-6px);box-shadow:0 20px 48px rgba(58,46,46,.12)}
+    .card-glow{box-shadow:0 0 0 2px #E8197D,0 24px 64px rgba(232,25,125,.25);transition:box-shadow .3s ease}
+    .card-glow:hover{box-shadow:0 0 0 3px #7B2FBE,0 32px 80px rgba(123,47,190,.35)}
+    .nav-scrolled{box-shadow:0 4px 24px rgba(58,46,46,.08)}
+    details>summary{list-style:none}details>summary::-webkit-details-marker{display:none}
+    .faq-icon{transition:transform .3s ease}
+  </style>
+</head>
+<body class="bg-offwhite text-dark font-sans antialiased">
+
+<!-- NAVBAR -->
+<header id="navbar" class="sticky top-0 z-50 bg-offwhite/90 backdrop-blur-md border-b border-blush transition-shadow duration-300">
+  <nav class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 text-brown/70 hover:text-brown transition-colors text-sm font-medium">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+      Voltar à loja
+    </a>
+    <a href="#" class="font-serif text-xl font-bold text-brown tracking-wide select-none">Colo de <span class="text-rose">Mae</span></a>
+    <a href="#oferta" class="btn-shimmer btn-pulse text-white text-sm font-semibold px-6 py-2.5 rounded-full shadow-lg hover:scale-105 transition-transform duration-200">Quero este kit</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="relative overflow-hidden bg-gradient-to-br from-cream via-blush/20 to-sage/20 py-20 px-6">
+  <div class="absolute inset-0 pointer-events-none overflow-hidden">
+    <div class="absolute -top-24 -left-24 w-96 h-96 rounded-full opacity-20" style="background:radial-gradient(circle,#E8197D,transparent)"></div>
+    <div class="absolute -bottom-24 -right-24 w-80 h-80 rounded-full opacity-15" style="background:radial-gradient(circle,#7B2FBE,transparent)"></div>
+  </div>
+  <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center relative z-10">
+    <div class="animate-fade-up">
+      <span class="inline-block bg-rose/10 text-rose text-xs font-semibold uppercase tracking-widest px-4 py-1.5 rounded-full mb-5">🚽 Desfralde</span>
+      <h1 class="font-serif text-4xl md:text-5xl font-bold text-dark leading-tight mb-4">
+        O Kit Visual que Faz Seu Filho <span class="gradient-text">Largar a Fralda</span> Sem Choro e Sem Trauma
+      </h1>
+      <p class="text-lg text-dark/60 leading-relaxed mb-8">O método lúdico com quadros visuais, historinha educativa e sistema de recompensas que crianças AMAM — e que transforma o desfralde em brincadeira!</p>
+      <div class="flex flex-wrap gap-4 mb-8">
+        <div class="flex items-center gap-2 text-sm text-dark/60 bg-white/60 rounded-full px-4 py-2 border border-blush/20">✅ 18 meses a 4 anos</div>
+        <div class="flex items-center gap-2 text-sm text-dark/60 bg-white/60 rounded-full px-4 py-2 border border-blush/20">✅ PDF para imprimir</div>
+        <div class="flex items-center gap-2 text-sm text-dark/60 bg-white/60 rounded-full px-4 py-2 border border-blush/20">✅ Acesso imediato</div>
+      </div>
+      <a href="#oferta" class="btn-shimmer btn-pulse inline-block text-white font-bold text-base px-10 py-4 rounded-2xl shadow-xl hover:scale-105 transition-transform duration-200">Quero Desfraldar Meu Filho Agora ✨</a>
+      <p class="text-xs text-dark/40 mt-3">🔒 Compra segura · Garantia de 7 dias · Acesso imediato</p>
+    </div>
+    <div class="flex justify-center animate-fade-up delay-200">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2026/01/mockup-1-2.webp" alt="Desfralde sem Trauma – Kit Visual" class="max-w-xs md:max-w-sm w-full drop-shadow-2xl rounded-3xl" loading="eager" />
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF STRIP -->
+<div class="bg-gradient-to-r from-rose via-brown to-sage py-5 px-6 overflow-hidden">
+  <div class="max-w-4xl mx-auto flex flex-wrap items-center justify-center gap-8 text-white text-sm font-semibold">
+    <span>⭐ 4.9/5 de avaliação</span>
+    <span class="hidden sm:block text-white/30">|</span>
+    <span>👩‍👧 Método testado por especialistas</span>
+    <span class="hidden sm:block text-white/30">|</span>
+    <span>🚽 Desfralde em até 5 dias</span>
+    <span class="hidden sm:block text-white/30">|</span>
+    <span>💸 Garantia de 7 dias</span>
+  </div>
+</div>
+
+<!-- DORES -->
+<section class="bg-gradient-to-br from-cream to-offwhite py-20 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="text-rose text-xs font-semibold uppercase tracking-widest">Você se identifica?</span>
+      <h2 class="font-serif text-3xl md:text-4xl text-dark mt-3">Você está passando por isso agora?</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-5">
+      <div class="card-lift bg-white rounded-2xl p-6 border-l-4 border-rose shadow-sm">
+        <p class="text-dark/80 text-sm leading-relaxed">😰 Tentou tirar a fralda e só teve <strong>choro, birra e acidentes</strong> pela casa toda</p>
+      </div>
+      <div class="card-lift bg-white rounded-2xl p-6 border-l-4 border-brown shadow-sm">
+        <p class="text-dark/80 text-sm leading-relaxed">🚽 Seu filho tem <strong>medo do vaso sanitário</strong> e não quer nem chegar perto</p>
+      </div>
+      <div class="card-lift bg-white rounded-2xl p-6 border-l-4 border-sage shadow-sm">
+        <p class="text-dark/80 text-sm leading-relaxed">😣 Ele avisa que fez xixi/cocô… MAS <strong>só depois que já está na fralda</strong></p>
+      </div>
+      <div class="card-lift bg-white rounded-2xl p-6 border-l-4 border-rose shadow-sm">
+        <p class="text-dark/80 text-sm leading-relaxed">🏫 A escola está cobrando o desfralde e você <strong>não sabe por onde começar</strong></p>
+      </div>
+    </div>
+    <div class="mt-10 text-center bg-gradient-to-br from-cream to-blush/20 rounded-3xl p-8 border border-blush/30">
+      <p class="text-lg text-dark/80 leading-relaxed max-w-2xl mx-auto">O problema <strong class="text-rose">NÃO é seu filho</strong>. O problema é que crianças precisam de um <strong>SISTEMA VISUAL</strong> para entender o que você espera delas. <br/><br/>A neurociência infantil comprova: crianças aprendem <strong class="text-brown">60.000x mais rápido com imagens</strong> do que com palavras. 💕</p>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUÇÃO / COMPARATIVO -->
+<section class="bg-offwhite py-20 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="text-sage text-xs font-semibold uppercase tracking-widest">Por que funciona</span>
+      <h2 class="font-serif text-3xl md:text-4xl text-dark mt-3">Desfralde Visual vs. Tradicional</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6 mb-10">
+      <div class="bg-gradient-to-br from-rose/10 to-rose/5 rounded-2xl p-7 border border-rose/20">
+        <h3 class="font-bold text-rose mb-5 text-center text-sm uppercase tracking-wider">Desfralde Tradicional ❌</h3>
+        <ul class="space-y-3">
+          <li class="flex items-start gap-3 text-sm text-dark/70"><span class="text-rose/70 mt-0.5">❌</span>Tirar a fralda "na marra"</li>
+          <li class="flex items-start gap-3 text-sm text-dark/70"><span class="text-rose/70 mt-0.5">❌</span>Criança não entende o que esperam dela</li>
+          <li class="flex items-start gap-3 text-sm text-dark/70"><span class="text-rose/70 mt-0.5">❌</span>Medo do vaso sanitário</li>
+          <li class="flex items-start gap-3 text-sm text-dark/70"><span class="text-rose/70 mt-0.5">❌</span>Mãe perguntando toda hora</li>
+          <li class="flex items-start gap-3 text-sm text-dark/70"><span class="text-rose/70 mt-0.5">❌</span>Processo longo e traumático</li>
+          <li class="flex items-start gap-3 text-sm text-dark/70"><span class="text-rose/70 mt-0.5">❌</span>Criança resiste e chora</li>
+        </ul>
+      </div>
+      <div class="bg-gradient-to-br from-sage/15 to-sage/5 rounded-2xl p-7 border border-sage/30">
+        <h3 class="font-bold text-teal-600 mb-5 text-center text-sm uppercase tracking-wider">Desfralde sem Trauma ✅</h3>
+        <ul class="space-y-3">
+          <li class="flex items-start gap-3 text-sm text-dark/80"><span class="text-sage font-bold mt-0.5">✅</span>Transição gradual e respeitosa</li>
+          <li class="flex items-start gap-3 text-sm text-dark/80"><span class="text-sage font-bold mt-0.5">✅</span>Quadro visual mostra EXATAMENTE o que fazer</li>
+          <li class="flex items-start gap-3 text-sm text-dark/80"><span class="text-sage font-bold mt-0.5">✅</span>Personagens fofos que tiram o medo</li>
+          <li class="flex items-start gap-3 text-sm text-dark/80"><span class="text-sage font-bold mt-0.5">✅</span>Criança aprende a PEDIR</li>
+          <li class="flex items-start gap-3 text-sm text-dark/80"><span class="text-sage font-bold mt-0.5">✅</span>Sistema de recompensas que motiva</li>
+          <li class="flex items-start gap-3 text-sm text-dark/80"><span class="text-sage font-bold mt-0.5">✅</span>Criança QUER participar da brincadeira</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="bg-gradient-to-br from-dark via-dark to-brown/80 py-20 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="text-blush text-xs font-semibold uppercase tracking-widest">Resultados reais</span>
+      <h2 class="font-serif text-3xl md:text-4xl text-white mt-3">O Que as Mães Estão Dizendo</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="card-lift glass rounded-2xl p-6">
+        <p class="text-white/80 text-sm leading-relaxed mb-5 italic">"Tentei 3 vezes tirar a fralda da minha filha e só tive trauma. Com o kit, em <strong>5 dias</strong> ela estava pedindo pra ir ao banheiro SOZINHA. Eu chorei de felicidade!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-rose/30 flex items-center justify-center text-white font-bold text-sm">M</div>
+          <div><p class="text-white font-semibold text-sm">Mariana S.</p><p class="text-white/40 text-xs">Mãe da Valentina, 2a e 8m</p></div>
+        </div>
+      </div>
+      <div class="card-lift bg-gradient-to-br from-rose/20 to-brown/20 rounded-2xl p-6 border border-rose/30">
+        <p class="text-white/80 text-sm leading-relaxed mb-5 italic">"Meu filho tinha PAVOR do vaso. O quadrinho 'De Quem é a Vez' virou brincadeira e ele perdeu o medo em <strong>3 dias</strong>. Hoje ele quer ir ao banheiro toda hora!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-brown/30 flex items-center justify-center text-white font-bold text-sm">C</div>
+          <div><p class="text-white font-semibold text-sm">Camila R.</p><p class="text-white/40 text-xs">Mãe do Bernardo, 3 anos</p></div>
+        </div>
+      </div>
+      <div class="card-lift glass rounded-2xl p-6">
+        <p class="text-white/80 text-sm leading-relaxed mb-5 italic">"A historinha 'Tchau Fraldinha' foi divisor de águas. Meu filho se identificou com o personagem e quis fazer igual. Desfraldou em <strong>1 semana</strong>!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-sage/30 flex items-center justify-center text-white font-bold text-sm">J</div>
+          <div><p class="text-white font-semibold text-sm">Juliana M.</p><p class="text-white/40 text-xs">Mãe do Pedro, 2a e 5m</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- O QUE VOCÊ RECEBE -->
+<section class="bg-gradient-to-br from-offwhite to-cream py-20 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="text-brown text-xs font-semibold uppercase tracking-widest">Conteúdo completo</span>
+      <h2 class="font-serif text-3xl md:text-4xl text-dark mt-3">Tudo que Você Recebe no Kit</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-5 mb-8">
+      <div class="card-lift bg-white rounded-2xl p-5 border border-blush/20 shadow-sm flex items-start gap-4">
+        <span class="text-3xl">📋</span>
+        <div><h4 class="font-semibold text-brown mb-1">Quadro de Rotina do Desfralde</h4><p class="text-sm text-dark/60">Versão MENINO + MENINA com todas as etapas do banheiro. <span class="line-through text-dark/30">R$97</span></p></div>
+      </div>
+      <div class="card-lift bg-white rounded-2xl p-5 border border-blush/20 shadow-sm flex items-start gap-4">
+        <span class="text-3xl">🚽</span>
+        <div><h4 class="font-semibold text-brown mb-1">Quadrinho do Banheiro "De Quem é a Vez?"</h4><p class="text-sm text-dark/60">Transforma o momento do banheiro em brincadeira. <span class="line-through text-dark/30">R$47</span></p></div>
+      </div>
+      <div class="card-lift bg-white rounded-2xl p-5 border border-blush/20 shadow-sm flex items-start gap-4">
+        <span class="text-3xl">📖</span>
+        <div><h4 class="font-semibold text-brown mb-1">Livrinho "Tchau, Fraldinha!"</h4><p class="text-sm text-dark/60">Historinha educativa que normaliza o processo de forma lúdica. <span class="line-through text-dark/30">R$57</span></p></div>
+      </div>
+      <div class="card-lift bg-white rounded-2xl p-5 border border-blush/20 shadow-sm flex items-start gap-4 bg-gradient-to-br from-blush/5 to-transparent border-blush/30">
+        <span class="text-3xl">🎁</span>
+        <div><h4 class="font-semibold text-rose mb-1">+ 3 Bônus Exclusivos</h4><p class="text-sm text-dark/60">Checklist Mochila do Desfralde · Planner 30 dias · Checklist Preparando a Casa</p></div>
+      </div>
+    </div>
+    <div class="text-center text-sm text-dark/50">Valor total: <span class="line-through">R$698</span></div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section id="oferta" class="bg-gradient-to-br from-cream via-offwhite to-blush/20 py-20 px-6">
+  <div class="max-w-lg mx-auto">
+    <div class="card-glow bg-gradient-to-br from-cream via-offwhite to-blush/30 rounded-3xl p-10 border border-rose/40 text-center">
+      <span class="inline-block bg-rose/10 text-rose text-xs font-semibold uppercase tracking-widest px-4 py-1.5 rounded-full mb-5">Oferta especial</span>
+      <h2 class="font-serif text-3xl font-bold text-dark mb-2">Desfralde sem Trauma – Kit Completo</h2>
+      <p class="text-dark/50 text-sm mb-8">O sistema visual que já transformou centenas de famílias.</p>
+
+      <div class="bg-white/60 rounded-2xl py-7 px-6 border border-blush mb-8">
+        <p class="text-dark/40 text-sm line-through mb-1">De R$ 698,00</p>
+        <p class="text-dark/50 text-xs mb-2">por apenas</p>
+        <div class="flex items-start justify-center gap-1">
+          <span class="font-serif text-2xl text-rose font-bold mt-2">R$</span>
+          <span class="font-serif text-7xl font-bold text-dark leading-none">47</span>
+        </div>
+        <p class="text-dark/50 text-sm mt-2">pagamento único · menos que 1 pacote de fraldas!</p>
+      </div>
+
+      <ul class="space-y-3 mb-8 text-left">
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full bg-rose/20 text-rose flex-shrink-0 flex items-center justify-center font-bold text-xs">✓</span>Quadro de Rotina do Desfralde (Menino + Menina)</li>
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full bg-rose/20 text-rose flex-shrink-0 flex items-center justify-center font-bold text-xs">✓</span>Quadrinho do Banheiro "De Quem é a Vez?"</li>
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full bg-brown/15 text-brown flex-shrink-0 flex items-center justify-center font-bold text-xs">✓</span>Livrinho "Tchau, Fraldinha!" – História Educativa</li>
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full bg-brown/15 text-brown flex-shrink-0 flex items-center justify-center font-bold text-xs">✓</span>Bônus: Checklist Mochila do Desfralde</li>
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full bg-sage/20 text-teal-600 flex-shrink-0 flex items-center justify-center font-bold text-xs">✓</span>Bônus: Planner 30 Dias de Desfralde</li>
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full bg-sage/20 text-teal-600 flex-shrink-0 flex items-center justify-center font-bold text-xs">✓</span>Bônus: Checklist Preparando a Casa</li>
+      </ul>
+
+      <a href="#" class="btn-shimmer btn-pulse block text-center text-white font-bold text-base py-5 rounded-2xl shadow-lg hover:scale-105 transition-transform duration-200 mb-4">Quero Desfraldar Meu Filho Agora ✨</a>
+      <p class="text-xs text-dark/40">🔒 Compra segura · ✅ Acesso imediato · 💸 Garantia de 7 dias</p>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTIA -->
+<section class="bg-offwhite py-20 px-6">
+  <div class="max-w-3xl mx-auto flex flex-col md:flex-row items-center gap-10">
+    <div class="text-center flex-shrink-0">
+      <div class="w-28 h-28 rounded-full bg-gradient-to-br from-rose/20 to-brown/20 border-4 border-rose/30 flex items-center justify-center text-5xl mx-auto">🛡️</div>
+    </div>
+    <div>
+      <h2 class="font-serif text-3xl font-bold text-dark mb-4">Garantia Incondicional de 7 Dias</h2>
+      <p class="text-dark/70 leading-relaxed text-sm mb-4">Use o Kit por 7 dias completos. Se você não perceber:</p>
+      <ul class="space-y-2 mb-5">
+        <li class="flex items-center gap-2 text-sm text-dark/70"><span class="text-sage font-bold">✅</span>Seu filho mais interessado no vaso</li>
+        <li class="flex items-center gap-2 text-sm text-dark/70"><span class="text-sage font-bold">✅</span>Menos resistência ao banheiro</li>
+        <li class="flex items-center gap-2 text-sm text-dark/70"><span class="text-sage font-bold">✅</span>Redução de acidentes em casa</li>
+      </ul>
+      <p class="text-dark/70 text-sm leading-relaxed">Devolvemos <strong class="text-rose">100% do seu dinheiro</strong>. Sem perguntas, sem complicação. O risco é TODO nosso. A economia em fraldas é TODA sua.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="bg-gradient-to-br from-cream to-offwhite py-20 px-6">
+  <div class="max-w-2xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="text-rose text-xs font-semibold uppercase tracking-widest">Dúvidas?</span>
+      <h2 class="font-serif text-3xl text-dark mt-3">Perguntas Frequentes</h2>
+    </div>
+    <div class="space-y-4">
+      <details class="bg-white rounded-2xl border border-blush/20 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-medium text-dark hover:text-rose transition-colors">
+          Para qual idade funciona?<span class="faq-icon text-rose font-bold text-xl">+</span>
+        </summary>
+        <p class="px-6 pb-5 text-dark/70 text-sm leading-relaxed">O kit foi desenvolvido para crianças de 18 meses a 4 anos. A maioria está pronta entre 2 e 3 anos, mas cada criança tem seu tempo.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-blush/20 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-medium text-dark hover:text-rose transition-colors">
+          Funciona para crianças com atraso no desenvolvimento?<span class="faq-icon text-rose font-bold text-xl">+</span>
+        </summary>
+        <p class="px-6 pb-5 text-dark/70 text-sm leading-relaxed">SIM! Crianças com atrasos se beneficiam MUITO de rotinas visuais. A previsibilidade ajuda no processo. Consulte o pediatra sobre o momento ideal.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-blush/20 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-medium text-dark hover:text-rose transition-colors">
+          E se meu filho tiver muito medo do vaso?<span class="faq-icon text-rose font-bold text-xl">+</span>
+        </summary>
+        <p class="px-6 pb-5 text-dark/70 text-sm leading-relaxed">O kit foi pensado exatamente para isso! O quadrinho "De Quem é a Vez" e a historinha "Tchau Fraldinha" trabalham o medo de forma lúdica e gradual.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-blush/20 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-medium text-dark hover:text-rose transition-colors">
+          Posso usar com menino E menina?<span class="faq-icon text-rose font-bold text-xl">+</span>
+        </summary>
+        <p class="px-6 pb-5 text-dark/70 text-sm leading-relaxed">SIM! O kit vem com versão azul (menino) e rosa (menina). Se tiver dois filhos, pode usar para ambos.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-blush/20 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-medium text-dark hover:text-rose transition-colors">
+          Preciso imprimir em gráfica?<span class="faq-icon text-rose font-bold text-xl">+</span>
+        </summary>
+        <p class="px-6 pb-5 text-dark/70 text-sm leading-relaxed">Não! Pode imprimir em casa, em papel comum. Incluímos dicas de impressão econômica para você economizar ainda mais.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="relative overflow-hidden bg-gradient-to-br from-dark via-brown/80 to-dark py-24 px-6 text-center">
+  <div class="max-w-2xl mx-auto relative z-10">
+    <h2 class="font-serif text-3xl md:text-4xl font-bold text-white mb-6">Quanto Vale <span class="text-blush">Sua Paz?</span></h2>
+    <p class="text-white/70 text-base leading-relaxed mb-10">Invista <strong class="text-blush">R$47</strong> — menos que 1 pacote de fraldas — e tenha um sistema COMPLETO que transforma o desfralde em uma experiência leve, divertida e sem trauma.</p>
+    <a href="#oferta" class="btn-shimmer btn-pulse inline-block text-white font-bold text-base px-12 py-5 rounded-full shadow-2xl hover:scale-105 transition-transform duration-200">Quero Desfraldar Meu Filho Agora ✨</a>
+    <p class="text-white/40 text-xs mt-5">🔒 Compra segura · Acesso imediato · Garantia de 7 dias</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white/60 py-10 px-6 text-center text-sm">
+  <p class="font-serif text-xl text-rose mb-3 font-bold">Colo de Mae</p>
+  <p class="text-white/40 text-xs mb-5">Mais do que dicas, um colo para maes reais.</p>
+  <a href="index.html" class="text-blush/70 hover:text-blush transition-colors text-xs">← Voltar à loja</a>
+  <p class="text-white/25 text-xs mt-4">2026 Colo de Mae. Todos os direitos reservados.</p>
+</footer>
+
+<script>
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => { navbar.classList.toggle('nav-scrolled', window.scrollY > 10); });
+  document.querySelectorAll('details').forEach(d => { d.addEventListener('toggle', () => { const ic = d.querySelector('.faq-icon'); if(ic) ic.textContent = d.open ? '−' : '+'; }); });
+</script>
+</body>
+</html>

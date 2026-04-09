@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bobbie Cristão Digital – Ilustrações Bíblicas | Colo de Mae</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FFF0F6',
+            blush: '#FF85C2',
+            rose: '#E8197D',
+            sage: '#00C4A7',
+            brown: '#7B2FBE',
+            offwhite: '#FFFAFC',
+            dark: '#1A0A2E',
+            maroon: '#6B1A1A',
+            gold: '#D4A017',
+            warmtan: '#F5E6D0'
+          },
+          fontFamily: {
+            playfair: ['"Playfair Display"', 'serif'],
+            poppins: ['Poppins', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes shimmer {
+      0%   { background-position: -400px 0; }
+      100% { background-position: 400px 0; }
+    }
+    @keyframes pulseBorder {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(212,160,23,0.6); }
+      50%       { box-shadow: 0 0 0 14px rgba(212,160,23,0); }
+    }
+
+    .fade-up { animation: fadeUp 0.7s ease both; }
+
+    .btn-shimmer {
+      background: linear-gradient(90deg, #D4A017, #6B1A1A, #D4A017);
+      background-size: 200% auto;
+      animation: shimmer 2.5s linear infinite;
+      color: #fff;
+      font-weight: 700;
+      border-radius: 9999px;
+      transition: transform 0.2s;
+    }
+    .btn-shimmer:hover { transform: scale(1.04); }
+
+    .btn-pulse { animation: pulseBorder 2s infinite; }
+
+    .card-hover {
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .card-hover:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    }
+
+    .hero-bg {
+      background-image: url('https://patriciaroberta.com.br/wp-content/uploads/2025/05/Agrupar-1882.png');
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+    .hero-bg::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(26,10,46,0.88) 0%, rgba(107,26,26,0.75) 100%);
+    }
+    .hero-bg > * { position: relative; z-index: 1; }
+
+    .guarantee-badge {
+      border: 3px solid #D4A017;
+      border-radius: 1rem;
+    }
+  </style>
+</head>
+<body class="bg-offwhite text-dark">
+
+  <!-- NAVBAR -->
+  <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-yellow-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="text-sm font-semibold text-maroon hover:underline flex items-center gap-1">
+        ← Voltar à loja
+      </a>
+      <span class="font-playfair font-bold text-dark text-lg">Colo de Mae</span>
+      <a href="#oferta" class="btn-shimmer text-xs px-4 py-2 hidden sm:inline-block">Quero agora</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-bg py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center gap-10">
+      <div class="flex-1 fade-up text-white">
+        <span class="inline-block bg-yellow-600 text-white text-xs font-bold px-4 py-1 rounded-full mb-4">✝️ Cristão</span>
+        <h1 class="text-3xl md:text-5xl font-playfair font-black leading-tight mb-5">
+          ILUSTRAÇÕES BÍBLICAS EXCLUSIVAS PARA DOWNLOAD IMEDIATO: <span class="text-yellow-400">PARTICIPE DO FENÔMENO BOBBIE COM PROPÓSITO ESPIRITUAL</span>
+        </h1>
+        <p class="text-lg text-white/90 mb-6">
+          39 ilustrações Bobbie com temas bíblicos para a família toda. Impressão ilimitada para usar em casa, escola dominical, células e retiros.
+        </p>
+        <div class="flex flex-wrap gap-3 mb-8 text-sm font-semibold">
+          <span class="bg-white/20 backdrop-blur rounded-full px-4 py-1 border border-white/30">✅ Impressão ilimitada</span>
+          <span class="bg-white/20 backdrop-blur rounded-full px-4 py-1 border border-white/30">✅ Escola dominical & família</span>
+          <span class="bg-white/20 backdrop-blur rounded-full px-4 py-1 border border-white/30">✅ Download imediato</span>
+        </div>
+        <a href="#oferta" class="btn-shimmer btn-pulse inline-block px-8 py-4 text-base uppercase tracking-wide shadow-lg">
+          QUERO AS ILUSTRAÇÕES BÍBLICAS ✝️
+        </a>
+      </div>
+      <div class="flex-1 flex justify-center">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/05/MOCKUP-GERAL-BG1.webp"
+             alt="Bobbie Cristão Digital – Ilustrações Bíblicas"
+             class="w-full max-w-md rounded-2xl shadow-2xl" />
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF STRIP -->
+  <section class="bg-dark text-white py-5">
+    <div class="max-w-5xl mx-auto px-4 flex flex-wrap justify-center gap-8 text-center text-sm font-semibold">
+      <div>⭐ <span class="text-yellow-400">4.9/5</span> de avaliação</div>
+      <div>👨‍👩‍👧 <span class="text-yellow-400">+5.000</span> famílias cristãs</div>
+      <div>✝️ <span class="text-yellow-400">39</span> ilustrações bíblicas</div>
+      <div>✅ <span class="text-yellow-400">7 dias</span> de garantia</div>
+    </div>
+  </section>
+
+  <!-- PAIN POINTS -->
+  <section class="bg-warmtan py-16 md:py-20">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h2 class="text-3xl md:text-4xl font-playfair font-bold text-dark mb-4">Como mãe cristã, você sabe o desafio:</h2>
+      <p class="text-gray-600 mb-10">Você quer transmitir valores bíblicos, mas a realidade é desafiadora</p>
+      <div class="space-y-4 text-left">
+        <div class="bg-white rounded-2xl p-5 shadow-sm flex items-start gap-4 card-hover">
+          <span class="text-2xl">😔</span>
+          <p class="text-gray-700">Encontrar materiais cristãos que <strong>realmente engajem</strong> as crianças</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-sm flex items-start gap-4 card-hover">
+          <span class="text-2xl">📱</span>
+          <p class="text-gray-700"><strong>Competir com a tecnologia</strong> na hora de ensinar valores bíblicos</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-sm flex items-start gap-4 card-hover">
+          <span class="text-2xl">👨‍👩‍👧</span>
+          <p class="text-gray-700">Encontrar atividades que <strong>unam a família</strong> em torno da Palavra</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-sm flex items-start gap-4 card-hover">
+          <span class="text-2xl">💰</span>
+          <p class="text-gray-700"><strong>Pagar caro</strong> por materiais cristãos de qualidade que logo acabam</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRESS COVERAGE -->
+  <section class="bg-offwhite py-16 md:py-20">
+    <div class="max-w-5xl mx-auto px-4 text-center">
+      <span class="inline-block bg-yellow-100 text-yellow-800 text-xs font-bold px-4 py-1 rounded-full mb-4 uppercase tracking-wider">Na Mídia</span>
+      <h2 class="text-3xl md:text-4xl font-playfair font-bold text-dark mb-4">A Febre Bobbie que Está Conquistando o Brasil</h2>
+      <p class="text-gray-500 mb-10">Os maiores veículos de comunicação falando sobre este fenômeno</p>
+      <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="rounded-xl overflow-hidden shadow-md card-hover">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/05/Febre-Bobbie-Goods-vendas-chegam-a-150-mil-no-Brasil-05-03-2025_06_13_PM.webp"
+               alt="Febre Bobbie – Vendas 150 mil" class="w-full h-44 object-cover" />
+        </div>
+        <div class="rounded-xl overflow-hidden shadow-md card-hover">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/05/Bobbie-Goods-marca-de-livros-para-colorir-viraliza-e-impulsiona-faturamento-de-negocios-no-Brasil-Negocios-PEGN-05-03-2025_06_18_PM.webp"
+               alt="Bobbie – PEGN" class="w-full h-44 object-cover" />
+        </div>
+        <div class="rounded-xl overflow-hidden shadow-md card-hover">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/05/Bobbie-Goods-Conheca-a-nova-febre-da-internet-que-encanta-de-criancas-a-idosos-abc-05-03-2025_06_19_PM.webp"
+               alt="Bobbie – ABC" class="w-full h-44 object-cover" />
+        </div>
+        <div class="rounded-xl overflow-hidden shadow-md card-hover">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/05/5-motivos-para-vestibulandos-se-rende-Guia-do-Estudante-05-03-2025_06_16_PM.webp"
+               alt="Bobbie – Guia do Estudante" class="w-full h-44 object-cover" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT -->
+  <section class="bg-warmtan py-16 md:py-20">
+    <div class="max-w-5xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-playfair font-bold text-center text-dark mb-4">O que você recebe</h2>
+      <p class="text-center text-gray-500 mb-10">Uma coleção bíblica completa para toda a família</p>
+      <div class="flex flex-col md:flex-row items-center gap-10 mb-14">
+        <div class="flex-1">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/05/CRISTAO-scaled.webp"
+               alt="Coleção Bobbie Cristão" class="w-full rounded-2xl shadow-xl" />
+        </div>
+        <div class="flex-1 space-y-3">
+          <div class="flex items-center gap-3 bg-white rounded-xl p-4 shadow-sm">
+            <span class="text-2xl">✝️</span>
+            <p class="font-semibold text-dark">20+ Ilustrações do Antigo Testamento</p>
+          </div>
+          <div class="flex items-center gap-3 bg-white rounded-xl p-4 shadow-sm">
+            <span class="text-2xl">✨</span>
+            <p class="font-semibold text-dark">Ilustrações da Vida de Jesus</p>
+          </div>
+          <div class="flex items-center gap-3 bg-white rounded-xl p-4 shadow-sm">
+            <span class="text-2xl">📖</span>
+            <p class="font-semibold text-dark">Ilustrações de Parábolas e Ensinamentos</p>
+          </div>
+          <div class="flex items-center gap-3 bg-white rounded-xl p-4 shadow-sm">
+            <span class="text-2xl">📄</span>
+            <p class="font-semibold text-dark">Versão A4 / A5 / Grande para grupo e escola dominical</p>
+          </div>
+          <div class="flex items-center gap-3 bg-white rounded-xl p-4 shadow-sm">
+            <span class="text-2xl">🙏</span>
+            <p class="font-semibold text-dark">Folha de treino, texturas + Guia de uso devotional</p>
+          </div>
+        </div>
+      </div>
+      <!-- Benefits grid -->
+      <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-5">
+        <div class="bg-white rounded-2xl p-5 shadow-md card-hover text-center">
+          <div class="text-3xl mb-3">✝️</div>
+          <h3 class="font-bold text-dark mb-1">Combine Tendência e Propósito</h3>
+          <p class="text-sm text-gray-500">Bobbie + valores bíblicos</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-md card-hover text-center">
+          <div class="text-3xl mb-3">🖨️</div>
+          <h3 class="font-bold text-dark mb-1">Economize e Compartilhe</h3>
+          <p class="text-sm text-gray-500">Reimprima para família e ministério</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-md card-hover text-center">
+          <div class="text-3xl mb-3">♾️</div>
+          <h3 class="font-bold text-dark mb-1">Nunca Acaba</h3>
+          <p class="text-sm text-gray-500">Impressão ilimitada, para sempre</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-md card-hover text-center">
+          <div class="text-3xl mb-3">📚</div>
+          <h3 class="font-bold text-dark mb-1">Versátil</h3>
+          <p class="text-sm text-gray-500">Escola Dominical, células, retiros, casa</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="bg-gradient-to-br from-dark via-maroon/80 to-dark py-16 md:py-20 text-white">
+    <div class="max-w-5xl mx-auto px-4 text-center">
+      <h2 class="text-3xl md:text-4xl font-playfair font-bold mb-2">A comunidade cristã aprovou</h2>
+      <p class="text-yellow-400 mb-12">Histórias de fé e transformação</p>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-6 text-left card-hover border border-yellow-600/30">
+          <div class="text-yellow-400 text-sm mb-3">★★★★★</div>
+          <p class="italic mb-4">"Usei no Projeto Kids da nossa igreja. As crianças amaram! Muito mais engajamento que antes."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-yellow-600/40 flex items-center justify-center font-bold text-lg">S</div>
+            <div>
+              <p class="font-bold text-sm">Pastora Sandra</p>
+              <p class="text-xs text-yellow-400/80">Liderança de Crianças</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-6 text-left card-hover border border-yellow-600/30">
+          <div class="text-yellow-400 text-sm mb-3">★★★★★</div>
+          <p class="italic mb-4">"Meus filhos pedem todo domingo antes da escola dominical. Melhor compra do ano!"</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-yellow-600/40 flex items-center justify-center font-bold text-lg">D</div>
+            <div>
+              <p class="font-bold text-sm">Débora</p>
+              <p class="text-xs text-yellow-400/80">Mãe de 3 filhos · Rio de Janeiro</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-6 text-left card-hover border border-yellow-600/30">
+          <div class="text-yellow-400 text-sm mb-3">★★★★★</div>
+          <p class="italic mb-4">"Atividade perfeita para Páscoa, Natal e qualquer encontro cristão com crianças."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-yellow-600/40 flex items-center justify-center font-bold text-lg">R</div>
+            <div>
+              <p class="font-bold text-sm">Tia Ruth</p>
+              <p class="text-xs text-yellow-400/80">Professora de Escola Dominical</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BONUS -->
+  <section class="bg-warmtan py-16 md:py-20">
+    <div class="max-w-5xl mx-auto px-4 text-center">
+      <span class="inline-block bg-yellow-600 text-white text-xs font-bold px-4 py-1 rounded-full mb-4 uppercase tracking-wider">Bônus Exclusivos</span>
+      <h2 class="text-3xl md:text-4xl font-playfair font-bold text-dark mb-12">Incluído na sua compra</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/05/BONUS-1-3.webp"
+               alt="Bônus 1 – Heróis da Bíblia" class="w-full h-48 object-cover" />
+          <div class="p-5 text-left">
+            <span class="inline-block bg-yellow-100 text-yellow-800 text-xs font-bold px-3 py-1 rounded-full mb-2">BÔNUS 1 · <s class="text-gray-400">R$37,90</s> GRÁTIS</span>
+            <h3 class="font-playfair font-bold text-lg text-dark">Coleção Heróis da Bíblia</h3>
+            <p class="text-gray-500 text-sm mt-1">Personagens icônicos do Antigo e Novo Testamento</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/05/Mockup-198-scaled.webp"
+               alt="Bônus 2 – Guia Devocional em Família" class="w-full h-48 object-cover" />
+          <div class="p-5 text-left">
+            <span class="inline-block bg-yellow-100 text-yellow-800 text-xs font-bold px-3 py-1 rounded-full mb-2">BÔNUS 2 · <s class="text-gray-400">R$47,90</s> GRÁTIS</span>
+            <h3 class="font-playfair font-bold text-lg text-dark">Guia Devocional em Família</h3>
+            <p class="text-gray-500 text-sm mt-1">Atividades e reflexões para fazer juntos</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/05/BONUS-3-1-1-scaled.webp"
+               alt="Bônus 3 – Álbum Criação do Mundo" class="w-full h-48 object-cover" />
+          <div class="p-5 text-left">
+            <span class="inline-block bg-yellow-100 text-yellow-800 text-xs font-bold px-3 py-1 rounded-full mb-2">BÔNUS 3 · <s class="text-gray-400">R$39,90</s> GRÁTIS</span>
+            <h3 class="font-playfair font-bold text-lg text-dark">Álbum Criação do Mundo</h3>
+            <p class="text-gray-500 text-sm mt-1">Os 7 dias da criação em lindas ilustrações</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFER -->
+  <section id="oferta" class="bg-gradient-to-br from-dark via-maroon/70 to-dark py-16 md:py-24 text-white">
+    <div class="max-w-5xl mx-auto px-4">
+      <div class="flex flex-col md:flex-row items-center gap-12">
+        <div class="flex-1 flex justify-center">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/05/BONUS-MOCKUP-GERAL-1-scaled.webp"
+               alt="Bobbie Cristão – Pacote completo" class="w-full max-w-md rounded-2xl shadow-2xl" />
+        </div>
+        <div class="flex-1">
+          <h2 class="text-3xl md:text-4xl font-playfair font-bold mb-6">Fé + Criatividade + Família</h2>
+          <p class="text-white/80 mb-8">Tudo em um único produto que nunca acaba e pode ser compartilhado com toda a congregação.</p>
+          <div class="bg-white/10 backdrop-blur rounded-2xl p-6 mb-6 text-center border border-yellow-600/40">
+            <p class="text-sm text-yellow-400 mb-1">Livros cristãos físicos custam <span class="line-through">R$119,90</span></p>
+            <p class="text-5xl font-playfair font-black text-white">R$37,90</p>
+            <p class="text-sm text-white/70 mt-1">pagamento único · acesso imediato · impressão ilimitada</p>
+          </div>
+          <a href="#" class="btn-shimmer btn-pulse block text-center py-4 px-6 text-base uppercase tracking-wide shadow-xl mb-6 rounded-full">
+            QUERO AS ILUSTRAÇÕES BÍBLICAS ✝️
+          </a>
+          <div class="flex justify-center mb-4">
+            <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/05/7-DIAS.webp"
+                 alt="Garantia 7 dias" class="h-28" />
+          </div>
+          <p class="text-center text-sm text-white/70">🔒 Pagamento seguro · Acesso imediato · Garantia de 7 dias</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUARANTEE -->
+  <section class="bg-offwhite py-16">
+    <div class="max-w-2xl mx-auto px-4 text-center">
+      <div class="guarantee-badge p-8 inline-block w-full">
+        <div class="text-6xl mb-4">🤝</div>
+        <h2 class="text-2xl md:text-3xl font-playfair font-bold text-dark mb-3">Garantia Incondicional de 7 Dias</h2>
+        <p class="text-gray-600 leading-relaxed">Se por qualquer motivo você não gostar, devolvemos 100% do seu dinheiro. Sem burocracia, sem perguntas. Compra com total segurança.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="bg-warmtan py-16 md:py-20">
+    <div class="max-w-3xl mx-auto px-4">
+      <h2 class="text-3xl font-playfair font-bold text-center text-dark mb-10">Perguntas Frequentes</h2>
+      <div class="space-y-4">
+        <details class="bg-white rounded-xl shadow-sm p-5 cursor-pointer group">
+          <summary class="font-semibold text-dark list-none flex justify-between items-center">
+            São realmente bíblicas?
+            <span class="text-yellow-700 group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="mt-3 text-gray-600 text-sm">Sim! 39 ilustrações com temas do Antigo Testamento, Vida de Jesus e Parábolas. Conteúdo 100% alinhado com a Bíblia Sagrada.</p>
+        </details>
+        <details class="bg-white rounded-xl shadow-sm p-5 cursor-pointer group">
+          <summary class="font-semibold text-dark list-none flex justify-between items-center">
+            Posso usar na Escola Dominical?
+            <span class="text-yellow-700 group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="mt-3 text-gray-600 text-sm">Sim! A versão grande é ideal para grupos. Imprima quantas cópias quiser para todos os alunos da escola dominical.</p>
+        </details>
+        <details class="bg-white rounded-xl shadow-sm p-5 cursor-pointer group">
+          <summary class="font-semibold text-dark list-none flex justify-between items-center">
+            Qual o formato?
+            <span class="text-yellow-700 group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="mt-3 text-gray-600 text-sm">PDFs prontos para impressão em A4, A5 ou no formato grande para grupos. Compatível com qualquer impressora.</p>
+        </details>
+        <details class="bg-white rounded-xl shadow-sm p-5 cursor-pointer group">
+          <summary class="font-semibold text-dark list-none flex justify-between items-center">
+            Meu filho de 3 anos consegue usar?
+            <span class="text-yellow-700 group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="mt-3 text-gray-600 text-sm">Sim! Temos ilustrações para diferentes idades e capacidades, desde os menores até os maiores.</p>
+        </details>
+        <details class="bg-white rounded-xl shadow-sm p-5 cursor-pointer group">
+          <summary class="font-semibold text-dark list-none flex justify-between items-center">
+            Como funciona a garantia?
+            <span class="text-yellow-700 group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="mt-3 text-gray-600 text-sm">7 dias. Se não gostar, devolvemos 100% do valor pago, sem perguntas e sem burocracia. Sua satisfação é nossa prioridade.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="bg-gradient-to-r from-maroon to-dark py-16 text-white text-center">
+    <div class="max-w-2xl mx-auto px-4">
+      <div class="text-4xl mb-4">✝️</div>
+      <h2 class="text-3xl md:text-4xl font-playfair font-bold mb-4">Transmita sua fé com alegria e criatividade</h2>
+      <p class="text-white/80 mb-8">Por apenas R$37,90, leve a Palavra de Deus para o coração das crianças de forma encantadora.</p>
+      <a href="#oferta" class="btn-shimmer btn-pulse inline-block py-4 px-10 text-base uppercase tracking-wide shadow-xl hover:scale-105 transition-transform">
+        QUERO AS ILUSTRAÇÕES BÍBLICAS ✝️
+      </a>
+      <p class="mt-4 text-sm text-white/70">🔒 Pagamento 100% seguro · Garantia de 7 dias</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white/60 py-6 text-center text-sm">
+    © 2025 Colo de Mae. Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>

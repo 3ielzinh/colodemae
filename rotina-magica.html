@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rotina Mágica – Quadros Visuais TEA | Colo de Mae</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: '#FFF0F6',
+            blush: '#FF85C2',
+            rose: '#E8197D',
+            sage: '#00C4A7',
+            brown: '#7B2FBE',
+            offwhite: '#FFFAFC',
+            dark: '#1A0A2E'
+          },
+          fontFamily: {
+            playfair: ['"Playfair Display"', 'serif'],
+            poppins: ['Poppins', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes shimmer {
+      0%   { background-position: -400px 0; }
+      100% { background-position: 400px 0; }
+    }
+    @keyframes pulseBorder {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(232,25,125,0.5); }
+      50%       { box-shadow: 0 0 0 14px rgba(232,25,125,0); }
+    }
+
+    .fade-up { animation: fadeUp 0.7s ease both; }
+
+    .btn-shimmer {
+      background: linear-gradient(90deg, #E8197D, #7B2FBE, #E8197D);
+      background-size: 200% auto;
+      animation: shimmer 2.5s linear infinite;
+      color: #fff;
+      font-weight: 700;
+      border-radius: 9999px;
+      transition: transform 0.2s;
+    }
+    .btn-shimmer:hover { transform: scale(1.04); }
+
+    .btn-pulse {
+      animation: pulseBorder 2s infinite;
+    }
+
+    .card-hover {
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .card-hover:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    }
+
+    .guarantee-badge {
+      border: 3px solid #00C4A7;
+      border-radius: 1rem;
+    }
+  </style>
+</head>
+<body class="bg-offwhite text-dark">
+
+  <!-- NAVBAR -->
+  <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur border-b border-blush/30 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="index.html" class="text-sm font-semibold text-rose hover:underline flex items-center gap-1">
+        ← Voltar à loja
+      </a>
+      <span class="font-playfair font-bold text-dark text-lg">Colo de Mae</span>
+      <a href="#oferta" class="btn-shimmer text-xs px-4 py-2 hidden sm:inline-block">Quero agora</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="bg-gradient-to-br from-cream via-blush/20 to-sage/20 py-16 md:py-24">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center gap-10">
+      <div class="flex-1 fade-up">
+        <span class="inline-block bg-sage text-white text-xs font-bold px-4 py-1 rounded-full mb-4">🧩 TEA & TDAH</span>
+        <h1 class="text-3xl md:text-5xl font-playfair font-black text-dark leading-tight mb-5">
+          A Ferramenta de R$29,90 Que Está Fazendo Crianças Autistas Seguirem Rotina Sem Crises <span class="text-rose">(E Devolvendo a Paz Para Milhares de Famílias)</span>
+        </h1>
+        <p class="text-lg text-gray-700 mb-6">
+          4 quadros visuais impressos que ensinam qualquer criança com TEA ou TDAH a seguir rotina de forma independente — sem brigas, sem choros, sem crises.
+        </p>
+        <div class="flex flex-wrap gap-3 mb-8 text-sm font-semibold text-dark">
+          <span class="bg-white rounded-full px-4 py-1 shadow-sm border border-sage/30">✅ Imprime em casa</span>
+          <span class="bg-white rounded-full px-4 py-1 shadow-sm border border-sage/30">✅ 4 a 12 anos</span>
+          <span class="bg-white rounded-full px-4 py-1 shadow-sm border border-sage/30">✅ Acesso imediato</span>
+        </div>
+        <a href="#oferta" class="btn-shimmer btn-pulse inline-block px-8 py-4 text-base uppercase tracking-wide shadow-lg">
+          SIM! QUERO A ROTINA MÁGICA ✨
+        </a>
+      </div>
+      <div class="flex-1 flex justify-center">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/08/mockup-inicial-copiar.2.3.webp"
+             alt="Rotina Mágica – Quadros Visuais"
+             class="w-full max-w-md rounded-2xl shadow-2xl" />
+      </div>
+    </div>
+  </section>
+
+  <!-- SOCIAL PROOF STRIP -->
+  <section class="bg-dark text-white py-5">
+    <div class="max-w-5xl mx-auto px-4 flex flex-wrap justify-center gap-8 text-center text-sm font-semibold">
+      <div>⭐ <span class="text-blush">4.9/5</span> de avaliação</div>
+      <div>👩‍👧 <span class="text-blush">+12.000</span> famílias atendidas</div>
+      <div>🧩 <span class="text-blush">4</span> Quadros visuais profissionais</div>
+      <div>✅ Garantia dupla de <span class="text-blush">30 dias</span></div>
+    </div>
+  </section>
+
+  <!-- PAIN POINTS -->
+  <section class="bg-cream py-16 md:py-20">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h2 class="text-3xl md:text-4xl font-playfair font-bold text-dark mb-10">Você reconhece esse cenário?</h2>
+      <div class="grid md:grid-cols-3 gap-4 mb-10">
+        <div class="bg-white rounded-2xl p-5 shadow-md card-hover text-left">
+          <p class="font-bold text-rose text-lg mb-1">❌ Hora de escovar</p>
+          <p class="text-gray-700 font-semibold">→ CRISE</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-md card-hover text-left">
+          <p class="font-bold text-rose text-lg mb-1">❌ Café da manhã</p>
+          <p class="text-gray-700 font-semibold">→ RESISTÊNCIA</p>
+        </div>
+        <div class="bg-white rounded-2xl p-5 shadow-md card-hover text-left">
+          <p class="font-bold text-rose text-lg mb-1">❌ Arrumar a mochila</p>
+          <p class="text-gray-700 font-semibold">→ BIRRA</p>
+        </div>
+      </div>
+      <div class="bg-rose/10 border-l-4 border-rose rounded-xl p-6 mb-6 text-left">
+        <p class="text-xl font-bold text-dark mb-1">➡️ Resultado: <span class="text-rose">2 horas de batalha toda manhã</span></p>
+      </div>
+      <div class="bg-sage/10 border-l-4 border-sage rounded-xl p-6 mb-4 text-left">
+        <p class="text-gray-800">🧠 <strong>Crianças com TEA têm processamento visual 90% mais desenvolvido que o auditivo.</strong></p>
+      </div>
+      <div class="bg-brown/10 border-l-4 border-brown rounded-xl p-6 text-left">
+        <p class="text-gray-800">✨ <strong>Com os quadros certos, sua criança VÊ o que vem a seguir — e age sozinha.</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT SOLUTION -->
+  <section class="py-16 md:py-20 bg-offwhite">
+    <div class="max-w-5xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-playfair font-bold text-center text-dark mb-12">Conheça os 4 Quadros Visuais</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Quadro 1 -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/08/quadro-1-mockup.webp"
+               alt="Quadro 1 – Rotina Semanal" class="w-full h-56 object-cover" />
+          <div class="p-5">
+            <span class="text-xs font-bold text-sage uppercase tracking-widest">Quadro 1</span>
+            <h3 class="font-playfair font-bold text-xl text-dark mt-1 mb-2">Rotina Semanal Visual Completa</h3>
+            <p class="text-gray-600">Criança sabe EXATAMENTE o que vem a seguir. Sem surpresas = sem crises.</p>
+          </div>
+        </div>
+        <!-- Quadro 2 -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/08/quadro-2-mockup-1.webp"
+               alt="Quadro 2 – Comportamentos Positivos" class="w-full h-56 object-cover" />
+          <div class="p-5">
+            <span class="text-xs font-bold text-blush uppercase tracking-widest">Quadro 2</span>
+            <h3 class="font-playfair font-bold text-xl text-dark mt-1 mb-2">Sistema de Comportamentos Positivos</h3>
+            <p class="text-gray-600">Cada comportamento positivo = 1 estrelinha. 10 estrelinhas = recompensa escolhida!</p>
+          </div>
+        </div>
+        <!-- Quadro 3 -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/08/quadro-3-mockup.webp"
+               alt="Quadro 3 – Tarefas com Tempo" class="w-full h-56 object-cover" />
+          <div class="p-5">
+            <span class="text-xs font-bold text-rose uppercase tracking-widest">Quadro 3</span>
+            <h3 class="font-playfair font-bold text-xl text-dark mt-1 mb-2">Tarefas com Tempo Visual</h3>
+            <p class="text-gray-600">Criança VISUALIZA quanto tempo falta, reduzindo a ansiedade do "quando acaba?"</p>
+          </div>
+        </div>
+        <!-- Quadro 4 -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/08/quadro-4-mockup.webp"
+               alt="Quadro 4 – Conquistas e Motivação" class="w-full h-56 object-cover" />
+          <div class="p-5">
+            <span class="text-xs font-bold text-brown uppercase tracking-widest">Quadro 4</span>
+            <h3 class="font-playfair font-bold text-xl text-dark mt-1 mb-2">Conquistas e Motivação</h3>
+            <p class="text-gray-600">5 fichas = prêmio pequeno | 10 fichas = prêmio médio | 20 fichas = prêmio especial</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="bg-gradient-to-br from-dark via-dark to-brown/80 py-16 md:py-20 text-white">
+    <div class="max-w-5xl mx-auto px-4 text-center">
+      <h2 class="text-3xl md:text-4xl font-playfair font-bold mb-2">O que as mães estão dizendo</h2>
+      <p class="text-blush mb-12">Histórias reais de famílias transformadas</p>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-6 text-left card-hover">
+          <p class="text-4xl mb-3">❝</p>
+          <p class="italic mb-4">"Primeira vez em 3 anos que consegui cortar o cabelo dele sem crise. Os quadros mudaram TUDO na nossa rotina."</p>
+          <div class="flex items-center gap-3 mt-auto">
+            <div class="w-10 h-10 rounded-full bg-blush/40 flex items-center justify-center font-bold text-lg">M</div>
+            <div>
+              <p class="font-bold text-sm">Marina</p>
+              <p class="text-xs text-blush/80">Mãe do Theo, 5 anos, TEA nível 2</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-6 text-left card-hover">
+          <p class="text-4xl mb-3">❝</p>
+          <p class="italic mb-4">"De 15 crises por dia para ZERO em 10 dias. Não acreditei até ver."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-blush/40 flex items-center justify-center font-bold text-lg">C</div>
+            <div>
+              <p class="font-bold text-sm">Carla</p>
+              <p class="text-xs text-blush/80">Mãe dos gêmeos Pedro e Paulo, 4 anos, TDAH + TEA</p>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-6 text-left card-hover">
+          <p class="text-4xl mb-3">❝</p>
+          <p class="italic mb-4">"Ela não fala, mas agora APONTA para os quadros. Vale mais que R$1000 para nós."</p>
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-blush/40 flex items-center justify-center font-bold text-lg">P</div>
+            <div>
+              <p class="font-bold text-sm">Patrícia</p>
+              <p class="text-xs text-blush/80">Mãe da Luna, 7 anos, não-verbal</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BONUS -->
+  <section class="bg-cream py-16 md:py-20">
+    <div class="max-w-5xl mx-auto px-4 text-center">
+      <span class="inline-block bg-rose text-white text-xs font-bold px-4 py-1 rounded-full mb-4 uppercase tracking-wider">Bônus Exclusivos</span>
+      <h2 class="text-3xl md:text-4xl font-playfair font-bold text-dark mb-12">3 Bônus Especiais Incluídos</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/08/bonus-1.webp"
+               alt="Bônus 1 – Cards de Emoções TEA" class="w-full h-48 object-cover" />
+          <div class="p-5 text-left">
+            <span class="inline-block bg-rose/10 text-rose text-xs font-bold px-3 py-1 rounded-full mb-2">BÔNUS 1 · <s class="text-gray-400">R$47</s> GRÁTIS</span>
+            <h3 class="font-playfair font-bold text-lg text-dark mb-2">Cards de Emoções TEA</h3>
+            <p class="text-gray-600 text-sm">30 cards ilustrados para identificar emoções, comunicar sem falar e prevenir crises.</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/08/bonus-2.webp"
+               alt="Bônus 2 – Roteiro Visual de Crise" class="w-full h-48 object-cover" />
+          <div class="p-5 text-left">
+            <span class="inline-block bg-rose/10 text-rose text-xs font-bold px-3 py-1 rounded-full mb-2">BÔNUS 2 · <s class="text-gray-400">R$37</s> GRÁTIS</span>
+            <h3 class="font-playfair font-bold text-lg text-dark mb-2">Roteiro Visual de Crise</h3>
+            <p class="text-gray-600 text-sm">Respira fundo → Conta até 5 → Abraço apertado → Lugar calmo → Tudo bem agora</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md card-hover">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/08/bonus-3.webp"
+               alt="Bônus 3 – Guia de Implementação" class="w-full h-48 object-cover" />
+          <div class="p-5 text-left">
+            <span class="inline-block bg-rose/10 text-rose text-xs font-bold px-3 py-1 rounded-full mb-2">BÔNUS 3 · <s class="text-gray-400">R$67</s> GRÁTIS</span>
+            <h3 class="font-playfair font-bold text-lg text-dark mb-2">Guia de Implementação Sem Resistência</h3>
+            <p class="text-gray-600 text-sm">Como introduzir 1 quadro por vez, palavras exatas e adaptações por idade.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OFFER -->
+  <section id="oferta" class="bg-gradient-to-br from-dark to-brown py-16 md:py-24 text-white">
+    <div class="max-w-5xl mx-auto px-4">
+      <div class="flex flex-col md:flex-row items-center gap-12">
+        <div class="flex-1 flex justify-center">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/08/mockup-final-scaled.webp"
+               alt="Rotina Mágica – Pacote completo" class="w-full max-w-md rounded-2xl shadow-2xl" />
+        </div>
+        <div class="flex-1">
+          <h2 class="text-3xl md:text-4xl font-playfair font-bold mb-8">Tudo que você recebe hoje:</h2>
+          <ul class="space-y-3 mb-8 text-sm">
+            <li class="flex items-center gap-2"><span class="text-sage text-lg">✅</span> 4 Quadros profissionais <span class="text-blush font-bold">(R$120)</span></li>
+            <li class="flex items-center gap-2"><span class="text-sage text-lg">✅</span> 30 Cards de emoções <span class="text-blush font-bold">(R$47)</span></li>
+            <li class="flex items-center gap-2"><span class="text-sage text-lg">✅</span> Roteiro de crise <span class="text-blush font-bold">(R$37)</span></li>
+            <li class="flex items-center gap-2"><span class="text-sage text-lg">✅</span> Guia completo <span class="text-blush font-bold">(R$67)</span></li>
+            <li class="flex items-center gap-2 font-bold text-base border-t border-white/20 pt-3 mt-3"><span class="text-sage text-lg">✅</span> Total: <span class="line-through text-gray-400 ml-1">R$271</span> de valor</li>
+          </ul>
+          <div class="bg-white/10 backdrop-blur rounded-2xl p-6 mb-6 text-center">
+            <p class="text-sm text-blush mb-1">De <span class="line-through">R$271</span></p>
+            <p class="text-5xl font-playfair font-black text-white">R$29,90</p>
+            <p class="text-sm text-white/70 mt-1">pagamento único · acesso imediato</p>
+          </div>
+          <a href="#" class="btn-shimmer btn-pulse block text-center py-4 px-6 text-base uppercase tracking-wide shadow-xl mb-4 rounded-full">
+            SIM! QUERO A ROTINA MÁGICA ✨
+          </a>
+          <p class="text-center text-sm text-white/70">🔒 Pagamento seguro · Acesso imediato · Garantia dupla de 30 dias</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUARANTEE -->
+  <section class="bg-offwhite py-16">
+    <div class="max-w-2xl mx-auto px-4 text-center">
+      <div class="guarantee-badge p-8 inline-block w-full">
+        <div class="text-6xl mb-4">🛡️</div>
+        <h2 class="text-2xl md:text-3xl font-playfair font-bold text-dark mb-4">Garantia Dupla de 30 Dias</h2>
+        <div class="grid md:grid-cols-2 gap-4 text-left mt-6">
+          <div class="bg-sage/10 rounded-xl p-4">
+            <p class="font-semibold text-sage mb-1">✅ Se não funcionar</p>
+            <p class="text-gray-700 text-sm">Devolvemos 100% do investimento sem questionamentos.</p>
+          </div>
+          <div class="bg-rose/10 rounded-xl p-4">
+            <p class="font-semibold text-rose mb-1">✅ Se não reduzir crises em 50%</p>
+            <p class="text-gray-700 text-sm">Devolvemos sem perguntas. Risco zero para você.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="bg-cream py-16 md:py-20">
+    <div class="max-w-3xl mx-auto px-4">
+      <h2 class="text-3xl font-playfair font-bold text-center text-dark mb-10">Perguntas Frequentes</h2>
+      <div class="space-y-4">
+        <details class="bg-white rounded-xl shadow-sm p-5 cursor-pointer group">
+          <summary class="font-semibold text-dark list-none flex justify-between items-center">
+            Para qual faixa etária funciona?
+            <span class="text-rose group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="mt-3 text-gray-600 text-sm">2 a 12 anos com TEA, TDAH ou dificuldade de rotina. Os quadros são adaptáveis para diferentes perfis e necessidades.</p>
+        </details>
+        <details class="bg-white rounded-xl shadow-sm p-5 cursor-pointer group">
+          <summary class="font-semibold text-dark list-none flex justify-between items-center">
+            Preciso imprimir com impressora especial?
+            <span class="text-rose group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="mt-3 text-gray-600 text-sm">Não! Qualquer impressora doméstica funciona. Você pode plastificar para aumentar a durabilidade.</p>
+        </details>
+        <details class="bg-white rounded-xl shadow-sm p-5 cursor-pointer group">
+          <summary class="font-semibold text-dark list-none flex justify-between items-center">
+            Como recebo o produto?
+            <span class="text-rose group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="mt-3 text-gray-600 text-sm">Acesso imediato por email após o pagamento. O link de download fica disponível 24h por dia.</p>
+        </details>
+        <details class="bg-white rounded-xl shadow-sm p-5 cursor-pointer group">
+          <summary class="font-semibold text-dark list-none flex justify-between items-center">
+            E se meu filho recusar usar os quadros?
+            <span class="text-rose group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="mt-3 text-gray-600 text-sm">O Bônus 3 traz o protocolo exato para introdução sem resistência, com palavras e estratégias testadas por especialistas.</p>
+        </details>
+        <details class="bg-white rounded-xl shadow-sm p-5 cursor-pointer group">
+          <summary class="font-semibold text-dark list-none flex justify-between items-center">
+            Posso usar para mais de um filho?
+            <span class="text-rose group-open:rotate-180 transition-transform">▼</span>
+          </summary>
+          <p class="mt-3 text-gray-600 text-sm">Sim! O acesso é seu e você pode imprimir quantas vezes quiser para quantos filhos precisar.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="bg-gradient-to-r from-rose to-brown py-16 text-white text-center">
+    <div class="max-w-2xl mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-playfair font-bold mb-4">Sua família merece paz. Comece hoje.</h2>
+      <p class="text-white/80 mb-8">Por apenas R$29,90, transforme as manhãs da sua família para sempre.</p>
+      <a href="#oferta" class="inline-block bg-white text-rose font-bold py-4 px-10 rounded-full text-base uppercase tracking-wide shadow-xl hover:scale-105 transition-transform">
+        SIM! QUERO A ROTINA MÁGICA ✨
+      </a>
+      <p class="mt-4 text-sm text-white/70">🔒 Pagamento 100% seguro · Garantia dupla de 30 dias</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white/60 py-6 text-center text-sm">
+    © 2025 Colo de Mae. Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>

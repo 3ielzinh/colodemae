@@ -1,0 +1,462 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Colo de Mae - Mais do que dicas, um colo para maes reais.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream:    '#FFF0F6',
+            blush:    '#FF85C2',
+            rose:     '#E8197D',
+            sage:     '#00C4A7',
+            brown:    '#7B2FBE',
+            offwhite: '#FFFAFC',
+            dark:     '#1A0A2E',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans:  ['Poppins', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    @keyframes fadeUp { from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)} }
+    @keyframes shimmer { 0%{background-position:-200% center}100%{background-position:200% center} }
+    @keyframes pulseBorder { 0%,100%{box-shadow:0 0 0 0 rgba(232,25,125,.5)}50%{box-shadow:0 0 0 14px rgba(232,25,125,0)} }
+    .animate-fade-up{animation:fadeUp .7s ease both}
+    .delay-100{animation-delay:.1s}.delay-200{animation-delay:.2s}.delay-300{animation-delay:.3s}.delay-400{animation-delay:.4s}
+    .gradient-text{background:linear-gradient(135deg,#E8197D 0%,#7B2FBE 55%,#00C4A7 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .btn-shimmer{background:linear-gradient(270deg,#E8197D,#7B2FBE,#C4186A,#FF85C2,#E8197D);background-size:400% 400%;animation:shimmer 4s linear infinite}
+    .btn-pulse{animation:pulseBorder 2s ease-in-out infinite}
+    .glass{background:rgba(255,255,255,.55);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.35)}
+    .card-lift{transition:transform .25s ease,box-shadow .25s ease}
+    .card-lift:hover{transform:translateY(-6px);box-shadow:0 20px 48px rgba(58,46,46,.12)}
+    .card-glow{box-shadow:0 0 0 2px #E8197D,0 24px 64px rgba(232,25,125,.25);transition:box-shadow .3s ease}
+    .card-glow:hover{box-shadow:0 0 0 3px #7B2FBE,0 32px 80px rgba(123,47,190,.35)}
+    .nav-scrolled{box-shadow:0 4px 24px rgba(58,46,46,.08)}
+    details>summary{list-style:none}details>summary::-webkit-details-marker{display:none}
+    .faq-icon{transition:transform .3s ease}
+    .ribbon{position:absolute;top:-1px;right:24px;background:linear-gradient(135deg,#E8197D,#7B2FBE);color:white;font-size:.7rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:6px 14px 10px;clip-path:polygon(0 0,100% 0,100% 85%,50% 100%,0 85%)}
+  </style>
+</head>
+<body class="bg-offwhite text-dark font-sans antialiased">
+
+<!-- NAVBAR -->
+<header id="navbar" class="sticky top-0 z-50 bg-offwhite/90 backdrop-blur-md border-b border-blush transition-shadow duration-300">
+  <nav class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="#" class="font-serif text-xl font-bold text-brown tracking-wide select-none">Colo de <span class="text-rose">Mae</span></a>
+    <ul class="hidden md:flex items-center gap-7 text-sm font-medium text-brown/80">
+      <li><a href="#solucao" class="hover:text-rose transition-colors">O que e</a></li>
+      <li><a href="#depoimentos" class="hover:text-rose transition-colors">Depoimentos</a></li>
+      <li><a href="#oferta" class="hover:text-rose transition-colors">Oferta</a></li>
+      <li><a href="#faq" class="hover:text-rose transition-colors">FAQ</a></li>
+    </ul>
+    <a href="#oferta" class="btn-shimmer btn-pulse text-white text-sm font-semibold px-6 py-2.5 rounded-full shadow-lg hover:scale-105 transition-transform duration-200">Quero participar</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="hero" class="relative overflow-hidden bg-gradient-to-br from-cream via-blush/30 to-sage/30 py-28 px-6">
+  <div class="absolute top-0 right-0 w-96 h-96 bg-rose/20 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3 pointer-events-none"></div>
+  <div class="absolute bottom-0 left-0 w-80 h-80 bg-brown/15 rounded-full blur-3xl translate-y-1/3 -translate-x-1/4 pointer-events-none"></div>
+  <div class="absolute top-1/2 left-1/2 w-64 h-64 bg-sage/20 rounded-full blur-3xl -translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
+  <div class="relative max-w-3xl mx-auto text-center">
+    <span class="animate-fade-up inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm text-rose text-xs font-semibold uppercase tracking-widest px-5 py-2 rounded-full border border-rose/30 shadow-sm mb-8">
+      <span class="w-2 h-2 rounded-full bg-rose animate-pulse"></span>
+      Comunidade para maes reais
+    </span>
+    <h1 class="animate-fade-up delay-100 font-serif text-5xl md:text-6xl text-dark leading-tight mb-6">
+      Maternidade nao precisa ser<br/><em class="gradient-text not-italic">vivida sozinha</em>
+    </h1>
+    <p class="animate-fade-up delay-200 text-brown/80 text-lg max-w-xl mx-auto mb-10 leading-relaxed">
+      Mais do que dicas, o <strong class="text-brown font-semibold">Colo de Mae</strong> e o lugar onde voce encontra acolhimento, suporte e uma comunidade que realmente entende o que voce esta vivendo.
+    </p>
+    <div class="animate-fade-up delay-300 flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="#oferta" class="btn-shimmer btn-pulse text-white font-semibold text-base px-10 py-4 rounded-full shadow-xl hover:scale-105 transition-transform duration-200">Quero fazer parte</a>
+      <a href="#solucao" class="bg-white/60 backdrop-blur text-brown font-medium text-base px-8 py-4 rounded-full border border-blush hover:bg-white transition-all duration-200">Saiba mais</a>
+    </div>
+    <div class="animate-fade-up delay-400 mt-10 flex flex-wrap items-center justify-center gap-6 text-xs text-brown/80 font-semibold">
+      <span class="flex items-center gap-1 bg-white/70 rounded-full px-4 py-1.5 border border-rose/20">🔒 Compra 100% segura</span>
+      <span class="flex items-center gap-1 bg-white/70 rounded-full px-4 py-1.5 border border-sage/30">✅ 7 dias de garantia</span>
+      <span class="flex items-center gap-1 bg-white/70 rounded-full px-4 py-1.5 border border-brown/20">💳 Parcele em ate 12x</span>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF STRIP -->
+<div class="bg-white py-10 border-y-2 border-rose/20">
+  <div class="max-w-4xl mx-auto px-6">
+    <div class="flex flex-wrap items-center justify-center gap-8 md:gap-16">
+      <div class="text-center"><p class="font-serif text-3xl font-bold text-rose">+2.400</p><p class="text-xs text-brown/60 font-medium uppercase tracking-wider mt-1">Maes na comunidade</p></div>
+      <div class="w-px h-10 bg-blush/50 hidden md:block"></div>
+      <div class="text-center"><p class="font-serif text-3xl font-bold text-brown">98%</p><p class="text-xs text-brown/60 font-medium uppercase tracking-wider mt-1">De satisfacao</p></div>
+      <div class="w-px h-10 bg-blush/50 hidden md:block"></div>
+      <div class="text-center"><p class="font-serif text-3xl font-bold text-sage">+120</p><p class="text-xs text-brown/60 font-medium uppercase tracking-wider mt-1">Conteudos disponiveis</p></div>
+      <div class="w-px h-10 bg-blush/50 hidden md:block"></div>
+      <div class="text-center"><p class="font-serif text-3xl font-bold" style="color:#F59E0B">4.9 ★</p><p class="text-xs text-brown/60 font-medium uppercase tracking-wider mt-1">Avaliacao media</p></div>
+    </div>
+  </div>
+</div>
+
+<!-- DORES -->
+<section id="dores" class="bg-gradient-to-br from-cream to-offwhite py-24 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-14">
+      <span class="text-rose text-xs font-semibold uppercase tracking-widest">Voce se identifica?</span>
+      <h2 class="font-serif text-4xl md:text-5xl text-dark mt-3">A maternidade real<br/>costuma ser assim...</h2>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+      <div class="card-lift bg-white rounded-2xl p-7 border-2 border-rose/20 shadow-sm"><div class="w-12 h-12 rounded-xl bg-rose/15 flex items-center justify-center text-2xl mb-5">😔</div><h3 class="font-semibold text-rose text-base mb-2">Solidao mesmo cercada de gente</h3><p class="text-sm text-dark/70 leading-relaxed">Ninguem ao redor parece entender de verdade o que voce esta sentindo.</p></div>
+      <div class="card-lift bg-white rounded-2xl p-7 border-2 border-brown/20 shadow-sm"><div class="w-12 h-12 rounded-xl bg-brown/10 flex items-center justify-center text-2xl mb-5">📱</div><h3 class="font-semibold text-brown text-base mb-2">Redes sociais cheias de perfeicao</h3><p class="text-sm text-dark/70 leading-relaxed">Enquanto voce ve outra mae ter tudo sob controle, voce mal consegue dormir.</p></div>
+      <div class="card-lift bg-white rounded-2xl p-7 border-2 border-brown/20 shadow-sm"><div class="w-12 h-12 rounded-xl bg-brown/10 flex items-center justify-center text-2xl mb-5">💭</div><h3 class="font-semibold text-brown text-base mb-2">Culpa constante</h3><p class="text-sm text-dark/70 leading-relaxed">Voce se sente culpada por quase tudo: trabalhar, descansar, brincar menos.</p></div>
+      <div class="card-lift bg-white rounded-2xl p-7 border-2 border-sage/30 shadow-sm"><div class="w-12 h-12 rounded-xl bg-sage/15 flex items-center justify-center text-2xl mb-5">📚</div><h3 class="font-semibold" style="color:#00A08A" >Informacao sem acolhimento</h3><p class="text-sm text-dark/70 leading-relaxed mt-2">Existem muitas dicas por ai, mas nenhuma que te faca se sentir menos sozinha.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUCAO -->
+<section id="solucao" class="bg-offwhite py-24 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-16">
+      <span class="text-rose text-xs font-semibold uppercase tracking-widest">A solucao</span>
+      <h2 class="font-serif text-4xl md:text-5xl text-dark mt-3 mb-5">O Colo de Mae foi criado<br/><span class="gradient-text">para voce</span></h2>
+      <p class="text-brown/75 text-lg max-w-lg mx-auto leading-relaxed">Um espaco seguro, caloroso e honesto onde maes reais se apoiam, crescem juntas e encontram o colo que tanto precisam.</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="card-lift relative bg-gradient-to-br from-rose/10 via-cream to-blush/20 rounded-3xl p-7 overflow-hidden border border-rose/20"><div class="absolute top-0 right-0 w-24 h-24 bg-rose/15 rounded-bl-full"></div><div class="text-4xl font-serif font-bold text-rose/40 leading-none mb-4">01</div><h3 class="font-semibold text-rose text-base mb-2">Comunidade Ativa</h3><p class="text-sm text-dark/70 leading-relaxed">Acesse um grupo exclusivo de maes que compartilham alegrias, duvidas e desafios reais.</p></div>
+      <div class="card-lift relative bg-gradient-to-br from-brown/10 via-offwhite to-blush/10 rounded-3xl p-7 overflow-hidden border border-brown/20"><div class="absolute top-0 right-0 w-24 h-24 bg-brown/10 rounded-bl-full"></div><div class="text-4xl font-serif font-bold text-brown/40 leading-none mb-4">02</div><h3 class="font-semibold text-brown text-base mb-2">Conteudo que Acolhe</h3><p class="text-sm text-dark/70 leading-relaxed">Artigos, lives e materiais produzidos com empatia que falam a lingua de quem vive a maternidade real.</p></div>
+      <div class="card-lift relative bg-gradient-to-br from-sage/15 via-offwhite to-sage/5 rounded-3xl p-7 overflow-hidden border border-sage/30" style="border-color:rgba(0,196,167,.3)"><div class="absolute top-0 right-0 w-24 h-24 bg-sage/10 rounded-bl-full"></div><div class="text-4xl font-serif font-bold text-sage/50 leading-none mb-4">03</div><h3 class="font-semibold text-sage text-base mb-2">Suporte Real</h3><p class="text-sm text-dark/70 leading-relaxed">Especialistas e mentoras que entendem a maternidade de dentro para fora.</p></div>
+      <div class="card-lift relative bg-gradient-to-br from-rose/10 via-cream to-blush/20 rounded-3xl p-7 overflow-hidden border border-rose/20"><div class="absolute top-0 right-0 w-24 h-24 bg-rose/10 rounded-bl-full"></div><div class="text-4xl font-serif font-bold text-rose/40 leading-none mb-4">04</div><h3 class="font-semibold text-rose text-base mb-2">Sem Julgamento</h3><p class="text-sm text-dark/70 leading-relaxed">Ambiente moderado e acolhedor, onde toda mae e bem-vinda do jeito que ela e.</p></div>
+      <div class="card-lift relative bg-gradient-to-br from-brown/10 via-offwhite to-blush/10 rounded-3xl p-7 overflow-hidden border border-brown/20"><div class="absolute top-0 right-0 w-24 h-24 bg-brown/10 rounded-bl-full"></div><div class="text-4xl font-serif font-bold text-brown/40 leading-none mb-4">05</div><h3 class="font-semibold text-brown text-base mb-2">Crescimento Pessoal</h3><p class="text-sm text-dark/70 leading-relaxed">Workshops, desafios e ferramentas praticas para voce se redescobrir alem da maternidade.</p></div>
+      <div class="card-lift relative bg-gradient-to-br from-sage/15 via-offwhite to-sage/5 rounded-3xl p-7 overflow-hidden" style="border:1px solid rgba(0,196,167,.3)"><div class="absolute top-0 right-0 w-24 h-24 bg-sage/10 rounded-bl-full"></div><div class="text-4xl font-serif font-bold text-sage/50 leading-none mb-4">06</div><h3 class="font-semibold text-sage text-base mb-2">Acesso Vitalicio</h3><p class="text-sm text-dark/70 leading-relaxed">Entre uma vez e fique para sempre. Novos conteudos e novas amizades chegando sempre.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PARA QUEM -->
+<section id="para-quem" class="relative overflow-hidden py-24 px-6">
+  <div class="absolute inset-0 bg-gradient-to-br from-rose/20 via-cream to-sage/20"></div>
+  <div class="absolute top-0 right-0 w-72 h-72 bg-brown/10 rounded-full blur-3xl pointer-events-none"></div>
+  <div class="relative max-w-4xl mx-auto">
+    <div class="text-center mb-14"><h2 class="font-serif text-4xl md:text-5xl text-dark">O Colo de Mae e para voce que...</h2></div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="glass rounded-2xl p-6 card-lift text-center border border-rose/20"><div class="text-3xl mb-3">🤱</div><p class="text-sm font-medium text-dark leading-relaxed">E mae de primeira viagem e esta se sentindo perdida</p></div>
+      <div class="glass rounded-2xl p-6 card-lift text-center border border-brown/20"><div class="text-3xl mb-3">💪</div><p class="text-sm font-medium text-dark leading-relaxed">Esta na maternidade ha anos e quer se reconectar consigo mesma</p></div>
+      <div class="glass rounded-2xl p-6 card-lift text-center border border-sage/30"><div class="text-3xl mb-3">🌙</div><p class="text-sm font-medium text-dark leading-relaxed">Vive noites dificeis e precisa de alguem que entenda</p></div>
+      <div class="glass rounded-2xl p-6 card-lift text-center border border-sage/30"><div class="text-3xl mb-3">🌱</div><p class="text-sm font-medium text-dark leading-relaxed">Quer crescer como mulher sem abrir mao de ser mae</p></div>
+      <div class="glass rounded-2xl p-6 card-lift text-center border border-rose/20"><div class="text-3xl mb-3">💬</div><p class="text-sm font-medium text-dark leading-relaxed">Cansa de conteudo raso e quer conversas de verdade</p></div>
+      <div class="glass rounded-2xl p-6 card-lift text-center border border-brown/20"><div class="text-3xl mb-3">🤝</div><p class="text-sm font-medium text-dark leading-relaxed">Sonha em ter uma rede de apoio genuina e afetuosa</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section id="depoimentos" class="bg-gradient-to-br from-offwhite to-cream py-24 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-14">
+      <span class="text-rose text-xs font-semibold uppercase tracking-widest">Quem ja esta dentro conta</span>
+      <h2 class="font-serif text-4xl md:text-5xl text-dark mt-3">O que as maes estao dizendo</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="card-lift bg-white rounded-3xl p-7 border-2 border-rose/20 flex flex-col">
+        <div class="text-rose tracking-wider text-sm mb-4">★★★★★</div>
+        <blockquote class="font-serif italic text-dark/80 text-base leading-relaxed flex-1 mb-6">"Finalmente encontrei um lugar onde posso ser honesta sobre a maternidade sem medo de julgamento. O Colo de Mae mudou tudo pra mim."</blockquote>
+        <div class="flex items-center gap-3"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-blush to-rose flex items-center justify-center text-white font-bold shadow-sm">A</div><div><p class="font-semibold text-sm text-rose">Ana Paula S.</p><p class="text-xs text-dark/40">Mae de 2 filhos</p></div></div>
+      </div>
+      <div class="card-lift relative bg-gradient-to-br from-rose to-brown rounded-3xl p-7 flex flex-col shadow-xl">
+        <div class="text-white/80 tracking-wider text-sm mb-4">★★★★★</div>
+        <blockquote class="font-serif italic text-white text-base leading-relaxed flex-1 mb-6">"Entrei sem expectativas e sai com amigas de coracao. A comunidade e incrivel — acolhedora, real e cheia de amor."</blockquote>
+        <div class="flex items-center gap-3"><div class="w-11 h-11 rounded-full bg-white/20 backdrop-blur flex items-center justify-center text-white font-bold shadow-sm">C</div><div><p class="font-semibold text-sm text-white">Carla M.</p><p class="text-xs text-white/60">Mae solo de 1 filho</p></div></div>
+      </div>
+      <div class="card-lift bg-white rounded-3xl p-7 border-2 border-sage/30 flex flex-col">
+        <div class="text-sage tracking-wider text-sm mb-4">★★★★★</div>
+        <blockquote class="font-serif italic text-dark/80 text-base leading-relaxed flex-1 mb-6">"Os conteudos sao ricos e praticos, mas o que me fez ficar foi a sensacao de pertencer. Aqui eu me sinto vista."</blockquote>
+        <div class="flex items-center gap-3"><div class="w-11 h-11 rounded-full bg-gradient-to-br from-sage to-brown flex items-center justify-center text-white font-bold shadow-sm">R</div><div><p class="font-semibold text-sm text-sage">Renata B.</p><p class="text-xs text-dark/40">Mae de gemeos</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOJA DE PRODUTOS -->
+<section id="oferta" class="bg-gradient-to-br from-cream via-offwhite to-blush/20 py-24 px-6">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-center mb-14 animate-[fadeUp_0.7s_ease_both]">
+      <span class="text-rose text-xs font-semibold uppercase tracking-widest">Produtos Digitais</span>
+      <h2 class="font-serif text-4xl md:text-5xl text-dark mt-3 mb-4">Nossa Loja</h2>
+      <p class="text-brown/70 text-lg max-w-xl mx-auto">Kits visuais criados com amor para transformar os momentos mais desafiadores da maternidade em leveza e alegria. 💕</p>
+    </div>
+
+    <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="animate-pulse bg-white/60 rounded-3xl h-96 border border-blush/20"></div>
+      <div class="animate-pulse bg-white/60 rounded-3xl h-96 border border-blush/20" style="animation-delay:.1s"></div>
+      <div class="animate-pulse bg-white/60 rounded-3xl h-96 border border-blush/20" style="animation-delay:.2s"></div>
+      <div class="animate-pulse bg-white/60 rounded-3xl h-96 border border-blush/20" style="animation-delay:.3s"></div>
+    </div>
+
+    <p class="text-center text-xs text-brown/50 mt-10">🔒 Compra segura &nbsp;|&nbsp; ✅ Acesso imediato &nbsp;|&nbsp; 💸 Garantia de 7 dias</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="bg-gradient-to-br from-cream to-offwhite py-24 px-6">
+  <div class="max-w-2xl mx-auto">
+    <div class="text-center mb-14">
+      <span class="text-rose text-xs font-semibold uppercase tracking-widest">Duvidas?</span>
+      <h2 class="font-serif text-4xl md:text-5xl text-dark mt-3">Perguntas frequentes</h2>
+    </div>
+    <div class="space-y-4">
+      <details class="bg-white border-2 border-rose/20 rounded-2xl overflow-hidden"><summary class="flex items-center justify-between gap-4 p-6 cursor-pointer font-semibold text-sm text-dark hover:text-rose transition-colors">Para quem e o Colo de Mae?<span class="faq-icon w-7 h-7 rounded-full bg-rose/15 flex items-center justify-center text-rose font-bold flex-shrink-0 text-lg">+</span></summary><div class="faq-body px-6 pb-6 text-sm text-dark/60 leading-relaxed border-t border-rose/10 pt-4">Para qualquer mulher que seja mae ou que esteja na jornada da maternidade. Aqui, todas sao bem-vindas.</div></details>
+      <details class="bg-white border-2 border-brown/20 rounded-2xl overflow-hidden"><summary class="flex items-center justify-between gap-4 p-6 cursor-pointer font-semibold text-sm text-dark hover:text-brown transition-colors">Como funciona o acesso?<span class="faq-icon w-7 h-7 rounded-full bg-brown/10 flex items-center justify-center text-brown font-bold flex-shrink-0 text-lg">+</span></summary><div class="faq-body px-6 pb-6 text-sm text-dark/60 leading-relaxed border-t border-brown/10 pt-4">Apos a confirmacao do pagamento, voce recebe por e-mail todas as instrucoes. O acesso e imediato!</div></details>
+      <details class="bg-white border-2 border-rose/20 rounded-2xl overflow-hidden"><summary class="flex items-center justify-between gap-4 p-6 cursor-pointer font-semibold text-sm text-dark hover:text-rose transition-colors">E se eu nao gostar?<span class="faq-icon w-7 h-7 rounded-full bg-rose/15 flex items-center justify-center text-rose font-bold flex-shrink-0 text-lg">+</span></summary><div class="faq-body px-6 pb-6 text-sm text-dark/60 leading-relaxed border-t border-rose/10 pt-4">Voce tem 7 dias de garantia total. Pediu reembolso? Devolvemos 100% sem perguntas.</div></details>
+      <details class="bg-white border-2 border-sage/30 rounded-2xl overflow-hidden"><summary class="flex items-center justify-between gap-4 p-6 cursor-pointer font-semibold text-sm text-dark hover:text-sage transition-colors">Preciso ter horario fixo?<span class="faq-icon w-7 h-7 rounded-full bg-sage/15 flex items-center justify-center text-sage font-bold flex-shrink-0 text-lg">+</span></summary><div class="faq-body px-6 pb-6 text-sm text-dark/60 leading-relaxed border-t border-sage/10 pt-4">Nao! Tudo fica disponivel quando e onde voce quiser. Lives ficam gravadas.</div></details>
+      <details class="bg-white border-2 border-brown/20 rounded-2xl overflow-hidden"><summary class="flex items-center justify-between gap-4 p-6 cursor-pointer font-semibold text-sm text-dark hover:text-brown transition-colors">O acesso expira?<span class="faq-icon w-7 h-7 rounded-full bg-brown/10 flex items-center justify-center text-brown font-bold flex-shrink-0 text-lg">+</span></summary><div class="faq-body px-6 pb-6 text-sm text-dark/60 leading-relaxed border-t border-brown/10 pt-4">Enquanto sua assinatura estiver ativa, todo o conteudo fica disponivel para voce.</div></details>
+      <details class="bg-white border-2 border-sage/30 rounded-2xl overflow-hidden"><summary class="flex items-center justify-between gap-4 p-6 cursor-pointer font-semibold text-sm text-dark hover:text-sage transition-colors">Posso pagar no cartao?<span class="faq-icon w-7 h-7 rounded-full bg-sage/15 flex items-center justify-center text-sage font-bold flex-shrink-0 text-lg">+</span></summary><div class="faq-body px-6 pb-6 text-sm text-dark/60 leading-relaxed border-t border-sage/10 pt-4">Sim! Cartao em ate 12x, boleto bancario e Pix.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section id="cta-final" class="relative overflow-hidden py-28 px-6">
+  <div class="absolute inset-0 bg-gradient-to-br from-rose via-brown to-dark"></div>
+  <div class="absolute top-0 left-1/4 w-72 h-72 bg-blush/30 rounded-full blur-3xl pointer-events-none"></div>
+  <div class="absolute bottom-0 right-1/4 w-64 h-64 bg-sage/20 rounded-full blur-3xl pointer-events-none"></div>
+  <div class="absolute top-1/3 right-10 w-48 h-48 bg-brown/40 rounded-full blur-2xl pointer-events-none"></div>
+  <div class="relative max-w-2xl mx-auto text-center">
+    <span class="inline-block bg-white/15 backdrop-blur text-white/90 text-xs font-semibold uppercase tracking-widest px-5 py-2 rounded-full border border-white/20 mb-8">Ultima chance</span>
+    <h2 class="font-serif text-4xl md:text-5xl text-white mb-6 leading-tight">Voce merece um colo<br/>de verdade.</h2>
+    <p class="text-white/75 text-lg mb-10 leading-relaxed max-w-md mx-auto">Nao espere o momento perfeito. Ele nao existe. O momento certo e agora.</p>
+    <a href="#oferta" class="inline-block bg-white text-brown font-bold text-base px-12 py-5 rounded-full shadow-2xl hover:bg-cream hover:scale-105 transition-all duration-200">Sim, quero fazer parte</a>
+    <p class="text-white/40 text-xs mt-6">Garantia de 7 dias &nbsp;·&nbsp; Compra segura &nbsp;·&nbsp; Acesso imediato</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white/60 py-12 px-6 text-center text-sm">
+  <p class="font-serif text-xl text-rose mb-3 font-bold">Colo de Mae</p>
+  <p class="text-white/40 text-xs mb-6">Mais do que dicas, um colo para maes reais.</p>
+  <div class="flex items-center justify-center gap-6 text-xs mb-6"><a href="#" class="text-blush/70 hover:text-blush transition-colors">Politica de Privacidade</a><span class="text-white/20">·</span><a href="#" class="text-blush/70 hover:text-blush transition-colors">Termos de Uso</a><span class="text-white/20">·</span><a href="#" class="text-blush/70 hover:text-blush transition-colors">Contato</a></div>
+  <p class="text-white/25 text-xs">2026 Colo de Mae. Todos os direitos reservados.</p>
+</footer>
+
+<script>
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => { navbar.classList.toggle('nav-scrolled', window.scrollY > 10); });
+  document.querySelectorAll('details').forEach(d => { d.addEventListener('toggle', () => { const ic = d.querySelector('.faq-icon'); if(ic) ic.textContent = d.open ? '-' : '+'; }); });
+
+  // ——— Loja de Produtos ———
+  const productList = [
+    {
+      file: 'ABC%20Facil.json',
+      name: 'ABC Fácil',
+      description: 'Kit visual divertido para aprender o alfabeto de forma lúdica, sem pressão e com muito amor.',
+      badge: '✏️ Aprendizado',
+      badgeClass: 'bg-sage/30 text-teal-700',
+      page: 'abc-facil.html',
+    },
+    {
+      file: 'ProdutoExpress-Desfralde%20sem%20Trauma.json',
+      name: 'Desfralde sem Trauma',
+      description: 'Sistema visual completo para tirar a fralda sem choro, sem drama e sem trauma — do jeitinho certo.',
+      badge: '🚽 Desfralde',
+      badgeClass: 'bg-rose/20 text-rose',
+      page: 'desfralde-sem-trauma.html',
+    },
+    {
+      file: 'Produto%20Express-Jogando%20e%20lendo.json',
+      name: 'Jogando e Lendo',
+      description: 'Kit para despertar o amor pela leitura através de brincadeiras criativas e envolventes.',
+      badge: '📚 Leitura',
+      badgeClass: 'bg-brown/15 text-purple-700',
+      page: 'jogando-e-lendo.html',
+    },
+    {
+      file: 'ProdutoExpress-Rotina%20sem%20Drama.json',
+      name: 'Rotina sem Drama',
+      description: 'Kit visual para criar uma rotina leve, organizada e sem conflitos no dia a dia com seu filho.',
+      badge: '🌟 Rotina',
+      badgeClass: 'bg-blush/30 text-rose',
+      page: 'rotina-sem-drama.html',
+    },
+    {
+      file: 'KIT%20OHANA%20PEDAG%C3%93GICO.json',
+      name: 'Kit Ohana Pedagógico',
+      description: 'Decoração Lilo & Stitch completa para sala de aula — 10 materiais pedagógicos que encantam do 1° dia!',
+      badge: '🌺 Decoração',
+      badgeClass: 'bg-blue-100 text-blue-700',
+      page: 'kit-ohana-pedagogico.html',
+    },
+    {
+      file: 'KIT%20PEDAG%C3%93GICO%20PRENDE%20E%20APRENDE.json',
+      name: 'Prende e Aprende',
+      description: 'Kit pedagógico com pregadores que desenvolve 15 habilidades da BNCC. 94% mais engajamento!',
+      badge: '📌 BNCC',
+      badgeClass: 'bg-sky-100 text-sky-700',
+      page: 'kit-prende-aprende.html',
+    },
+    {
+      file: 'ROTINA%20M%C3%81GICA.json',
+      name: 'Rotina Mágica',
+      description: '4 quadros visuais para crianças com TEA e TDAH seguirem rotina sem crises. Garantia dupla!',
+      badge: '🧩 TEA & TDAH',
+      badgeClass: 'bg-teal-100 text-teal-700',
+      page: 'rotina-magica.html',
+    },
+    {
+      file: 'BOBBIE%20KIDS%20DIGITAL.json',
+      name: 'Bobbie Kids Digital',
+      description: '20+ ilustrações mágicas para colorir com impressão ilimitada. Nunca mais acaba!',
+      badge: '🎨 Colorir',
+      badgeClass: 'bg-pink-100 text-pink-700',
+      page: 'bobbie-kids.html',
+    },
+    {
+      file: 'BOBBIE%20CRIST%C3%83O.json',
+      name: 'Bobbie Cristão Digital',
+      description: '39 ilustrações bíblicas para colorir — para família, escola dominical e retiros cristãos.',
+      badge: '✝️ Cristão',
+      badgeClass: 'bg-amber-100 text-amber-800',
+      page: 'bobbie-cristao.html',
+    },
+    {
+      file: 'LANCHEIRAS%20INTELIGENTES.json',
+      name: 'Lancheiras Inteligentes',
+      description: '15 lancheiras prontas com receitas testadas. Nunca mais sofra pensando no que mandar!',
+      badge: '🥗 Alimentação',
+      badgeClass: 'bg-green-100 text-green-700',
+      page: 'lancheiras-inteligentes.html',
+    },
+    {
+      file: 'KIT%20M%C3%83ES%20DE%20PRIMEIRA%20VIAGEM.json',
+      name: 'Kit Mães de Primeira Viagem',
+      description: '6 guias essenciais do 0 a 2 anos — primeiros socorros, refluxo, sono, autocuidado e mais.',
+      badge: '👶 Maternidade',
+      badgeClass: 'bg-rose/20 text-rose',
+      page: 'kit-maes-primeira-viagem.html',
+    },
+    {
+      file: 'ROTINA%20DO%20SONO.json',
+      name: 'Rotina do Sono',
+      description: 'eBook humanizado para fazer seu bebê dormir rápido e tranquilo. Baseado na ciência.',
+      badge: '🌙 Sono',
+      badgeClass: 'bg-indigo-100 text-indigo-700',
+      page: 'rotina-do-sono.html',
+    },
+    {
+      file: 'PLAYKIDS%20CRIST%C3%83O.json',
+      name: 'PlayKids Cristão',
+      description: '3 jogos bíblicos interativos para celular — Davi e Golias, Daniel, Nascimento de Jesus.',
+      badge: '✝️ Cristão',
+      badgeClass: 'bg-blue-100 text-blue-700',
+      page: 'playkids-cristao.html',
+    },
+    {
+      file: 'PLAYKIDS%20EDUCATIVO.json',
+      name: 'PlayKids Educativo',
+      description: 'Jogos educativos para celular — aprendizado real em 10 minutos por dia, sem compras in-app.',
+      badge: '🎮 Educativo',
+      badgeClass: 'bg-violet-100 text-violet-700',
+      page: 'playkids-educativo.html',
+    },
+    {
+      file: 'KIT%20DE%20ATIVIDADES%20CRIST%C3%83S.json',
+      name: 'Passatempos Bíblicos',
+      description: '8 tipos de atividades cristãs para imprimir — sopa de letras, palavras cruzadas, labirintos e mais.',
+      badge: '✝️ Fé',
+      badgeClass: 'bg-amber-100 text-amber-800',
+      page: 'kit-atividades-cristas.html',
+    },
+    {
+      file: 'CONVITES%20DE%20ANIVERS%C3%81RIO.json',
+      name: 'Convites de Aniversário',
+      description: '+15 templates premium para festas infantis. Ganhe R$1.500/semana criando e vendendo convites!',
+      badge: '🎉 Renda Extra',
+      badgeClass: 'bg-purple-100 text-purple-700',
+      page: 'convites-aniversario.html',
+    },
+    {
+      file: 'CONVITES%20DE%20CASAMENTO.json',
+      name: 'Convites de Casamento',
+      description: '28 templates de convite digital para casamento. Fature R$6.000/mês atendendo noivas!',
+      badge: '💍 Casamentos',
+      badgeClass: 'bg-green-100 text-green-700',
+      page: 'convites-casamento.html',
+    },
+    {
+      file: 'CADERNO%20DE%20ATIVIDADES%20PARA%20CRIAN%C3%87AS%20COM%20TDAH%20E%20AUTISMO.json',
+      name: 'Caderno TDAH e Autismo',
+      description: '6 cadernos especializados para professores — atividades lúdicas adaptadas para TDAH e autismo.',
+      badge: '🧠 Inclusão',
+      badgeClass: 'bg-teal-100 text-teal-700',
+      page: 'caderno-tdah-autismo.html',
+    },
+  ];
+
+  function findFirstImageUrl(elements) {
+    for (const el of (elements || [])) {
+      if (el.widgetType === 'image' && el.settings && el.settings.image && el.settings.image.url) {
+        return el.settings.image.url;
+      }
+      const found = findFirstImageUrl(el.elements);
+      if (found) return found;
+    }
+    return null;
+  }
+
+  async function loadProducts() {
+    const grid = document.getElementById('products-grid');
+    grid.innerHTML = '';
+    for (const p of productList) {
+      let imgUrl = '';
+      try {
+        const resp = await fetch(p.file);
+        const json = await resp.json();
+        imgUrl = findFirstImageUrl(json.content) || '';
+      } catch(e) { /* fallback to emoji */ }
+
+      const card = document.createElement('div');
+      card.className = 'card-lift bg-white rounded-3xl overflow-hidden border border-blush/30 shadow-md flex flex-col group animate-[fadeUp_0.6s_ease_both]';
+      card.innerHTML = `
+        <div class="relative h-56 bg-gradient-to-br from-cream to-blush/20 overflow-hidden flex items-center justify-center">
+          ${imgUrl
+            ? `<img src="${imgUrl}" alt="${p.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" onerror="this.parentElement.innerHTML='<span class=\\"text-6xl\\">📦</span>'">`
+            : '<span class="text-6xl">📦</span>'
+          }
+          <span class="absolute top-3 left-3 ${p.badgeClass} text-xs font-bold px-3 py-1 rounded-full bg-white/80 backdrop-blur-sm border border-white/40 shadow-sm">${p.badge}</span>
+        </div>
+        <div class="p-6 flex flex-col flex-1">
+          <h3 class="font-serif text-xl font-bold text-dark mb-2 leading-tight">${p.name}</h3>
+          <p class="text-sm text-dark/60 mb-5 flex-1 leading-relaxed">${p.description}</p>
+          <div class="flex items-end justify-between mb-5">
+            <div>
+              <p class="text-dark/35 text-xs line-through mb-0.5">R$ 197,00</p>
+              <div class="flex items-start gap-0.5 leading-none">
+                <span class="text-sm text-rose font-bold mt-1">R$</span>
+                <span class="text-4xl font-bold text-rose leading-none">37</span>
+              </div>
+              <p class="text-dark/50 text-xs mt-1">pagamento único</p>
+            </div>
+            <span class="inline-block bg-sage/15 text-teal-700 text-xs font-semibold px-2.5 py-1 rounded-full">✅ Imediato</span>
+          </div>
+          <a href="${p.page}" class="btn-shimmer btn-pulse block text-center text-white font-bold text-sm py-4 rounded-2xl shadow-lg hover:scale-105 transition-transform duration-200">Quero este produto ✨</a>
+        </div>
+      `;
+      grid.appendChild(card);
+    }
+  }
+
+  loadProducts();
+</script>
+
+</body>
+</html>

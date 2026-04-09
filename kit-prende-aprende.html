@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prende e Aprende – Kit Pedagógico BNCC | Colo de Mae</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream:    '#FFF0F6',
+            blush:    '#FF85C2',
+            rose:     '#E8197D',
+            sage:     '#00C4A7',
+            brown:    '#7B2FBE',
+            offwhite: '#FFFAFC',
+            dark:     '#1A0A2E',
+            pa:       '#00598F',
+            paLight:  '#9CD9FF',
+            paRed:    '#ed4332',
+            paGreen:  '#4fcd82',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans:  ['Poppins', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    html{scroll-behavior:smooth}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes shimmer{0%{background-position:-200% center}100%{background-position:200% center}}
+    @keyframes pulseBorder{0%,100%{box-shadow:0 0 0 0 rgba(0,89,143,.5)}50%{box-shadow:0 0 0 14px rgba(0,89,143,0)}}
+    .animate-fade-up{animation:fadeUp .7s ease both}
+    .delay-100{animation-delay:.1s}.delay-200{animation-delay:.2s}.delay-300{animation-delay:.3s}
+    .gradient-text{background:linear-gradient(135deg,#ed4332 0%,#00598F 55%,#4fcd82 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .btn-pa{background:linear-gradient(270deg,#00598F,#003f6b,#0080cc,#00598F);background-size:400% 400%;animation:shimmer 4s linear infinite}
+    .btn-pulse{animation:pulseBorder 2s ease-in-out infinite}
+    .glass{background:rgba(255,255,255,.55);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.35)}
+    .card-lift{transition:transform .25s ease,box-shadow .25s ease}
+    .card-lift:hover{transform:translateY(-6px);box-shadow:0 20px 48px rgba(0,89,143,.12)}
+    .nav-scrolled{box-shadow:0 4px 24px rgba(0,89,143,.1)}
+    details>summary{list-style:none}details>summary::-webkit-details-marker{display:none}
+    .faq-icon{transition:transform .3s ease}
+    .hero-bg{background-image:url('https://patriciaroberta.com.br/wp-content/uploads/2025/09/DOBRA-1.webp');background-size:cover;background-position:center top}
+  </style>
+</head>
+<body class="bg-offwhite text-dark font-sans antialiased">
+
+<!-- NAVBAR -->
+<header id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-pa/20 transition-shadow duration-300">
+  <nav class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 text-pa/70 hover:text-pa transition-colors text-sm font-medium">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+      Voltar à loja
+    </a>
+    <a href="#" class="font-serif text-xl font-bold text-pa tracking-wide select-none">Prende &amp; <span class="text-paRed">Aprende</span></a>
+    <a href="#oferta" class="btn-pa btn-pulse text-white text-sm font-semibold px-6 py-2.5 rounded-full shadow-lg hover:scale-105 transition-transform duration-200">Quero o Kit!</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="relative overflow-hidden hero-bg py-20 px-6">
+  <div class="absolute inset-0" style="background:linear-gradient(to bottom,rgba(0,89,143,.75),rgba(0,89,143,.88))"></div>
+  <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-10 items-center relative z-10">
+    <div class="animate-fade-up text-white">
+      <span class="inline-block text-white text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-5" style="background:#ed4332">📌 15 Habilidades BNCC · 3 a 8 anos</span>
+      <h1 class="font-serif text-4xl md:text-5xl font-bold leading-tight mb-5">
+        O Kit Pedagógico que Desenvolve <span style="color:#9CD9FF">15 Habilidades da BNCC</span> Simultaneamente
+      </h1>
+      <p class="text-white/85 text-lg leading-relaxed mb-7">Atividades com pregadores que revolucionam o ensino em sala de aula. <strong class="text-yellow-300">94% de aumento no engajamento</strong> — experiência multissensorial completa!</p>
+      <div class="flex flex-wrap gap-3 mb-8">
+        <span class="bg-white/20 backdrop-blur text-white text-xs font-semibold px-4 py-2 rounded-full border border-white/30">✅ 15 temas BNCC</span>
+        <span class="bg-white/20 backdrop-blur text-white text-xs font-semibold px-4 py-2 rounded-full border border-white/30">✅ Idades 3 a 8 anos</span>
+        <span class="bg-white/20 backdrop-blur text-white text-xs font-semibold px-4 py-2 rounded-full border border-white/30">✅ Acesso imediato</span>
+      </div>
+      <a href="#oferta" class="btn-pa btn-pulse inline-block text-white font-bold text-base px-10 py-4 rounded-2xl shadow-xl hover:scale-105 transition-transform duration-200">QUERO O MEU AGORA MESMO ✨</a>
+      <p class="text-white/50 text-xs mt-3">🔒 Compra segura · Garantia de 7 dias · Acesso imediato</p>
+    </div>
+    <div class="flex justify-center animate-fade-up delay-200">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/09/mockup-geral-scaled.webp" alt="Kit Prende e Aprende – Mockup Geral" class="max-w-xs md:max-w-sm w-full drop-shadow-2xl rounded-3xl" loading="eager" />
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF STRIP -->
+<div class="py-5 px-6 overflow-hidden" style="background:linear-gradient(90deg,#00598F,#ed4332,#00598F)">
+  <div class="max-w-4xl mx-auto flex flex-wrap items-center justify-center gap-8 text-white text-sm font-semibold">
+    <span>👨‍👩‍👦 +3.247 famílias</span>
+    <span class="hidden sm:block text-white/30">|</span>
+    <span>📚 15 habilidades BNCC</span>
+    <span class="hidden sm:block text-white/30">|</span>
+    <span>🧠 94% mais engajamento</span>
+    <span class="hidden sm:block text-white/30">|</span>
+    <span>🛡️ Garantia de 7 dias</span>
+  </div>
+</div>
+
+<!-- DORES -->
+<section class="bg-gradient-to-br from-sky-50 to-offwhite py-20 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="text-paRed text-xs font-semibold uppercase tracking-widest">Você reconhece essa situação?</span>
+      <h2 class="font-serif text-3xl md:text-4xl text-dark mt-3">O que acontece todo dia na sua sala de aula…</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-5">
+      <div class="card-lift bg-white rounded-2xl p-6 border-l-4 border-paRed shadow-sm flex items-start gap-3">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/09/ilustracao-de-emoji-aborrecido-com-gradiente.webp" alt="" class="w-8 h-8 flex-shrink-0 object-contain" loading="lazy" onerror="this.outerHTML='<span class=\'text-2xl flex-shrink-0\'>😣</span>'" />
+        <p class="text-dark/80 text-sm leading-relaxed">Alunos que <strong>não conseguem ficar 5 minutos concentrados</strong> nas atividades</p>
+      </div>
+      <div class="card-lift bg-white rounded-2xl p-6 border-l-4 border-pa shadow-sm flex items-start gap-3">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/09/ilustracao-de-emoji-aborrecido-com-gradiente.webp" alt="" class="w-8 h-8 flex-shrink-0 object-contain" loading="lazy" onerror="this.outerHTML='<span class=\'text-2xl flex-shrink-0\'>😓</span>'" />
+        <p class="text-dark/80 text-sm leading-relaxed">Fica <strong>horas preparando atividades</strong> que não prendem atenção da turma</p>
+      </div>
+      <div class="card-lift bg-white rounded-2xl p-6 border-l-4 border-paRed shadow-sm flex items-start gap-3">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/09/ilustracao-de-emoji-aborrecido-com-gradiente.webp" alt="" class="w-8 h-8 flex-shrink-0 object-contain" loading="lazy" onerror="this.outerHTML='<span class=\'text-2xl flex-shrink-0\'>😤</span>'" />
+        <p class="text-dark/80 text-sm leading-relaxed">Turma agitada que <strong>não para de conversar</strong> durante as explicações</p>
+      </div>
+      <div class="card-lift bg-white rounded-2xl p-6 border-l-4 border-pa shadow-sm flex items-start gap-3">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/09/ilustracao-de-emoji-aborrecido-com-gradiente.webp" alt="" class="w-8 h-8 flex-shrink-0 object-contain" loading="lazy" onerror="this.outerHTML='<span class=\'text-2xl flex-shrink-0\'>😰</span>'" />
+        <p class="text-dark/80 text-sm leading-relaxed">Pressão da coordenação por <strong>resultados melhores</strong> sem ferramentas adequadas</p>
+      </div>
+    </div>
+    <div class="mt-10 text-center bg-gradient-to-br from-sky-50 to-white rounded-3xl p-8 border border-sky-100">
+      <p class="text-lg text-dark/80 leading-relaxed max-w-2xl mx-auto">A solução <strong style="color:#ed4332">NÃO é</strong> trabalhar mais horas. É ter as <strong class="text-pa">ferramentas certas</strong> — atividades que as crianças pedem para fazer, que desenvolvem habilidades reais e que você aplica em minutos. <br/><br/>É <strong class="text-pa">EXATAMENTE</strong> isso que o Prende e Aprende entrega. 🎯</p>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUÇÃO / RECURSOS -->
+<section class="bg-offwhite py-20 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="text-paGreen text-xs font-semibold uppercase tracking-widest">Por que funciona</span>
+      <h2 class="font-serif text-3xl md:text-4xl text-dark mt-3 mb-4">Uma Metodologia Baseada em 4 Ciências</h2>
+    </div>
+    <div class="grid md:grid-cols-4 gap-5 mb-12">
+      <div class="card-lift glass rounded-2xl p-5 text-center">
+        <div class="w-12 h-12 rounded-full flex items-center justify-center text-2xl mx-auto mb-3" style="background:rgba(0,89,143,.1)">🧠</div>
+        <h4 class="font-semibold text-pa text-sm mb-1">Neurociência</h4>
+        <p class="text-xs text-dark/60">Ativa múltiplas vias neurais simultaneamente</p>
+      </div>
+      <div class="card-lift glass rounded-2xl p-5 text-center">
+        <div class="w-12 h-12 rounded-full flex items-center justify-center text-2xl mx-auto mb-3" style="background:rgba(237,67,50,.1)">🔧</div>
+        <h4 class="font-semibold text-paRed text-sm mb-1">Construtivismo</h4>
+        <p class="text-xs text-dark/60">Criança constrói o próprio conhecimento</p>
+      </div>
+      <div class="card-lift glass rounded-2xl p-5 text-center">
+        <div class="w-12 h-12 rounded-full flex items-center justify-center text-2xl mx-auto mb-3" style="background:rgba(79,205,130,.1)">👐</div>
+        <h4 class="font-semibold text-paGreen text-sm mb-1">Multissensorial</h4>
+        <p class="text-xs text-dark/60">Toque, visão e coordenação aplicados</p>
+      </div>
+      <div class="card-lift glass rounded-2xl p-5 text-center">
+        <div class="w-12 h-12 rounded-full flex items-center justify-center text-2xl mx-auto mb-3" style="background:rgba(0,89,143,.1)">📊</div>
+        <h4 class="font-semibold text-pa text-sm mb-1">Aval. Formativa</h4>
+        <p class="text-xs text-dark/60">Progresso visível, mensurável e contínuo</p>
+      </div>
+    </div>
+    <div class="text-center mb-10">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/09/RECURSOS.webp" alt="Recursos do Kit Prende e Aprende" class="max-w-xl w-full mx-auto rounded-3xl shadow-2xl" loading="lazy" onerror="this.style.display='none'" />
+    </div>
+    <div class="grid sm:grid-cols-3 gap-6 text-center">
+      <div class="bg-gradient-to-br from-sky-50 to-white rounded-2xl p-6 border border-sky-100">
+        <p class="font-serif text-4xl font-bold text-pa mb-1">3.247</p>
+        <p class="text-sm text-dark/60">famílias e professoras</p>
+      </div>
+      <div class="bg-gradient-to-br from-red-50 to-white rounded-2xl p-6 border border-red-100">
+        <p class="font-serif text-4xl font-bold text-paRed mb-1">89%</p>
+        <p class="text-sm text-dark/60">dos alunos pedem para "brincar estudando"</p>
+      </div>
+      <div class="bg-gradient-to-br from-green-50 to-white rounded-2xl p-6 border border-green-100">
+        <p class="font-serif text-4xl font-bold text-paGreen mb-1">67%</p>
+        <p class="text-sm text-dark/60">de melhoria na concentração</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 15 TEMAS BNCC -->
+<section class="bg-gradient-to-br from-sky-50 via-offwhite to-green-50 py-20 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="text-pa text-xs font-semibold uppercase tracking-widest">Conteúdo completo</span>
+      <h2 class="font-serif text-3xl md:text-4xl text-dark mt-3">15 Temas Alinhados à BNCC</h2>
+      <p class="text-dark/60 mt-3 max-w-lg mx-auto">Cada tema desenvolve habilidades específicas de forma lúdica e prazerosa</p>
+    </div>
+    <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+      <div class="card-lift bg-white rounded-xl p-4 border border-sky-100 shadow-sm text-center"><div class="text-2xl mb-2">🔢</div><h4 class="font-semibold text-pa text-sm">Matemática Divertida</h4></div>
+      <div class="card-lift bg-white rounded-xl p-4 border border-sky-100 shadow-sm text-center"><div class="text-2xl mb-2">📖</div><h4 class="font-semibold text-pa text-sm">Português Lúdico</h4></div>
+      <div class="card-lift bg-white rounded-xl p-4 border border-sky-100 shadow-sm text-center"><div class="text-2xl mb-2">🌎</div><h4 class="font-semibold text-pa text-sm">Conhecimentos Gerais</h4></div>
+      <div class="card-lift bg-white rounded-xl p-4 border border-sky-100 shadow-sm text-center"><div class="text-2xl mb-2">🧩</div><h4 class="font-semibold text-pa text-sm">Raciocínio Lógico</h4></div>
+      <div class="card-lift bg-white rounded-xl p-4 border border-sky-100 shadow-sm text-center"><div class="text-2xl mb-2">🎨</div><h4 class="font-semibold text-pa text-sm">Artes e Criatividade</h4></div>
+      <div class="card-lift bg-white rounded-xl p-4 border border-sky-100 shadow-sm text-center"><div class="text-2xl mb-2">🌱</div><h4 class="font-semibold text-pa text-sm">Ciências da Natureza</h4></div>
+      <div class="card-lift bg-white rounded-xl p-4 border border-sky-100 shadow-sm text-center"><div class="text-2xl mb-2">🤝</div><h4 class="font-semibold text-pa text-sm">Habilidades Sociais</h4></div>
+      <div class="card-lift bg-white rounded-xl p-4 border border-sky-100 shadow-sm text-center"><div class="text-2xl mb-2">🗺️</div><h4 class="font-semibold text-pa text-sm">Geografia e Espaço</h4></div>
+      <div class="card-lift bg-white rounded-xl p-4 border border-sky-100 shadow-sm text-center"><div class="text-2xl mb-2">⏰</div><h4 class="font-semibold text-pa text-sm">Tempo e Sequência</h4></div>
+      <div class="card-lift bg-white rounded-xl p-4 border border-sky-100 shadow-sm text-center"><div class="text-2xl mb-2">💪</div><h4 class="font-semibold text-pa text-sm">Psicomotricidade</h4></div>
+      <div class="card-lift bg-white rounded-xl p-4 border border-sky-100 shadow-sm text-center"><div class="text-2xl mb-2">🎵</div><h4 class="font-semibold text-pa text-sm">Música e Ritmo</h4></div>
+      <div class="card-lift bg-white rounded-xl p-4 border border-sky-100 shadow-sm text-center"><div class="text-2xl mb-2">🏠</div><h4 class="font-semibold text-pa text-sm">Vida e Família</h4></div>
+      <div class="card-lift bg-white rounded-xl p-4 border border-sky-100 shadow-sm text-center"><div class="text-2xl mb-2">🐾</div><h4 class="font-semibold text-pa text-sm">Animais e Natureza</h4></div>
+      <div class="card-lift bg-white rounded-xl p-4 border border-sky-100 shadow-sm text-center"><div class="text-2xl mb-2">🔤</div><h4 class="font-semibold text-pa text-sm">Leitura e Escrita</h4></div>
+      <div class="card-lift bg-white rounded-xl p-4 border-2 shadow-sm text-center" style="border-color:#4fcd82;background:linear-gradient(135deg,rgba(79,205,130,.1),white)"><div class="text-2xl mb-2">⭐</div><h4 class="font-semibold text-paGreen text-sm">+ Muito Mais!</h4></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="bg-gradient-to-br from-dark via-pa/80 to-dark py-20 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="text-paLight text-xs font-semibold uppercase tracking-widest">Resultados reais</span>
+      <h2 class="font-serif text-3xl md:text-4xl text-white mt-3">Professoras que Já Transformaram suas Turmas</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="card-lift glass rounded-2xl p-6">
+        <p class="text-white/80 text-sm leading-relaxed mb-5 italic">"Minha turma ficou viciada! A concentração aumentou absurdamente. Os pais não acreditaram quando contei — <strong>agora usamos em casa também.</strong>"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full flex items-center justify-center text-white font-bold text-sm" style="background:rgba(0,89,143,.5)">A</div>
+          <div><p class="text-white font-semibold text-sm">Ana Carolina S.</p><p class="text-white/40 text-xs">Professora do 1° Ano</p></div>
+        </div>
+      </div>
+      <div class="card-lift rounded-2xl p-6 border flex flex-col" style="background:linear-gradient(135deg,rgba(237,67,50,.15),rgba(0,89,143,.25));border-color:rgba(156,217,255,.3)">
+        <p class="text-white/80 text-sm leading-relaxed mb-5 italic">"Cubri 8 habilidades da BNCC em uma semana usando só o kit. A coordenação ficou impressionada. <strong>Meu planejamento nunca foi tão fácil!</strong>"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full flex items-center justify-center text-white font-bold text-sm" style="background:rgba(237,67,50,.4)">R</div>
+          <div><p class="text-white font-semibold text-sm">Roberto Silva</p><p class="text-white/40 text-xs">Professor de Ed. Infantil</p></div>
+        </div>
+      </div>
+      <div class="card-lift glass rounded-2xl p-6">
+        <p class="text-white/80 text-sm leading-relaxed mb-5 italic">"Em 3 semanas o comportamento da turma melhorou 67%. As crianças chegam na escola <strong>animadas e pedem as atividades!</strong> Inacreditável."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full flex items-center justify-center text-white font-bold text-sm" style="background:rgba(79,205,130,.4)">F</div>
+          <div><p class="text-white font-semibold text-sm">Fernanda Costa</p><p class="text-white/40 text-xs">Professora do 2° Ano</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BÔNUS -->
+<section class="bg-gradient-to-br from-offwhite to-sky-50 py-20 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="text-paRed text-xs font-semibold uppercase tracking-widest">Surpresa especial</span>
+      <h2 class="font-serif text-3xl md:text-4xl text-dark mt-3">3 Bônus Exclusivos — <span class="gradient-text">GRÁTIS!</span></h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="card-lift bg-white rounded-2xl p-6 border border-sky-100 shadow-sm text-center">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/09/BONUS-1.webp" alt="Bônus 1 – Relatórios de Evolução" class="w-full h-40 object-contain mb-4" loading="lazy" onerror="this.outerHTML='<div class=\'w-16 h-16 rounded-full bg-pa/10 flex items-center justify-center text-3xl mx-auto mb-4\'>📊</div>'" />
+        <h4 class="font-semibold text-pa mb-2">BÔNUS #1</h4>
+        <p class="font-bold text-dark mb-2">"Relatórios de Evolução"</p>
+        <p class="text-sm text-dark/60 mb-3">Acompanhe o progresso de cada aluno de forma visual e compartilhe com as famílias facilmente</p>
+        <p class="text-dark/40 text-xs line-through">Valor: R$127</p>
+        <p class="font-bold text-green-600 text-sm">GRÁTIS</p>
+      </div>
+      <div class="card-lift bg-white rounded-2xl p-6 border-2 shadow-sm text-center" style="border-color:#ed4332">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/09/BONUS-2.webp" alt="Bônus 2 – Adaptações para Inclusão" class="w-full h-40 object-contain mb-4" loading="lazy" onerror="this.outerHTML='<div class=\'w-16 h-16 rounded-full bg-paRed/10 flex items-center justify-center text-3xl mx-auto mb-4\'>🌈</div>'" />
+        <h4 class="font-semibold text-paRed mb-2">BÔNUS #2</h4>
+        <p class="font-bold text-dark mb-2">"Adaptações para Inclusão"</p>
+        <p class="text-sm text-dark/60 mb-3">Versões adaptadas para crianças com TDAH, autismo e outras necessidades especiais</p>
+        <p class="text-dark/40 text-xs line-through">Valor: R$247</p>
+        <p class="font-bold text-green-600 text-sm">GRÁTIS</p>
+      </div>
+      <div class="card-lift bg-white rounded-2xl p-6 border border-sky-100 shadow-sm text-center">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/09/BONUS-3-scaled.webp" alt="Bônus 3 – Comunicação com Famílias" class="w-full h-40 object-contain mb-4" loading="lazy" onerror="this.outerHTML='<div class=\'w-16 h-16 rounded-full bg-paGreen/10 flex items-center justify-center text-3xl mx-auto mb-4\'>💌</div>'" />
+        <h4 class="font-semibold text-paGreen mb-2">BÔNUS #3</h4>
+        <p class="font-bold text-dark mb-2">"Comunicação com Famílias"</p>
+        <p class="text-sm text-dark/60 mb-3">Templates e modelos para enviar atualizações do progresso e orientar os pais em casa</p>
+        <p class="text-dark/40 text-xs line-through">Valor: R$87</p>
+        <p class="font-bold text-green-600 text-sm">GRÁTIS</p>
+      </div>
+    </div>
+    <div class="text-center mt-8 text-sm text-dark/50">Valor total dos bônus: <span class="line-through">R$461</span> → <strong class="text-green-600">GRÁTIS para você!</strong></div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section id="oferta" class="bg-gradient-to-br from-sky-50 via-offwhite to-blue-50 py-20 px-6">
+  <div class="max-w-lg mx-auto">
+    <div class="bg-white rounded-3xl p-10 border-2 text-center shadow-2xl" style="border-color:#00598F;box-shadow:0 0 0 2px #00598F,0 24px 64px rgba(0,89,143,.2)">
+      <span class="inline-block text-white text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-5" style="background:#ed4332">🎯 Oferta Especial</span>
+      <h2 class="font-serif text-3xl font-bold text-dark mb-2">Prende e Aprende — Kit Completo</h2>
+      <p class="text-dark/50 text-sm mb-8">15 temas BNCC + 3 bônus exclusivos. Transforme sua sala agora!</p>
+
+      <div class="rounded-2xl py-7 px-6 border border-sky-100 mb-8" style="background:linear-gradient(135deg,rgba(0,89,143,.05),rgba(156,217,255,.1))">
+        <p class="text-dark/40 text-sm line-through mb-1">De R$ 683,70</p>
+        <p class="text-dark/50 text-xs mb-2">por apenas</p>
+        <div class="flex items-start justify-center gap-1">
+          <span class="font-serif text-2xl font-bold mt-2 text-pa">R$</span>
+          <span class="font-serif text-7xl font-bold text-dark leading-none">47</span>
+        </div>
+        <p class="text-dark/50 text-sm mt-2">pagamento único · acesso vitalício</p>
+        <span class="inline-block mt-2 text-white text-xs font-bold px-3 py-1 rounded-full" style="background:#ed4332">93% DE DESCONTO</span>
+      </div>
+
+      <ul class="space-y-3 mb-8 text-left">
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full flex-shrink-0 flex items-center justify-center font-bold text-xs text-white" style="background:#00598F">✓</span>15 temas pedagógicos alinhados à BNCC</li>
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full flex-shrink-0 flex items-center justify-center font-bold text-xs text-white" style="background:#00598F">✓</span>Matemática, Português, Raciocínio Lógico e mais</li>
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full flex-shrink-0 flex items-center justify-center font-bold text-xs text-white" style="background:#00598F">✓</span>Atividades multissensoriais com pregadores</li>
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full flex-shrink-0 flex items-center justify-center font-bold text-xs text-white" style="background:#ed4332">✓</span>Bônus: Relatórios de Evolução (R$127)</li>
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full flex-shrink-0 flex items-center justify-center font-bold text-xs text-white" style="background:#ed4332">✓</span>Bônus: Adaptações para Inclusão (R$247)</li>
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full flex-shrink-0 flex items-center justify-center font-bold text-xs text-white" style="background:#ed4332">✓</span>Bônus: Comunicação com Famílias (R$87)</li>
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full bg-green-500 flex-shrink-0 flex items-center justify-center font-bold text-xs text-white">✓</span>Acesso imediato após a compra</li>
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full bg-green-500 flex-shrink-0 flex items-center justify-center font-bold text-xs text-white">✓</span>Imprima quantas vezes quiser</li>
+      </ul>
+
+      <a href="#" class="btn-pa btn-pulse block text-center text-white font-bold text-base py-5 rounded-2xl shadow-lg hover:scale-105 transition-transform duration-200 mb-4">SIM, QUERO O MEU AGORA! 🎯</a>
+      <p class="text-xs text-dark/40">🔒 Compra segura · ✅ Acesso imediato · 🛡️ Garantia de 7 dias</p>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTIA -->
+<section class="bg-offwhite py-20 px-6">
+  <div class="max-w-3xl mx-auto flex flex-col md:flex-row items-center gap-10">
+    <div class="text-center md:text-left flex-shrink-0">
+      <div class="w-28 h-28 rounded-full border-4 flex items-center justify-center text-5xl mx-auto md:mx-0" style="background:linear-gradient(135deg,rgba(0,89,143,.15),rgba(79,205,130,.15));border-color:rgba(0,89,143,.4)">🛡️</div>
+    </div>
+    <div>
+      <h2 class="font-serif text-3xl font-bold text-dark mb-4">Garantia Blindada de <span class="text-pa">7 Dias</span></h2>
+      <p class="text-dark/70 leading-relaxed text-sm mb-4">Baixe e use o kit na sua sala por 7 dias. Se você não perceber:</p>
+      <ul class="space-y-2 mb-5">
+        <li class="flex items-center gap-2 text-sm text-dark/70"><span class="font-bold text-paGreen">✅</span>Alunos mais concentrados e engajados</li>
+        <li class="flex items-center gap-2 text-sm text-dark/70"><span class="font-bold text-paGreen">✅</span>Planejamento mais rápido e eficiente</li>
+        <li class="flex items-center gap-2 text-sm text-dark/70"><span class="font-bold text-paGreen">✅</span>Habilidades BNCC sendo desenvolvidas</li>
+      </ul>
+      <p class="text-dark/70 text-sm leading-relaxed">Devolvemos <strong class="text-pa">100% do seu dinheiro</strong>. Sem perguntas, sem burocracia. O risco é TODO nosso. A transformação é TODA sua.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="bg-gradient-to-br from-sky-50 to-offwhite py-20 px-6">
+  <div class="max-w-2xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="text-pa text-xs font-semibold uppercase tracking-widest">Dúvidas?</span>
+      <h2 class="font-serif text-3xl text-dark mt-3">Perguntas Frequentes</h2>
+    </div>
+    <div class="space-y-4">
+      <details class="bg-white rounded-2xl border border-sky-100 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-medium text-dark hover:text-pa transition-colors">Para qual faixa etária é indicado?<span class="faq-icon text-pa font-bold text-xl">+</span></summary>
+        <p class="px-6 pb-5 text-dark/70 text-sm leading-relaxed">Para crianças de 3 a 8 anos. As atividades cobrem Educação Infantil e os primeiros anos do Ensino Fundamental.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-sky-100 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-medium text-dark hover:text-pa transition-colors">O que são as atividades com pregadores?<span class="faq-icon text-pa font-bold text-xl">+</span></summary>
+        <p class="px-6 pb-5 text-dark/70 text-sm leading-relaxed">São cartelas impressas onde a criança usa pregadores de roupa comuns para marcar as respostas corretas. Desenvolve coordenação motora fina, concentração e raciocínio ao mesmo tempo!</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-sky-100 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-medium text-dark hover:text-pa transition-colors">Funciona para crianças com TDAH e autismo?<span class="faq-icon text-pa font-bold text-xl">+</span></summary>
+        <p class="px-6 pb-5 text-dark/70 text-sm leading-relaxed">SIM! O bônus "Adaptações para Inclusão" traz versões específicas para crianças com necessidades especiais. O aspecto multissensorial é especialmente eficaz para esse público.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-sky-100 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-medium text-dark hover:text-pa transition-colors">Precisa de materiais especiais?<span class="faq-icon text-pa font-bold text-xl">+</span></summary>
+        <p class="px-6 pb-5 text-dark/70 text-sm leading-relaxed">Apenas pregadores de roupa comuns (podem ser comprados a R$5 em qualquer mercado) e uma impressora. Isso é tudo!</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-sky-100 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-medium text-dark hover:text-pa transition-colors">Posso usar para mais de uma turma?<span class="faq-icon text-pa font-bold text-xl">+</span></summary>
+        <p class="px-6 pb-5 text-dark/70 text-sm leading-relaxed">SIM! É seu para sempre. Imprima para todas as turmas que você quiser — nenhum custo adicional.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="relative overflow-hidden py-24 px-6 text-center" style="background:linear-gradient(135deg,#00598F,#003f6b)">
+  <div class="absolute top-0 left-1/4 w-72 h-72 rounded-full blur-3xl pointer-events-none" style="background:rgba(237,67,50,.15)"></div>
+  <div class="absolute bottom-0 right-1/4 w-64 h-64 rounded-full blur-3xl pointer-events-none" style="background:rgba(79,205,130,.1)"></div>
+  <div class="max-w-2xl mx-auto relative z-10">
+    <h2 class="font-serif text-3xl md:text-4xl font-bold text-white mb-6">Sua Turma Merece Aprender de Verdade. <span style="color:#9CD9FF">E Você Merece Facilidade.</span></h2>
+    <p class="text-white/70 text-base leading-relaxed mb-10">Invista <strong class="text-yellow-300">R$47</strong> — menos que um material de papelaria — e transforme para sempre a forma como seus alunos aprendem.</p>
+    <a href="#oferta" class="inline-block text-pa font-bold text-base px-12 py-5 rounded-full shadow-2xl hover:scale-105 transition-all duration-200" style="background:white">GARANTIR AGORA ANTES QUE ACABE! 🎯</a>
+    <p class="text-white/40 text-xs mt-5">🔒 Compra segura · Acesso imediato · Garantia de 7 dias</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white/60 py-10 px-6 text-center text-sm">
+  <p class="font-serif text-xl mb-3 font-bold text-pa">Prende e Aprende</p>
+  <p class="text-white/40 text-xs mb-5">Parte da família <span class="text-rose-400">Colo de Mae</span></p>
+  <a href="index.html" class="hover:text-white transition-colors text-xs text-paLight/70">← Voltar à loja</a>
+  <p class="text-white/25 text-xs mt-4">2026 Colo de Mae. Todos os direitos reservados.</p>
+</footer>
+
+<script>
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => { navbar.classList.toggle('nav-scrolled', window.scrollY > 10); });
+  document.querySelectorAll('details').forEach(d => { d.addEventListener('toggle', () => { const ic = d.querySelector('.faq-icon'); if(ic) ic.textContent = d.open ? '−' : '+'; }); });
+</script>
+</body>
+</html>

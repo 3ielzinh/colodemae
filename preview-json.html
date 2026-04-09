@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Preview - Desfralde sem Trauma</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700&family=Golos+Text:wght@300;400;500;600;700&family=ADLaM+Display&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Montserrat', sans-serif; background: #fff; }
+    .section { width: 100%; }
+    .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+    img { max-width: 100%; height: auto; display: block; }
+
+    /* ── HERO ── */
+    .hero {
+      background-image: url('https://patriciaroberta.com.br/wp-content/uploads/2026/01/background-1.webp');
+      background-size: cover; background-position: center;
+      padding: 40px 20px 57px;
+      display: flex; flex-direction: column; align-items: center; gap: 16px;
+    }
+    .hero h1 { font-size: 30px; font-weight: 700; color: #44635B; text-align: center; line-height: 1.1; }
+    .hero .subtitle { font-size: 22px; font-weight: 600; color: #44635B; text-align: center; line-height: 1.1; max-width: 500px; }
+    .hero img { max-width: 45%; border-radius: 0; box-shadow: 0 0 10px 18px rgba(255,255,255,.5); }
+    .hero .desc { font-size: 20px; font-weight: 500; color: #44635B; text-align: center; line-height: 1.3; max-width: 580px; }
+
+    /* ── DOR ── */
+    .dor { background: #cbeae3; padding: 40px 20px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 30px; min-height: 400px; }
+    .dor-img img { width: 280px; border-radius: 47px; }
+    .dor-content { max-width: 480px; display: flex; flex-direction: column; gap: 16px; }
+    .dor-content .dor-title { font-size: 35px; font-weight: 500; color: #44635B; line-height: 1.2; }
+    .dor-content .dor-list { background: #fff; border-radius: 30px; padding: 20px; font-size: 17px; font-weight: 500; color: #44635B; line-height: 1.4; }
+    .dor-content .dor-list p { margin-bottom: 6px; }
+
+    /* ── EMPATIA ── */
+    .empatia { background: #cbeae3; padding: 40px 20px 50px; display: flex; flex-direction: column; align-items: center; gap: 24px; }
+    .empatia .card-white { background: #fff; border: 2px solid #44635B; border-radius: 30px; padding: 40px; max-width: 500px; font-size: 17px; font-weight: 500; color: #44635B; line-height: 1.4; text-align: center; }
+    .empatia .card-white p { margin-bottom: 8px; }
+    .empatia .big-text { font-size: 25px; font-weight: 600; color: #44635B; text-align: center; max-width: 600px; line-height: 1.3; }
+    .empatia img { width: 200px; border-radius: 50%; }
+
+    /* ── POR QUE FALHA ── */
+    .falha { background: #f4fbfb; padding: 30px 20px 50px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+    .falha h2 { font-size: 30px; font-weight: 600; color: #44635B; text-align: center; }
+    .falha .subtitle { font-size: 23px; font-weight: 600; color: #fff; background: #44635B; border-radius: 30px; padding: 10px 24px; text-align: center; }
+    .falha .red-box { background: #FF4949; border-radius: 30px; padding: 40px; max-width: 560px; font-size: 19px; font-weight: 500; color: #fff; line-height: 1.6; }
+    .falha .red-box p { margin-bottom: 4px; }
+    .falha .mid-text { font-size: 23px; font-weight: 600; color: #44635B; text-align: center; }
+    .falha .green-label { font-size: 23px; font-weight: 600; color: #fff; background: #44635B; border-radius: 30px; padding: 10px 24px; }
+    .falha .green-box { background: #58962A; border-radius: 30px; padding: 40px; max-width: 560px; font-size: 19px; font-weight: 500; color: #fff; line-height: 1.6; }
+    .falha .green-box p { margin-bottom: 4px; }
+
+    /* ── PRODUTO ── */
+    .produto { background: #cbeae3; padding: 40px 20px 50px; display: flex; flex-direction: column; align-items: center; gap: 20px; }
+    .produto .badge { background: #44635B; color: #fff; border-radius: 30px; padding: 8px 20px; font-family: 'ADLaM Display', sans-serif; font-size: 33px; text-align: center; }
+    .produto .prod-desc { font-size: 20px; font-weight: 500; color: #212c34; text-align: center; max-width: 700px; line-height: 1.4; }
+    .produto img.main-img { max-width: 400px; border-radius: 50%; }
+    .produto .item-box { border: 2px solid #44635B; border-radius: 30px; padding: 40px; max-width: 560px; font-size: 18px; font-weight: 500; color: #212c34; line-height: 1.8; }
+    .produto .item-box p { margin-bottom: 4px; }
+    .produto .cards-row { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; width: 100%; max-width: 760px; }
+    .produto .card-item { border-radius: 20px; padding: 20px; display: flex; align-items: center; gap: 16px; width: 100%; max-width: 680px; }
+    .produto .card-item img { width: 100px; border-radius: 16px; flex-shrink: 0; }
+    .produto .card-item .card-text h3 { font-family: 'Poppins', sans-serif; font-size: 18px; font-weight: 600; color: #fff; margin-bottom: 6px; }
+    .produto .card-item .card-text p { font-size: 14px; color: #fff; line-height: 1.5; }
+
+    /* ── DEPOIMENTOS ── */
+    .depo { background: #44635B; padding: 80px 20px 60px; display: flex; justify-content: center; }
+    .depo-inner { background: #fff; border-radius: 36px; padding: 40px; max-width: 740px; width: 100%; }
+    .depo-inner h2 { font-family: 'Poppins', sans-serif; font-size: 29px; font-weight: 600; color: #44635B; text-align: center; margin-bottom: 24px; }
+    .slide { background: #fff; border: 1px solid #2D2D2D; border-radius: 32px; padding: 20px; margin-bottom: 16px; }
+    .slide p { font-family: 'Montserrat', sans-serif; font-size: 18px; font-weight: 500; color: #000; margin-bottom: 10px; }
+    .slide .name { font-family: 'Poppins', sans-serif; font-size: 15px; font-weight: 600; color: #000; }
+
+    /* ── COMPARATIVO ── */
+    .comp { background: #cbeae3; padding: 30px 20px 50px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+    .comp h2 { font-size: 29px; font-weight: 600; color: #44635B; text-align: center; }
+    .comp-row { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
+    .comp-row .green-box { background: #58962A; border-radius: 30px; padding: 40px; width: 340px; font-size: 19px; font-weight: 500; color: #fff; line-height: 2.1; }
+    .comp-row .green-box p { margin-bottom: 2px; }
+    .comp-row .red-box { background: #FF4949; border-radius: 30px; padding: 40px; width: 340px; font-size: 19px; font-weight: 500; color: #fff; line-height: 2.1; }
+    .comp-row .red-box p { margin-bottom: 2px; }
+
+    /* ── BÔNUS ── */
+    .bonus-header { background: #f4fbfb; padding: 50px 20px 0; display: flex; justify-content: center; }
+    .bonus-header .badge { background: #44635B; color: #fff; border-radius: 30px; padding: 14px 24px; font-family: 'ADLaM Display', sans-serif; font-size: 32px; text-align: center; }
+    .bonus { background: #f4fbfb; padding: 20px 20px 40px; display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; }
+    .bonus-card { background: #cbeae3; border-radius: 20px; padding: 20px; max-width: 260px; }
+    .bonus-card img { width: 100%; border-radius: 8px; margin-bottom: 12px; }
+    .bonus-card h3 { font-family: 'Poppins', sans-serif; font-size: 18px; font-weight: 500; color: #44635B; margin-bottom: 8px; }
+    .bonus-card p { font-size: 14px; color: #575757; line-height: 1.5; }
+
+    /* ── OFERTA ── */
+    .oferta { background: #cbeae3; padding: 80px 20px 60px; display: flex; justify-content: center; }
+    .oferta-inner { background: #44635B; border-radius: 66px; padding: 40px; max-width: 680px; width: 100%; display: flex; flex-direction: column; align-items: center; gap: 16px; border: 3px dotted #fff; }
+    .oferta-inner h2 { font-size: 35px; font-weight: 600; color: #fff; text-align: center; }
+    .oferta-inner img { max-width: 90%; border-radius: 8px; }
+    .oferta-inner .lista { font-size: 18px; font-weight: 400; color: #fff; line-height: 1.5; }
+    .oferta-inner .lista p { margin-bottom: 4px; }
+    .oferta-inner .preco-box { background: #fff; border-radius: 21px; padding: 20px; text-align: center; max-width: 500px; width: 100%; font-family: 'Montserrat', sans-serif; font-size: 17px; font-weight: 500; color: #000; line-height: 1.4; }
+    .oferta-inner .preco-box p { margin-bottom: 4px; }
+    .oferta-inner .preco-big { font-size: 80px; font-weight: 500; color: #FFDF00; line-height: 1; }
+    .oferta-inner .small-text { font-size: 18px; font-weight: 400; color: #fff; text-align: center; max-width: 500px; line-height: 1.3; }
+    .btn-cta { background: linear-gradient(to right, #FFF4B9, #FFF300); border: none; border-radius: 29px; padding: 22px 60px; font-family: 'Golos Text', sans-serif; font-size: 17px; font-weight: 500; color: #44635B; letter-spacing: 2px; cursor: pointer; text-align: center; box-shadow: 0 2px 8px rgba(0,0,0,.15); }
+    .seguro { font-family: 'Golos Text', sans-serif; font-size: 12px; color: #fff; text-align: center; letter-spacing: 0.3px; text-transform: uppercase; }
+
+    /* ── GARANTIA ── */
+    .garantia { background: #FFFAF9; padding: 40px 20px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 30px; }
+    .garantia .titulo { font-family: 'Golos Text', sans-serif; font-size: 44px; font-weight: 700; color: #44635B; line-height: 0.9; max-width: 340px; letter-spacing: -0.3px; }
+    .garantia .texto { font-family: 'Golos Text', sans-serif; font-size: 17px; font-weight: 300; color: #44635B; max-width: 420px; line-height: 1.5; }
+    .garantia .texto p { margin-bottom: 6px; }
+
+    /* ── FAQ ── */
+    .faq { background: #44635B; padding: 40px 20px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
+    .faq h2 { font-size: 35px; font-weight: 800; color: #f4fbfb; text-align: center; }
+    .faq-item { background: #cbeae3; border: 2px solid #44635B; border-radius: 20px; max-width: 560px; width: 100%; overflow: hidden; }
+    .faq-item summary { font-family: 'Poppins', sans-serif; font-size: 16px; font-weight: 400; color: #44635B; padding: 16px 20px; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+    .faq-item summary::after { content: '▼'; font-size: 12px; transition: transform .2s; }
+    .faq-item[open] summary::after { transform: rotate(180deg); }
+    .faq-item .faq-answer { background: #fff; border-top: 1px solid #cbeae3; padding: 16px 20px; font-family: 'Poppins', sans-serif; font-size: 15px; font-weight: 500; color: #242422; line-height: 1.4; }
+
+    /* ── ÚLTIMA CHANCE ── */
+    .ultima { background: #cbeae3; padding: 60px 20px; display: flex; flex-direction: column; align-items: center; gap: 24px; }
+    .ultima h2 { font-family: 'Golos Text', sans-serif; font-size: 44px; font-weight: 700; color: #44635B; letter-spacing: -0.3px; text-align: center; }
+    .ultima .texto { background: #fff; border-radius: 27px; padding: 38px; max-width: 620px; font-family: 'Golos Text', sans-serif; font-size: 17px; font-weight: 300; color: #44635B; line-height: 1.5; }
+    .ultima .texto p { margin-bottom: 8px; }
+    .btn-cta2 { background: linear-gradient(to right, #cbeae3, #44635B); border: none; border-radius: 29px; padding: 22px 60px; font-family: 'Golos Text', sans-serif; font-size: 17px; font-weight: 500; color: #fff; letter-spacing: 2px; cursor: pointer; text-align: center; }
+  </style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Desfralde sem Trauma:</h1>
+  <p class="subtitle">O Kit Visual que Faz Seu Filho Largar a Fralda Sem Choro, Sem Trauma e Sem Você Precisar Implorar.</p>
+  <img src="https://patriciaroberta.com.br/wp-content/uploads/2026/01/mockup-1-2.webp" alt="Mockup" />
+  <p class="desc">O método lúdico que ajuda mães a tirarem a fralda dos filhos de forma leve, divertida e sem estresse com quadros visuais, historinha educativa e sistema de recompensas que crianças AMAM!</p>
+</section>
+
+<!-- DOR -->
+<section class="dor">
+  <div class="dor-img">
+    <img src="https://patriciaroberta.com.br/wp-content/uploads/2026/01/mae-chorando.webp" alt="Mãe" />
+  </div>
+  <div class="dor-content">
+    <p class="dor-title">Você está passando por isso agora?</p>
+    <div class="dor-list">
+      <p>😰 Tentou tirar a fralda e só teve choro, birra e acidentes pela casa toda</p>
+      <p>😰 Seu filho tem medo do vaso sanitário e não quer nem chegar perto</p>
+      <p>😰 Ele avisa que fez xixi/cocô... MAS só depois que já está na fralda</p>
+      <p>😰 A escola está cobrando o desfralde e você não sabe por onde começar</p>
+      <p>😰 Todo mundo dá palpite e nada funciona com SEU filho</p>
+    </div>
+  </div>
+</section>
+
+<!-- EMPATIA -->
+<section class="empatia">
+  <div class="card-white">
+    <p>Se você já tentou de tudo e está EXAUSTA de limpar xixi do chão...</p>
+    <p>Se sente que seu filho NUNCA vai largar essa fralda...</p>
+    <p>Se já chorou escondida de frustração…</p>
+  </div>
+  <p class="big-text"><strong>Respira.</strong> Eu tenho a solução.<br /><br />O problema NÃO é seu filho. O problema é que crianças precisam de um SISTEMA VISUAL para entender o que você espera delas.</p>
+  <img src="https://patriciaroberta.com.br/wp-content/uploads/2026/01/crianca-usando.webp" alt="Criança usando" />
+</section>
+
+<!-- POR QUE FALHA -->
+<section class="falha">
+  <h2>Por Que o Desfralde Tradicional FALHA (E Não É Culpa Sua)</h2>
+  <span class="subtitle">A maioria das mães tenta o desfralde assim:</span>
+  <div class="red-box">
+    <p>❌ Tira a fralda de uma vez e torce para dar certo</p>
+    <p>❌ Fica perguntando a cada 5 minutos: "Quer fazer xixi?"</p>
+    <p>❌ Coloca a criança no vaso mesmo ela chorando de medo</p>
+    <p>❌ Briga ou demonstra frustração quando tem acidente</p>
+    <p>❌ Compara com outras crianças: "O filho da vizinha já desfraldou!"</p>
+  </div>
+  <p class="mid-text">O resultado?<br />Criança traumatizada. Mãe esgotada. Fralda de volta.<br /><br />MAS…</p>
+  <span class="green-label">A neurociência infantil descobriu que:</span>
+  <div class="green-box">
+    <p>✅ Crianças aprendem 60.000x mais rápido com imagens do que com palavras</p>
+    <p>✅ Rotina visual elimina o medo porque a criança SABE o que vai acontecer</p>
+    <p>✅ Sistema de recompensas ativa o centro de prazer do cérebro infantil</p>
+    <p>✅ Histórias educativas normalizam o processo e tiram o "bicho-papão"</p>
+    <p>✅ Quando a criança se sente no controle, ela COOPERA voluntariamente</p>
+  </div>
+</section>
+
+<!-- PRODUTO -->
+<section class="produto">
+  <span class="badge">Apresento: Desfralde sem Trauma</span>
+  <p class="prod-desc">Kit Completo de Desfralde sem Trauma<br />O único sistema visual de desfralde desenvolvido por especialistas em desenvolvimento infantil com quadros coloridos, historinha encantadora e método passo a passo que FUNCIONA.</p>
+  <img class="main-img" src="https://patriciaroberta.com.br/wp-content/uploads/2026/01/quadro-menina-e-menino.webp" alt="Quadro" />
+  <div class="item-box">
+    <p><strong>O que você recebe:</strong></p>
+    <p>QUADRO DE ROTINA DO DESFRALDE (Segunda a Domingo)</p>
+    <p>O coração do kit! Um quadro visual COMPLETO com todas as etapas do banheiro:</p>
+    <p>🚽 Pedir para ir ao banheiro</p>
+    <p>💧 Fazer xixi no vaso</p>
+    <p>💩 Fazer cocô no vaso </p>
+    <p>🧻 Limpar o bumbum</p>
+    <p>🌊 Dar descarga </p>
+    <p>🧼 Lavar as mãos </p>
+    <p>Versão MENINO (azul) + Versão MENINA (rosa)</p>
+    <p>A criança VÊ o que precisa fazer e marca suas conquistas!</p>
+  </div>
+  <div class="cards-row">
+    <div class="card-item" style="background:#f486a9;">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2026/01/quadro-do-banheiro.webp" alt="Quadrinho" />
+      <div class="card-text">
+        <h3>QUADRINHO DO BANHEIRO "DE QUEM É A VEZ?"</h3>
+        <p>Quadro interativo para pendurar no banheiro:<br>- Personagem fofo (menino OU menina)<br>- Vaso sanitário simpático que "espera" a criança<br>- Ícones removíveis de xixi e cocô<br>- Transforma o momento do banheiro em BRINCADEIRA!</p>
+      </div>
+    </div>
+    <div class="card-item" style="background:#29B1FC;">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2026/01/ebook-tchau-fraldinha-2.webp" alt="Livrinho" />
+      <div class="card-text">
+        <h3>LIVRINHO "TCHAU, FRALDINHA!" - História Educativa</h3>
+        <p>Historinha ilustrada que ensina sobre o desfralde de forma leve e divertida.<br>- Normaliza os "acidentes" (faz parte!)<br>- Mostra que crescer é legal<br>- Final feliz que motiva a criança!</p>
+      </div>
+    </div>
+    <div class="card-item" style="background:#79D635;">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2026/01/quadros.webp" alt="Estrelinhas" />
+      <div class="card-text">
+        <h3>SISTEMA DE ACOMPANHAMENTO COM ESTRELINHAS</h3>
+        <p>Quadro semanal para registrar o progresso:<br>- Adesivos de xixi e cocô para cada conquista<br>- Estrelinhas de recompensa<br>- Celebração visual das vitórias!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="depo">
+  <div class="depo-inner">
+    <h2>O Que Mães Estão Dizendo:</h2>
+    <div class="slide">
+      <p>"Tentei 3 vezes tirar a fralda da minha filha e só tive trauma. Com o kit, em 5 dias ela estava pedindo pra ir ao banheiro SOZINHA. Eu chorei de felicidade!"</p>
+      <p class="name">— Mariana S., mãe da Valentina, 2 anos e 8 meses</p>
+    </div>
+    <div class="slide">
+      <p>"Meu filho tinha PAVOR do vaso. O quadrinho 'De Quem é a Vez' virou brincadeira e ele perdeu o medo em 3 dias. Hoje ele quer ir ao banheiro toda hora!"</p>
+      <p class="name">— Camila R., mãe do Bernardo, 3 anos</p>
+    </div>
+    <div class="slide">
+      <p>"A historinha 'Tchau Fraldinha' foi divisor de águas. Meu filho se identificou com o personagem e quis fazer igual. Desfraldou em 1 semana!"</p>
+      <p class="name">— Juliana M., mãe do Pedro, 2 anos e 5 meses</p>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARATIVO -->
+<section class="comp">
+  <h2>Por Que o Método Visual Funciona Melhor:</h2>
+  <div class="comp-row">
+    <div class="green-box">
+      <p><strong>DESFRALDE SEM TRAUMA</strong></p>
+      <p>✅ Transição gradual e respeitosa</p>
+      <p>✅ Quadro visual mostra EXATAMENTE o que fazer</p>
+      <p>✅ Personagens fofos que tiram o medo</p>
+      <p>✅ Criança aprende a PEDIR</p>
+      <p>✅ Sistema de recompensas que motiva</p>
+      <p>✅ Criança QUER participar da "brincadeira"</p>
+    </div>
+    <div class="red-box">
+      <p><strong>DESFRALDE TRADICIONAL</strong></p>
+      <p>❌ Tirar a fralda "na marra"</p>
+      <p>❌ Criança não entende o que esperam dela</p>
+      <p>❌ Medo do vaso sanitário</p>
+      <p>❌ Mãe perguntando toda hora</p>
+      <p>❌ Frustração a cada acidente</p>
+      <p>❌ Processo longo e traumático</p>
+      <p>❌ Criança resiste e chora</p>
+    </div>
+  </div>
+</section>
+
+<!-- BÔNUS -->
+<div class="bonus-header">
+  <span class="badge">BÔNUS INCRÍVEIS PARA TE AJUDAR NA SUA ROTINA</span>
+</div>
+<section class="bonus">
+  <div class="bonus-card">
+    <img src="https://patriciaroberta.com.br/wp-content/uploads/2026/01/bonus-1-3.webp" alt="Bônus 1" />
+    <h3>🎁 BÔNUS #1: CHECKLIST "MOCHILA DO DESFRALDE"</h3>
+    <p>- Lista completa do que levar na bolsa<br>- Roupas extras, sacos plásticos, lenços<br>- Trocador portátil, recompensa de emergência<br><br><del>VALOR: R$47</del><br><strong>HOJE: GRÁTIS!</strong></p>
+  </div>
+  <div class="bonus-card">
+    <img src="https://patriciaroberta.com.br/wp-content/uploads/2026/01/bonus-2-3.webp" alt="Bônus 2" />
+    <h3>🎁 BÔNUS #2: PLANNER "30 DIAS DE DESFRALDE"</h3>
+    <p>- Planejamento completo dia a dia<br>- Metas diárias realistas<br>- Fases de preparação, implementação e consolidação<br><br><del>VALOR: R$67</del><br><strong>HOJE: GRÁTIS!</strong></p>
+  </div>
+  <div class="bonus-card">
+    <img src="https://patriciaroberta.com.br/wp-content/uploads/2026/01/bonus-3_.webp" alt="Bônus 3" />
+    <h3>🎁 BÔNUS #3: CHECKLIST "PREPARANDO A CASA"</h3>
+    <p>- Lista de compras do desfralde<br>- Penico ou redutor? (prós e contras)<br>- Organização do banheiro, banquinho para os pés<br><br><del>VALOR: R$29</del><br><strong>HOJE: GRÁTIS!</strong></p>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section class="oferta">
+  <div class="oferta-inner">
+    <h2>RESUMO DO QUE VOCÊ RECEBE:</h2>
+    <img src="https://patriciaroberta.com.br/wp-content/uploads/2026/01/mockup-oferta.webp" alt="Mockup oferta" />
+    <div class="lista">
+      <p>Quadro de Rotina Semanal do Desfralde (Menino + Menina) &nbsp; R$97</p>
+      <p>Quadrinho do Banheiro "De Quem é a Vez?" &nbsp; R$47</p>
+      <p>Livrinho "Tchau, Fraldinha!" - História Educativa &nbsp; R$57</p>
+      <p>BÔNUS 1: Checklist "Mochila do Desfralde" &nbsp; R$47</p>
+      <p>BÔNUS 2: Planner "30 dias de desfralde" &nbsp; R$67</p>
+      <p>BÔNUS 3: Checklist "Preparando a casa" &nbsp; R$29</p>
+    </div>
+    <div class="preco-box">
+      <p><strong>OFERTA ESPECIAL</strong></p>
+      <p>De R$698 por apenas: R$47<br />PAGAMENTO ÚNICO</p>
+      <p>✅ Acesso imediato após a compra<br />✅ Baixe no celular ou computador<br />✅ Use para sempre, sem mensalidades<br />✅ Atualizações futuras incluídas</p>
+    </div>
+    <p class="preco-big">R$37</p>
+    <p class="small-text">Isso é menos que 1 PACOTE DE FRALDAS! E vai te fazer PARAR de comprar fraldas para sempre.</p>
+    <button class="btn-cta">QUERO DESFRALDAR MEU FILHO AGORA</button>
+    <p class="seguro">🔒 Compra segura | ✅ Acesso imediato | 💸 Garantia de satisfação</p>
+  </div>
+</section>
+
+<!-- GARANTIA -->
+<section class="garantia">
+  <p class="titulo">GARANTIA INCONDICIONAL DE 7 DIAS</p>
+  <div class="texto">
+    <p>Use o Kit Tchau Fraldinha por 7 dias completos. Se você não perceber:</p>
+    <p>✅ Seu filho mais interessado no vaso</p>
+    <p>✅ Menos resistência ao banheiro</p>
+    <p>✅ Progresso visível no quadro</p>
+    <p>✅ Redução de acidentes</p>
+    <p>✅ Você mais confiante no processo</p>
+    <p>Devolvemos 100% do seu dinheiro. Sem perguntas. Sem complicação.</p>
+    <p>O risco é TODO nosso. A economia em fraldas é TODA sua.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <h2>FAQ - PERGUNTAS FREQUENTES</h2>
+  <details class="faq-item">
+    <summary>Para qual idade funciona?</summary>
+    <div class="faq-answer">O kit foi desenvolvido para crianças de 18 meses a 4 anos. A maioria das crianças está pronta entre 2 e 3 anos, mas cada criança tem seu tempo.</div>
+  </details>
+  <details class="faq-item">
+    <summary>Funciona para crianças com atraso no desenvolvimento?</summary>
+    <div class="faq-answer">SIM! Crianças com atrasos se beneficiam MUITO de rotinas visuais. A previsibilidade ajuda no processo. Consulte o pediatra sobre o momento ideal.</div>
+  </details>
+  <details class="faq-item">
+    <summary>E se meu filho tiver MUITO medo do vaso?</summary>
+    <div class="faq-answer">O kit foi pensado exatamente para isso! O quadrinho "De Quem é a Vez" e a historinha "Tchau Fraldinha" trabalham o medo de forma lúdica e gradual.</div>
+  </details>
+  <details class="faq-item">
+    <summary>Posso usar com menino E menina?</summary>
+    <div class="faq-answer">SIM! O kit vem com versão azul (menino) e rosa (menina). Se tiver dois filhos, pode usar para ambos.</div>
+  </details>
+  <details class="faq-item">
+    <summary>Preciso imprimir em gráfica?</summary>
+    <div class="faq-answer">Não! Pode imprimir em casa, em papel comum. Incluímos dicas de impressão econômica.</div>
+  </details>
+</section>
+
+<!-- ÚLTIMA CHANCE -->
+<section class="ultima">
+  <h2>ÚLTIMA CHANCE</h2>
+  <div class="texto">
+    <p>Você tem duas escolhas agora:</p>
+    <p><strong>OPÇÃO 1:</strong> Continuar comprando fraldas todo mês, ouvindo cobranças da escola, vendo outras crianças desfraldarem enquanto seu filho ainda usa fralda…</p>
+    <p><strong>OPÇÃO 2:</strong> Investir R$37 (menos que um pacote de fraldas) e ter um sistema COMPLETO que transforma o desfralde em uma experiência leve, divertida e sem trauma.</p>
+    <p>A pergunta é: Quanto vale sua paz?</p>
+    <p>Quanto vale ver seu filho PEDINDO para ir ao banheiro?</p>
+    <p>Quanto vale parar de gastar R$200/mês em fraldas?</p>
+    <p>A resposta é: não tem preço. Mas hoje, você consegue isso por apenas R$37.</p>
+  </div>
+  <button class="btn-cta2">QUERO DESFRALDAR MEU FILHO AGORA</button>
+</section>
+
+</body>
+</html>

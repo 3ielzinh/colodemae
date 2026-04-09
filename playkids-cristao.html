@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PlayKids Cristão – Jogos Bíblicos Interativos | Colo de Mae</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { cream:'#FFF0F6', blush:'#FF85C2', rose:'#E8197D', sage:'#00C4A7', brown:'#7B2FBE', offwhite:'#FFFAFC', dark:'#1A0A2E' },
+        fontFamily: { serif:['"Playfair Display"','Georgia','serif'], sans:['Poppins','sans-serif'] }
+      }}
+    }
+  </script>
+  <style>
+    html{scroll-behavior:smooth}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes shimmer{0%{background-position:-200% center}100%{background-position:200% center}}
+    @keyframes pulseBorder{0%,100%{box-shadow:0 0 0 0 rgba(232,25,125,.5)}50%{box-shadow:0 0 0 14px rgba(232,25,125,0)}}
+    .animate-fade-up{animation:fadeUp .7s ease both}
+    .delay-200{animation-delay:.2s}
+    .gradient-text{background:linear-gradient(135deg,#E8197D 0%,#7B2FBE 55%,#00C4A7 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .btn-shimmer{background:linear-gradient(270deg,#E8197D,#7B2FBE,#C4186A,#FF85C2,#E8197D);background-size:400% 400%;animation:shimmer 4s linear infinite}
+    .btn-pulse{animation:pulseBorder 2s ease-in-out infinite}
+    .card-lift{transition:transform .25s ease,box-shadow .25s ease}
+    .card-lift:hover{transform:translateY(-6px);box-shadow:0 20px 48px rgba(58,46,46,.12)}
+    details>summary{list-style:none}details>summary::-webkit-details-marker{display:none}
+  </style>
+</head>
+<body class="bg-offwhite text-dark font-sans antialiased">
+<header class="sticky top-0 z-50 bg-offwhite/90 backdrop-blur-md border-b border-blush">
+  <nav class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 text-brown/70 hover:text-brown text-sm font-medium">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+      Voltar à loja
+    </a>
+    <span class="font-serif text-xl font-bold text-brown">Colo de <span class="text-rose">Mae</span></span>
+    <a href="#oferta" class="btn-shimmer btn-pulse text-white text-sm font-semibold px-6 py-2.5 rounded-full shadow-lg hover:scale-105 transition-transform">Quero agora</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="relative bg-gradient-to-br from-blue-900 via-indigo-800 to-purple-900 text-white overflow-hidden">
+  <div class="absolute inset-0 opacity-20" style="background-image:radial-gradient(circle, rgba(255,255,255,0.8) 1px, transparent 1px);background-size:30px 30px;"></div>
+  <div class="relative max-w-5xl mx-auto px-6 py-20 flex flex-col lg:flex-row items-center gap-12">
+    <div class="flex-1 text-center lg:text-left animate-fade-up">
+      <span class="inline-block bg-white/20 backdrop-blur-sm text-white text-sm font-semibold px-4 py-1.5 rounded-full mb-6">✝️ Cristão</span>
+      <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight mb-6">
+        Jogos Bíblicos Interativos que Ensinam Valores Cristãos Enquanto as Crianças se Divertem — <span class="text-yellow-300">10 Minutos por Dia no Celular!</span>
+      </h1>
+      <p class="text-lg text-blue-100 mb-8 max-w-xl mx-auto lg:mx-0">
+        3 jogos bíblicos exclusivos com personagens que seus filhos vão amar: Nascimento de Jesus, Davi e Golias, Daniel na Cova dos Leões.
+      </p>
+      <div class="flex flex-wrap gap-3 justify-center lg:justify-start mb-10">
+        <span class="bg-white/15 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-medium">✅ Funciona em qualquer celular</span>
+        <span class="bg-white/15 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-medium">✅ Acesso vitalício</span>
+        <span class="bg-white/15 backdrop-blur-sm px-4 py-2 rounded-full text-sm font-medium">✅ Sem compras dentro do app</span>
+      </div>
+      <a href="#oferta" class="btn-shimmer btn-pulse inline-block text-white font-bold text-lg px-10 py-4 rounded-full shadow-xl hover:scale-105 transition-transform">
+        QUERO OS JOGOS BÍBLICOS AGORA ✝️
+      </a>
+    </div>
+    <div class="flex-1 flex justify-center animate-fade-up delay-200">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/Mockup-geral-2.webp" alt="PlayKids Cristão Mockup" class="w-full max-w-md drop-shadow-2xl" />
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF STRIP -->
+<section class="bg-gradient-to-r from-rose via-brown to-sage py-5">
+  <div class="max-w-5xl mx-auto px-6 flex flex-wrap justify-center gap-6 text-white font-semibold text-sm sm:text-base">
+    <span>⭐ 4.9/5</span>
+    <span class="opacity-40">|</span>
+    <span>👨‍👩‍👧 +4.000 famílias</span>
+    <span class="opacity-40">|</span>
+    <span>✝️ 3 jogos bíblicos</span>
+    <span class="opacity-40">|</span>
+    <span>✅ 7 dias de garantia</span>
+  </div>
+</section>
+
+<!-- PAIN POINTS -->
+<section class="bg-cream py-20">
+  <div class="max-w-4xl mx-auto px-6">
+    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-center text-dark mb-4">
+      O desafio de criar filhos com valores cristãos no mundo digital:
+    </h2>
+    <p class="text-center text-dark/60 mb-12">Você se identifica com alguma dessas situações?</p>
+    <div class="grid sm:grid-cols-2 gap-6">
+      <div class="bg-white rounded-2xl p-6 shadow-sm card-lift flex items-start gap-4">
+        <span class="text-3xl">📱</span>
+        <p class="text-dark/80 font-medium">Filho passa horas no celular com jogos que não agregam nada</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm card-lift flex items-start gap-4">
+        <span class="text-3xl">😔</span>
+        <p class="text-dark/80 font-medium">Difícil ensinar histórias bíblicas de forma que eles absorvam</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm card-lift flex items-start gap-4">
+        <span class="text-3xl">🙈</span>
+        <p class="text-dark/80 font-medium">Conteúdo cristão infantil costuma ser entediante para as crianças</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm card-lift flex items-start gap-4">
+        <span class="text-3xl">🕐</span>
+        <p class="text-dark/80 font-medium">Falta tempo para atividades bíblicas elaboradas em casa</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCT / SOLUTION -->
+<section class="bg-white py-20">
+  <div class="max-w-5xl mx-auto px-6">
+    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-center mb-4">
+      <span class="gradient-text">3 Jogos Bíblicos Exclusivos</span>
+    </h2>
+    <p class="text-center text-dark/60 mb-14">Cada jogo conta uma história da Bíblia de forma interativa e envolvente</p>
+
+    <div class="grid sm:grid-cols-3 gap-8 mb-14">
+      <div class="card-lift rounded-2xl overflow-hidden shadow-md">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/iPad-PRO-11-packexpress.my_.canva_.site-6.webp" alt="Nascimento de Jesus" class="w-full object-cover" />
+        <div class="p-5 text-center">
+          <div class="text-2xl mb-2">✨</div>
+          <h3 class="font-serif font-bold text-lg text-dark">Nascimento de Jesus</h3>
+          <p class="text-sm text-dark/60 mt-1">A história mais linda da Bíblia em formato de jogo</p>
+        </div>
+      </div>
+      <div class="card-lift rounded-2xl overflow-hidden shadow-md">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/iPad-PRO-11-packexpress.my_.canva_.site_.webp" alt="Davi e Golias" class="w-full object-cover" />
+        <div class="p-5 text-center">
+          <div class="text-2xl mb-2">⚔️</div>
+          <h3 class="font-serif font-bold text-lg text-dark">Davi e Golias</h3>
+          <p class="text-sm text-dark/60 mt-1">Aprenda sobre fé e coragem com Davi</p>
+        </div>
+      </div>
+      <div class="card-lift rounded-2xl overflow-hidden shadow-md">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/iPad-PRO-11-packexpress.my_.canva_.site-1.webp" alt="Daniel na Cova dos Leões" class="w-full object-cover" />
+        <div class="p-5 text-center">
+          <div class="text-2xl mb-2">🦁</div>
+          <h3 class="font-serif font-bold text-lg text-dark">Daniel na Cova dos Leões</h3>
+          <p class="text-sm text-dark/60 mt-1">A história de fidelidade e proteção de Deus</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex flex-col lg:flex-row gap-10 items-center mb-14">
+      <div class="flex-1">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/Mockup-3-menino-jogando.webp" alt="Criança jogando PlayKids Cristão" class="w-full max-w-md mx-auto rounded-2xl shadow-lg" />
+      </div>
+      <div class="flex-1">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/prova-social.webp" alt="Prova social PlayKids Cristão" class="w-full rounded-2xl shadow-lg" />
+      </div>
+    </div>
+
+    <div class="bg-cream rounded-2xl p-8">
+      <h3 class="font-serif text-2xl font-bold text-center mb-6">Por que os pais amam o PlayKids Cristão</h3>
+      <div class="grid sm:grid-cols-2 gap-4">
+        <div class="flex items-center gap-3"><span class="text-rose font-bold text-xl">✅</span><span class="font-medium">Funciona em qualquer Android e iPhone</span></div>
+        <div class="flex items-center gap-3"><span class="text-rose font-bold text-xl">✅</span><span class="font-medium">Jogos ultra leves, sem consumo de dados</span></div>
+        <div class="flex items-center gap-3"><span class="text-rose font-bold text-xl">✅</span><span class="font-medium">Sem compras dentro do app</span></div>
+        <div class="flex items-center gap-3"><span class="text-rose font-bold text-xl">✅</span><span class="font-medium">10 minutos por dia é suficiente</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="bg-cream py-20">
+  <div class="max-w-5xl mx-auto px-6">
+    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-center mb-4">O que as famílias estão dizendo</h2>
+    <p class="text-center text-dark/60 mb-12">Mais de 4.000 famílias já transformaram o tempo digital dos seus filhos</p>
+    <div class="grid sm:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl p-7 shadow-sm card-lift">
+        <div class="flex mb-3">
+          <span class="text-yellow-400 text-lg">★★★★★</span>
+        </div>
+        <p class="text-dark/80 italic mb-5">"Usei no culto infantil e as crianças ficaram completamente envolvidas. Uma ferramenta incrível!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-rose to-brown flex items-center justify-center text-white font-bold text-sm">A</div>
+          <div>
+            <p class="font-semibold text-dark text-sm">Pastora Ana Lima</p>
+            <p class="text-xs text-dark/50">Líder do culto infantil</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-7 shadow-sm card-lift">
+        <div class="flex mb-3">
+          <span class="text-yellow-400 text-lg">★★★★★</span>
+        </div>
+        <p class="text-dark/80 italic mb-5">"Meu filho pede para jogar antes de dormir. Nunca imaginei que ele iria amar tanto!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-brown to-sage flex items-center justify-center text-white font-bold text-sm">R</div>
+          <div>
+            <p class="font-semibold text-dark text-sm">Rebeca</p>
+            <p class="text-xs text-dark/50">Mãe do Matheus, 6 anos</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-7 shadow-sm card-lift">
+        <div class="flex mb-3">
+          <span class="text-yellow-400 text-lg">★★★★★</span>
+        </div>
+        <p class="text-dark/80 italic mb-5">"Substituímos os jogos violentos por esses e a diferença no comportamento dele foi enorme."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-gradient-to-br from-sage to-rose flex items-center justify-center text-white font-bold text-sm">T</div>
+          <div>
+            <p class="font-semibold text-dark text-sm">Thiago e Patrícia</p>
+            <p class="text-xs text-dark/50">Pais satisfeitos</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BONUSES -->
+<section class="bg-white py-20">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="text-center mb-12">
+      <span class="inline-block bg-rose/10 text-rose text-sm font-bold px-4 py-1.5 rounded-full mb-4">🎁 BÔNUS EXCLUSIVOS</span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-bold text-dark">Você recebe muito mais!</h2>
+      <p class="text-dark/60 mt-3">3 bônus especiais incluídos sem custo adicional</p>
+    </div>
+    <div class="grid sm:grid-cols-3 gap-8">
+      <div class="bg-cream rounded-2xl overflow-hidden shadow-md card-lift">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/Macbook-Air-luanavicios.my_.canva_.site_.png" alt="Caderno de Atividades Cristãs" class="w-full object-cover" />
+        <div class="p-6">
+          <span class="text-rose text-xs font-bold uppercase tracking-wider">Bônus #1</span>
+          <h3 class="font-serif font-bold text-lg mt-1 mb-2">Caderno de Atividades Cristãs</h3>
+          <p class="text-sm text-dark/60 mb-3">50 atividades para imprimir, quebra-cabeças com versículos</p>
+          <div class="flex items-center gap-2">
+            <span class="text-dark/40 line-through text-sm">R$147</span>
+            <span class="bg-rose text-white text-xs font-bold px-2 py-0.5 rounded-full">GRÁTIS</span>
+          </div>
+        </div>
+      </div>
+      <div class="bg-cream rounded-2xl overflow-hidden shadow-md card-lift">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/iPad-PRO-11-luanavicios.my_.canva_.site_-1.png" alt="Historinhas para Dormir" class="w-full object-cover" />
+        <div class="p-6">
+          <span class="text-rose text-xs font-bold uppercase tracking-wider">Bônus #2</span>
+          <h3 class="font-serif font-bold text-lg mt-1 mb-2">Historinhas para Dormir</h3>
+          <p class="text-sm text-dark/60 mb-3">Áudios de 5 minutos, histórias bíblicas narradas</p>
+          <div class="flex items-center gap-2">
+            <span class="text-dark/40 line-through text-sm">R$97</span>
+            <span class="bg-rose text-white text-xs font-bold px-2 py-0.5 rounded-full">GRÁTIS</span>
+          </div>
+        </div>
+      </div>
+      <div class="bg-cream rounded-2xl overflow-hidden shadow-md card-lift">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/Macbook-Air-www.canva_.com_.webp" alt="Atualizações de Histórias Cristãs" class="w-full object-cover" />
+        <div class="p-6">
+          <span class="text-rose text-xs font-bold uppercase tracking-wider">Bônus #3</span>
+          <h3 class="font-serif font-bold text-lg mt-1 mb-2">Atualizações de Histórias Cristãs</h3>
+          <p class="text-sm text-dark/60 mb-3">Novos jogos bíblicos todo mês</p>
+          <div class="flex items-center gap-2">
+            <span class="text-dark/40 line-through text-sm">R$197</span>
+            <span class="bg-rose text-white text-xs font-bold px-2 py-0.5 rounded-full">GRÁTIS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section id="oferta" class="bg-dark py-20">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <span class="inline-block bg-rose/20 text-rose text-sm font-bold px-4 py-1.5 rounded-full mb-6">🔥 OFERTA ESPECIAL</span>
+    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mb-4">Tudo isso por um valor incrível</h2>
+    <p class="text-white/60 mb-10">Garanta hoje com preço especial de lançamento</p>
+
+    <div class="flex flex-col lg:flex-row gap-10 items-center">
+      <div class="flex-1">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/02/Mockup-oferta-1.webp" alt="Oferta PlayKids Cristão" class="w-full max-w-sm mx-auto drop-shadow-2xl" />
+      </div>
+      <div class="flex-1">
+        <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-8">
+          <div class="space-y-3 mb-8 text-left">
+            <div class="flex items-center gap-3 text-white/90"><span class="text-sage font-bold text-xl">✅</span><span>Acesso vitalício aos 3 jogos</span></div>
+            <div class="flex items-center gap-3 text-white/90"><span class="text-sage font-bold text-xl">✅</span><span>Bônus #1 — Caderno de Atividades (R$147)</span></div>
+            <div class="flex items-center gap-3 text-white/90"><span class="text-sage font-bold text-xl">✅</span><span>Bônus #2 — Historinhas para Dormir (R$97)</span></div>
+            <div class="flex items-center gap-3 text-white/90"><span class="text-sage font-bold text-xl">✅</span><span>Bônus #3 — Atualizações Mensais (R$197)</span></div>
+          </div>
+
+          <div class="mb-8">
+            <p class="text-white/50 text-sm mb-1">De <span class="line-through">R$441</span></p>
+            <p class="text-white/70 text-lg mb-1">Hoje apenas</p>
+            <p class="text-5xl font-bold text-white">R$69<span class="text-2xl">,90</span></p>
+          </div>
+
+          <a href="#" class="btn-shimmer btn-pulse block w-full text-white font-bold text-lg py-5 rounded-2xl shadow-xl hover:scale-105 transition-transform text-center">
+            QUERO OS JOGOS BÍBLICOS AGORA ✝️
+          </a>
+          <p class="text-white/40 text-xs mt-4">🔒 Pagamento 100% seguro • Acesso imediato após confirmação</p>
+
+          <div class="mt-6 flex justify-center">
+            <img src="https://patriciaroberta.com.br/wp-content/uploads/2022/12/garantia7d.png" alt="Garantia 7 dias" class="w-28 opacity-90" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<section class="bg-cream py-16">
+  <div class="max-w-3xl mx-auto px-6 text-center">
+    <div class="bg-white rounded-3xl p-10 shadow-sm">
+      <div class="text-5xl mb-4">🛡️</div>
+      <h2 class="font-serif text-2xl sm:text-3xl font-bold mb-4">Garantia de 7 Dias</h2>
+      <p class="text-dark/70 text-lg leading-relaxed">
+        Se seu filho não gostar, devolvemos <strong>100%</strong> do seu dinheiro — sem perguntas, sem burocracia. Você tem 7 dias completos para testar com total tranquilidade.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="bg-white py-20">
+  <div class="max-w-3xl mx-auto px-6">
+    <h2 class="font-serif text-3xl font-bold text-center mb-10">Perguntas Frequentes</h2>
+    <div class="space-y-4">
+      <details class="bg-cream rounded-2xl overflow-hidden group">
+        <summary class="flex justify-between items-center px-6 py-5 cursor-pointer font-semibold text-dark select-none">
+          <span>Funciona em qual celular?</span>
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <div class="px-6 pb-5 text-dark/70">Em todos! Android e iPhone. São jogos online ultra leves.</div>
+      </details>
+      <details class="bg-cream rounded-2xl overflow-hidden group">
+        <summary class="flex justify-between items-center px-6 py-5 cursor-pointer font-semibold text-dark select-none">
+          <span>Ocupa muito espaço?</span>
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <div class="px-6 pb-5 text-dark/70">Não! São jogos online, sem download adicional.</div>
+      </details>
+      <details class="bg-cream rounded-2xl overflow-hidden group">
+        <summary class="flex justify-between items-center px-6 py-5 cursor-pointer font-semibold text-dark select-none">
+          <span>Meu filho de 3 anos consegue jogar?</span>
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <div class="px-6 pb-5 text-dark/70">Sim! Feito para crianças de 3 a 10 anos.</div>
+      </details>
+      <details class="bg-cream rounded-2xl overflow-hidden group">
+        <summary class="flex justify-between items-center px-6 py-5 cursor-pointer font-semibold text-dark select-none">
+          <span>Precisa de internet?</span>
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <div class="px-6 pb-5 text-dark/70">Sim, para acessar os jogos online.</div>
+      </details>
+      <details class="bg-cream rounded-2xl overflow-hidden group">
+        <summary class="flex justify-between items-center px-6 py-5 cursor-pointer font-semibold text-dark select-none">
+          <span>O acesso expira?</span>
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <div class="px-6 pb-5 text-dark/70">Não! Acesso vitalício, para sempre.</div>
+      </details>
+    </div>
+
+    <div class="text-center mt-12">
+      <a href="#oferta" class="btn-shimmer btn-pulse inline-block text-white font-bold text-lg px-12 py-5 rounded-full shadow-xl hover:scale-105 transition-transform">
+        QUERO OS JOGOS BÍBLICOS AGORA ✝️
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-dark text-white/50 text-center py-10 text-sm"><p>© 2025 Colo de Mae. Todos os direitos reservados.</p></footer>
+</body>
+</html>

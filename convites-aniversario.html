@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Convites de Aniversário Digital – Templates Premium | Colo de Mae</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream:    '#FFF0F6',
+            blush:    '#FF85C2',
+            rose:     '#E8197D',
+            sage:     '#00C4A7',
+            brown:    '#7B2FBE',
+            offwhite: '#FFFAFC',
+            dark:     '#1A0A2E',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans:  ['Poppins', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Poppins', sans-serif; }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+
+    @keyframes fadeUp   { from{opacity:0;transform:translateY(28px)} to{opacity:1;transform:translateY(0)} }
+    @keyframes shimmer  { 0%{background-position:-200% center} 100%{background-position:200% center} }
+    @keyframes pulseBorder { 0%,100%{box-shadow:0 0 0 0 rgba(232,25,125,.5)} 50%{box-shadow:0 0 0 14px rgba(232,25,125,0)} }
+
+    .animate-fade-up { animation: fadeUp .7s ease both; }
+    .delay-100 { animation-delay:.1s } .delay-200 { animation-delay:.2s }
+    .delay-300 { animation-delay:.3s } .delay-400 { animation-delay:.4s }
+
+    .gradient-text {
+      background: linear-gradient(135deg,#E8197D 0%,#7B2FBE 55%,#00C4A7 100%);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+    }
+    .btn-shimmer {
+      background: linear-gradient(270deg,#E8197D,#7B2FBE,#C4186A,#FF85C2,#E8197D);
+      background-size: 400% 400%; animation: shimmer 4s linear infinite;
+    }
+    .btn-pulse { animation: pulseBorder 2s ease-in-out infinite; }
+    .card-lift { transition: transform .25s ease, box-shadow .25s ease; }
+    .card-lift:hover { transform: translateY(-6px); box-shadow: 0 20px 48px rgba(58,46,46,.12); }
+
+    .hero-bg {
+      background-image: url('https://patriciaroberta.com.br/wp-content/uploads/2025/01/BG1.webp');
+      background-size: cover; background-position: center; position: relative;
+    }
+    .hero-bg::before {
+      content: ''; position: absolute; inset: 0;
+      background: rgba(0,0,0,0.5);
+    }
+    .hero-bg > * { position: relative; z-index: 1; }
+
+    details > summary { list-style: none; cursor: pointer; }
+    details > summary::-webkit-details-marker { display: none; }
+    .faq-icon { transition: transform .3s ease; }
+    details[open] .faq-icon { transform: rotate(45deg); }
+  </style>
+</head>
+<body class="bg-offwhite text-dark font-sans antialiased">
+
+<!-- NAVBAR -->
+<header class="sticky top-0 z-50 bg-offwhite/90 backdrop-blur-md border-b border-blush/40 shadow-sm">
+  <nav class="max-w-6xl mx-auto px-6 py-3 flex items-center justify-between">
+    <a href="index.html" class="text-sm font-semibold text-brown hover:text-rose transition-colors flex items-center gap-1">
+      ← Voltar à loja
+    </a>
+    <span class="font-serif font-bold text-dark text-lg tracking-wide">Colo de <span class="text-rose">Mae</span></span>
+    <a href="#oferta" class="btn-shimmer btn-pulse text-white text-xs font-bold px-5 py-2 rounded-full shadow-lg hover:scale-105 transition-transform hidden sm:inline-block">
+      Quero agora
+    </a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero-bg py-20 md:py-28 px-6">
+  <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-12">
+    <div class="flex-1 text-white animate-fade-up">
+      <span class="inline-block bg-rose text-white text-xs font-bold px-4 py-1.5 rounded-full mb-5 uppercase tracking-widest">🎉 Renda Extra</span>
+      <h1 class="text-3xl md:text-5xl font-bold leading-tight mb-6">
+        Descubra Como Ganhar <span class="text-blush">R$1.500 Por Semana</span> Criando Convites Digitais Para Festas Infantis — Mesmo Que Você Nunca Tenha Vendido Nada na Vida!
+      </h1>
+      <p class="text-lg text-white/90 mb-8">
+        +15 Templates Premium de Convites Digitais prontos para personalizar e vender por <strong>R$50–150 cada</strong>.
+      </p>
+      <div class="flex flex-wrap gap-3 mb-8 text-sm font-semibold">
+        <span class="bg-white/20 backdrop-blur rounded-full px-4 py-1.5 border border-white/30">✅ 100% editável no Canva</span>
+        <span class="bg-white/20 backdrop-blur rounded-full px-4 py-1.5 border border-white/30">✅ Entrega digital instantânea</span>
+        <span class="bg-white/20 backdrop-blur rounded-full px-4 py-1.5 border border-white/30">✅ Templates prontos para vender</span>
+      </div>
+      <a href="#oferta" class="btn-shimmer btn-pulse inline-block text-white font-bold px-10 py-4 rounded-full shadow-2xl text-base uppercase tracking-wide hover:scale-105 transition-transform">
+        QUERO OS TEMPLATES AGORA 🎉
+      </a>
+    </div>
+    <div class="flex-1 flex justify-center animate-fade-up delay-200">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/01/GERAL-1.webp"
+           alt="Templates de Convites de Aniversário"
+           class="w-full max-w-sm md:max-w-md rounded-2xl shadow-2xl" />
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF STRIP -->
+<section class="bg-dark text-white py-5">
+  <div class="max-w-5xl mx-auto px-4 flex flex-wrap justify-center gap-8 text-sm font-semibold text-center">
+    <div>⭐ <span class="text-blush">4.9/5</span> de avaliação</div>
+    <div>👩 <span class="text-blush">+3.000</span> empreendedoras</div>
+    <div>🎂 <span class="text-blush">+15</span> templates premium</div>
+    <div>✅ <span class="text-blush">7 dias</span> de garantia</div>
+  </div>
+</section>
+
+<!-- PAIN POINTS -->
+<section class="bg-cream py-16 md:py-20 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-dark mb-3">Sem experiência? Sem problema!</h2>
+      <p class="text-gray-500">Respondemos suas principais dúvidas antes de você começar</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6 mb-12">
+      <div class="bg-white rounded-2xl p-6 shadow-sm card-lift text-center">
+        <div class="text-4xl mb-4">🎨</div>
+        <h3 class="font-semibold text-dark mb-2">"Não tenho experiência com design"</h3>
+        <p class="text-gray-500 text-sm">Os templates já estão prontos, só personalizar</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm card-lift text-center">
+        <div class="text-4xl mb-4">👥</div>
+        <h3 class="font-semibold text-dark mb-2">"Não sei onde encontrar clientes"</h3>
+        <p class="text-gray-500 text-sm">Scripts de vendas e estratégias incluídos (Bônus)</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm card-lift text-center">
+        <div class="text-4xl mb-4">💰</div>
+        <h3 class="font-semibold text-dark mb-2">"Não tenho dinheiro para cursos caros"</h3>
+        <p class="text-gray-500 text-sm">Tudo que você precisa está aqui por R$47</p>
+      </div>
+    </div>
+    <div class="flex justify-center">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/01/222.webp"
+           alt="Como funciona"
+           class="w-full max-w-2xl rounded-2xl shadow-lg" />
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="bg-offwhite py-16 md:py-20 px-6">
+  <div class="max-w-5xl mx-auto">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold <span class="gradient-text">Como funciona</span>"></h2>
+      <h2 class="text-3xl md:text-4xl font-bold text-dark">Como funciona em <span class="gradient-text">3 passos simples</span></h2>
+      <p class="text-gray-500 mt-3">Do download ao primeiro pagamento — mais rápido do que você imagina</p>
+    </div>
+    <div class="flex flex-col md:flex-row items-center gap-10">
+      <div class="flex-1 flex justify-center">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/01/3d-cake-with-lit-candles-top-copiar-2333.webp"
+             alt="Como funciona"
+             class="w-full max-w-sm rounded-2xl shadow-lg" />
+      </div>
+      <div class="flex-1 space-y-6">
+        <div class="flex items-start gap-5 bg-white rounded-2xl p-6 shadow-sm card-lift">
+          <div class="w-12 h-12 bg-rose text-white rounded-full flex items-center justify-center font-bold text-lg flex-shrink-0">1</div>
+          <div>
+            <h3 class="font-bold text-dark text-lg mb-1">Baixe os templates</h3>
+            <p class="text-gray-500 text-sm">Acesso imediato após o pagamento. Nada para esperar.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-5 bg-white rounded-2xl p-6 shadow-sm card-lift">
+          <div class="w-12 h-12 bg-brown text-white rounded-full flex items-center justify-center font-bold text-lg flex-shrink-0">2</div>
+          <div>
+            <h3 class="font-bold text-dark text-lg mb-1">Personalize</h3>
+            <p class="text-gray-500 text-sm">No Canva, gratuito, em minutos. Sem experiência necessária.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-5 bg-white rounded-2xl p-6 shadow-sm card-lift">
+          <div class="w-12 h-12 bg-sage text-white rounded-full flex items-center justify-center font-bold text-lg flex-shrink-0">3</div>
+          <div>
+            <h3 class="font-bold text-dark text-lg mb-1">Entregue e receba</h3>
+            <p class="text-gray-500 text-sm">Envie pelo WhatsApp e receba na hora. Simples assim!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="bg-cream py-16 md:py-20 px-6">
+  <div class="max-w-5xl mx-auto text-center">
+    <h2 class="text-3xl md:text-4xl font-bold text-dark mb-3">Veja os templates em ação</h2>
+    <p class="text-gray-500 mb-10">Mais de 15 designs prontos para você personalizar e vender</p>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/01/imagem-1.webp"
+           alt="Template convite aniversário 1"
+           class="rounded-2xl shadow-lg w-full object-cover card-lift" />
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/01/888888889-copiar.webp"
+           alt="Template convite aniversário 2"
+           class="rounded-2xl shadow-lg w-full object-cover card-lift" />
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="bg-offwhite py-16 md:py-20 px-6">
+  <div class="max-w-5xl mx-auto text-center">
+    <h2 class="text-3xl md:text-4xl font-bold text-dark mb-3">O que nossas clientes dizem</h2>
+    <p class="text-gray-500 mb-12">Resultados reais de mulheres reais</p>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl p-7 shadow-sm card-lift text-left">
+        <div class="flex gap-1 text-rose mb-4">★★★★★</div>
+        <p class="text-gray-600 text-sm mb-5 leading-relaxed">"Em 3 semanas já tinha faturado R$2.400. Nunca pensei que seria tão fácil!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-gradient-to-br from-rose to-brown rounded-full flex items-center justify-center text-white font-bold text-sm">F</div>
+          <div>
+            <p class="font-semibold text-dark text-sm">Fernanda</p>
+            <p class="text-xs text-gray-400">São Paulo, SP</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-7 shadow-sm card-lift text-left">
+        <div class="flex gap-1 text-rose mb-4">★★★★★</div>
+        <p class="text-gray-600 text-sm mb-5 leading-relaxed">"Comecei sem saber nada de design e já tenho 12 clientes fixos."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-gradient-to-br from-brown to-sage rounded-full flex items-center justify-center text-white font-bold text-sm">J</div>
+          <div>
+            <p class="font-semibold text-dark text-sm">Juliana</p>
+            <p class="text-xs text-gray-400">Rio de Janeiro, RJ</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-7 shadow-sm card-lift text-left">
+        <div class="flex gap-1 text-rose mb-4">★★★★★</div>
+        <p class="text-gray-600 text-sm mb-5 leading-relaxed">"Trabalhando 2h por dia de casa. Melhor decisão da minha vida!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 bg-gradient-to-br from-sage to-blush rounded-full flex items-center justify-center text-white font-bold text-sm">C</div>
+          <div>
+            <p class="font-semibold text-dark text-sm">Camila</p>
+            <p class="text-xs text-gray-400">Minas Gerais, MG</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BONUSES -->
+<section class="bg-cream py-16 md:py-20 px-6">
+  <div class="max-w-5xl mx-auto text-center">
+    <span class="inline-block bg-rose text-white text-xs font-bold px-4 py-1.5 rounded-full mb-5 uppercase tracking-widest">Bônus Exclusivos</span>
+    <h2 class="text-3xl md:text-4xl font-bold text-dark mb-3">Você também recebe <span class="gradient-text">GRÁTIS</span></h2>
+    <p class="text-gray-500 mb-12">Mais de R$311 em bônus incluídos sem custo adicional</p>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl p-6 shadow-sm card-lift relative">
+        <div class="absolute -top-3 -right-3 bg-rose text-white text-xs font-bold px-3 py-1 rounded-full">R$147 GRÁTIS</div>
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/01/Camada-1-copiar.webp"
+             alt="Kit Caça-Mães" class="w-full h-36 object-contain mb-5" />
+        <h3 class="font-bold text-dark text-lg mb-2">Kit Caça-Mães</h3>
+        <p class="text-gray-500 text-sm">Grupos de mães, comunidades e estratégias para encontrar clientes</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm card-lift relative">
+        <div class="absolute -top-3 -right-3 bg-rose text-white text-xs font-bold px-3 py-1 rounded-full">R$97 GRÁTIS</div>
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/01/icone-de-bolha-de-bate-papo-rosa-3d-em-um-fundo-translucido.webp"
+             alt="Scripts de Vendas Prontos" class="w-full h-36 object-contain mb-5" />
+        <h3 class="font-bold text-dark text-lg mb-2">Scripts de Vendas Prontos</h3>
+        <p class="text-gray-500 text-sm">Mensagens prontas para WhatsApp e Instagram</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm card-lift relative">
+        <div class="absolute -top-3 -right-3 bg-rose text-white text-xs font-bold px-3 py-1 rounded-full">R$67 GRÁTIS</div>
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/01/rb_2371.webp"
+             alt="Calculadora de Preços Premium" class="w-full h-36 object-contain mb-5" />
+        <h3 class="font-bold text-dark text-lg mb-2">Calculadora de Preços Premium</h3>
+        <p class="text-gray-500 text-sm">Saiba exatamente quanto cobrar por cada convite</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EARLY BIRD -->
+<section class="bg-dark py-12 px-6">
+  <div class="max-w-3xl mx-auto text-center">
+    <span class="inline-block bg-rose text-white text-xs font-bold px-4 py-1.5 rounded-full mb-4 uppercase tracking-widest">⏰ Oferta Especial para as 50 Primeiras</span>
+    <h2 class="text-2xl md:text-3xl font-bold text-white mb-8">Bônus exclusivos para quem agir agora</h2>
+    <div class="flex flex-col sm:flex-row justify-center gap-4 flex-wrap">
+      <div class="bg-white/10 border border-white/20 rounded-xl px-6 py-4 text-white text-sm font-medium">✅ Kit Convites Datas Comemorativas</div>
+      <div class="bg-white/10 border border-white/20 rounded-xl px-6 py-4 text-white text-sm font-medium">✅ Grupo VIP de Suporte</div>
+      <div class="bg-white/10 border border-white/20 rounded-xl px-6 py-4 text-white text-sm font-medium">✅ Templates Extras Surpresa</div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section id="oferta" class="bg-cream py-20 px-6">
+  <div class="max-w-4xl mx-auto text-center">
+    <span class="inline-block bg-rose text-white text-xs font-bold px-4 py-1.5 rounded-full mb-5 uppercase tracking-widest">🎉 Oferta Especial</span>
+    <h2 class="text-3xl md:text-4xl font-bold text-dark mb-10">Tudo isso por apenas</h2>
+
+    <div class="flex flex-col md:flex-row items-center justify-center gap-10 mb-12">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/01/MOCHUP-FINAL.webp"
+           alt="Pack completo convites de aniversário"
+           class="w-full max-w-xs rounded-2xl shadow-2xl" />
+      <div class="flex flex-col items-center gap-6">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/01/3D-LABEL-scaled.webp"
+             alt="Garantia 7 dias"
+             class="w-36" />
+        <div class="bg-white rounded-2xl p-8 shadow-lg text-center">
+          <p class="text-gray-400 text-sm line-through mb-1">De R$808</p>
+          <p class="text-6xl font-bold text-rose mb-1">R$47</p>
+          <p class="text-gray-500 text-sm mb-6">Pagamento único • Acesso imediato</p>
+          <a href="#oferta" class="btn-shimmer btn-pulse inline-block text-white font-bold px-10 py-4 rounded-full shadow-2xl text-base uppercase tracking-wide hover:scale-105 transition-transform w-full">
+            QUERO OS TEMPLATES AGORA 🎉
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<section class="bg-offwhite py-14 px-6">
+  <div class="max-w-3xl mx-auto text-center">
+    <div class="bg-white rounded-2xl p-10 shadow-md border-2 border-sage/30">
+      <div class="text-6xl mb-4">🛡️</div>
+      <h2 class="text-2xl md:text-3xl font-bold text-dark mb-4">Garantia Incondicional de 7 Dias</h2>
+      <p class="text-gray-600 leading-relaxed">
+        Se você não ganhar seu primeiro <strong>R$100 em 7 dias</strong> seguindo as instruções, devolvemos <strong>tudo</strong> — sem perguntas, sem burocracia. Risco zero para você.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="bg-cream py-16 md:py-20 px-6">
+  <div class="max-w-3xl mx-auto">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold text-dark mb-3">Perguntas Frequentes</h2>
+      <p class="text-gray-500">Tudo que você precisa saber antes de começar</p>
+    </div>
+    <div class="space-y-4">
+      <details class="bg-white rounded-2xl shadow-sm overflow-hidden group">
+        <summary class="flex items-center justify-between px-6 py-5 font-semibold text-dark cursor-pointer hover:text-rose transition-colors">
+          Preciso saber usar o Canva?
+          <span class="faq-icon text-rose text-2xl font-light flex-shrink-0 ml-4">+</span>
+        </summary>
+        <p class="px-6 pb-5 text-gray-500 text-sm leading-relaxed">Não! O Canva é gratuito e muito intuitivo. Qualquer pessoa aprende a usar em minutos. Você não precisa de nenhum conhecimento prévio.</p>
+      </details>
+      <details class="bg-white rounded-2xl shadow-sm overflow-hidden group">
+        <summary class="flex items-center justify-between px-6 py-5 font-semibold text-dark cursor-pointer hover:text-rose transition-colors">
+          Posso personalizar com qualquer tema?
+          <span class="faq-icon text-rose text-2xl font-light flex-shrink-0 ml-4">+</span>
+        </summary>
+        <p class="px-6 pb-5 text-gray-500 text-sm leading-relaxed">Sim! Os templates se adaptam a qualquer tema de festa — unicórnio, dinossauro, princesas, super-heróis e muito mais.</p>
+      </details>
+      <details class="bg-white rounded-2xl shadow-sm overflow-hidden group">
+        <summary class="flex items-center justify-between px-6 py-5 font-semibold text-dark cursor-pointer hover:text-rose transition-colors">
+          Vendo pelo WhatsApp mesmo?
+          <span class="faq-icon text-rose text-2xl font-light flex-shrink-0 ml-4">+</span>
+        </summary>
+        <p class="px-6 pb-5 text-gray-500 text-sm leading-relaxed">Sim! O WhatsApp é o canal mais eficiente para esse público. Nossa estratégia Kit Caça-Mães te leva exatamente onde as mães estão.</p>
+      </details>
+      <details class="bg-white rounded-2xl shadow-sm overflow-hidden group">
+        <summary class="flex items-center justify-between px-6 py-5 font-semibold text-dark cursor-pointer hover:text-rose transition-colors">
+          Quando recebo os templates?
+          <span class="faq-icon text-rose text-2xl font-light flex-shrink-0 ml-4">+</span>
+        </summary>
+        <p class="px-6 pb-5 text-gray-500 text-sm leading-relaxed">Acesso imediato após o pagamento. Você recebe o link de download na hora, no e-mail e no WhatsApp.</p>
+      </details>
+      <details class="bg-white rounded-2xl shadow-sm overflow-hidden group">
+        <summary class="flex items-center justify-between px-6 py-5 font-semibold text-dark cursor-pointer hover:text-rose transition-colors">
+          E se eu não conseguir vender?
+          <span class="faq-icon text-rose text-2xl font-light flex-shrink-0 ml-4">+</span>
+        </summary>
+        <p class="px-6 pb-5 text-gray-500 text-sm leading-relaxed">Garantia dupla de 7 dias. Se você seguir as instruções e não conseguir vender, devolvemos 100% do seu dinheiro. Sem questionar.</p>
+      </details>
+    </div>
+
+    <div class="text-center mt-12">
+      <a href="#oferta" class="btn-shimmer btn-pulse inline-block text-white font-bold px-10 py-4 rounded-full shadow-2xl text-base uppercase tracking-wide hover:scale-105 transition-transform">
+        QUERO OS TEMPLATES AGORA 🎉
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white/60 py-8 text-center text-sm">
+  <p class="font-serif text-white text-lg font-bold mb-1">Colo de <span class="text-blush">Mae</span></p>
+  <p>© 2025 Colo de Mae. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>

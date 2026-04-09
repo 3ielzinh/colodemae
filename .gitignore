@@ -1,0 +1,19 @@
+# Dados internos Elementor — não fazem parte do site
+*.json
+*.txt
+
+# Imagens locais (as páginas usam imagens externas via CDN)
+*.png
+*.webp
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.ico
+
+# Sistema
+Thumbs.db
+.DS_Store
+desktop.ini
+
+

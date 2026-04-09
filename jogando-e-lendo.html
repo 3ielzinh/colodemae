@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jogando e Lendo – 10 Baralhos de Alfabetização | Colo de Mae</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream:    '#FFF0F6',
+            blush:    '#FF85C2',
+            rose:     '#E8197D',
+            sage:     '#00C4A7',
+            brown:    '#7B2FBE',
+            offwhite: '#FFFAFC',
+            dark:     '#1A0A2E',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans:  ['Poppins', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    html{scroll-behavior:smooth}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes shimmer{0%{background-position:-200% center}100%{background-position:200% center}}
+    @keyframes pulseBorder{0%,100%{box-shadow:0 0 0 0 rgba(232,25,125,.5)}50%{box-shadow:0 0 0 14px rgba(232,25,125,0)}}
+    .animate-fade-up{animation:fadeUp .7s ease both}
+    .delay-100{animation-delay:.1s}.delay-200{animation-delay:.2s}.delay-300{animation-delay:.3s}
+    .gradient-text{background:linear-gradient(135deg,#E8197D 0%,#7B2FBE 55%,#00C4A7 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .btn-shimmer{background:linear-gradient(270deg,#E8197D,#7B2FBE,#C4186A,#FF85C2,#E8197D);background-size:400% 400%;animation:shimmer 4s linear infinite}
+    .btn-pulse{animation:pulseBorder 2s ease-in-out infinite}
+    .glass{background:rgba(255,255,255,.55);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.35)}
+    .card-lift{transition:transform .25s ease,box-shadow .25s ease}
+    .card-lift:hover{transform:translateY(-6px);box-shadow:0 20px 48px rgba(58,46,46,.12)}
+    .card-glow{box-shadow:0 0 0 2px #E8197D,0 24px 64px rgba(232,25,125,.25);transition:box-shadow .3s ease}
+    .card-glow:hover{box-shadow:0 0 0 3px #7B2FBE,0 32px 80px rgba(123,47,190,.35)}
+    .nav-scrolled{box-shadow:0 4px 24px rgba(58,46,46,.08)}
+    details>summary{list-style:none}details>summary::-webkit-details-marker{display:none}
+    .faq-icon{transition:transform .3s ease}
+  </style>
+</head>
+<body class="bg-offwhite text-dark font-sans antialiased">
+
+<!-- NAVBAR -->
+<header id="navbar" class="sticky top-0 z-50 bg-offwhite/90 backdrop-blur-md border-b border-blush transition-shadow duration-300">
+  <nav class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 text-brown/70 hover:text-brown transition-colors text-sm font-medium">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+      Voltar à loja
+    </a>
+    <a href="#" class="font-serif text-xl font-bold text-brown tracking-wide select-none">Colo de <span class="text-rose">Mae</span></a>
+    <a href="#oferta" class="btn-shimmer btn-pulse text-white text-sm font-semibold px-6 py-2.5 rounded-full shadow-lg hover:scale-105 transition-transform duration-200">Quero este kit</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="relative overflow-hidden bg-gradient-to-br from-cream via-blush/20 to-sage/20 py-20 px-6">
+  <div class="absolute inset-0 pointer-events-none overflow-hidden">
+    <div class="absolute -top-24 -left-24 w-96 h-96 rounded-full opacity-20" style="background:radial-gradient(circle,#7B2FBE,transparent)"></div>
+    <div class="absolute -bottom-24 -right-24 w-80 h-80 rounded-full opacity-15" style="background:radial-gradient(circle,#00C4A7,transparent)"></div>
+  </div>
+  <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center relative z-10">
+    <div class="animate-fade-up">
+      <span class="inline-block bg-brown/10 text-brown text-xs font-semibold uppercase tracking-widest px-4 py-1.5 rounded-full mb-5">📚 Leitura</span>
+      <h1 class="font-serif text-4xl md:text-5xl font-bold text-dark leading-tight mb-4">
+        10 Baralhos que Fazem Qualquer Criança <span class="gradient-text">Aprender a Ler</span> Brincando
+      </h1>
+      <p class="text-lg text-dark/60 leading-relaxed mb-8">Sem pressão, sem choro, sem aulas chatas! O método divertido que está transformando crianças de 4 a 8 anos em leitores confiantes em poucas semanas.</p>
+      <div class="flex flex-wrap gap-4 mb-8">
+        <div class="flex items-center gap-2 text-sm text-dark/60 bg-white/60 rounded-full px-4 py-2 border border-blush/20">✅ 4 a 8 anos</div>
+        <div class="flex items-center gap-2 text-sm text-dark/60 bg-white/60 rounded-full px-4 py-2 border border-blush/20">✅ 10 baralhos PDF</div>
+        <div class="flex items-center gap-2 text-sm text-dark/60 bg-white/60 rounded-full px-4 py-2 border border-blush/20">✅ Acesso imediato</div>
+      </div>
+      <a href="#oferta" class="btn-shimmer btn-pulse inline-block text-white font-bold text-base px-10 py-4 rounded-2xl shadow-xl hover:scale-105 transition-transform duration-200">Garantir o Kit Agora ✨</a>
+      <p class="text-xs text-dark/40 mt-3">🔒 Compra segura · Garantia de 7 dias · Acesso imediato</p>
+    </div>
+    <div class="flex justify-center animate-fade-up delay-200">
+      <img src="http://patriciarobertaa.com.br/wp-content/uploads/2025/12/mockup-inicial.webp" alt="Jogando e Lendo – 10 Baralhos de Alfabetização" class="max-w-xs md:max-w-sm w-full drop-shadow-2xl rounded-3xl" loading="eager" />
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF STRIP -->
+<div class="bg-gradient-to-r from-rose via-brown to-sage py-5 px-6 overflow-hidden">
+  <div class="max-w-4xl mx-auto flex flex-wrap items-center justify-center gap-8 text-white text-sm font-semibold">
+    <span>⭐ 4.9/5 de avaliação</span>
+    <span class="hidden sm:block text-white/30">|</span>
+    <span>👩‍👧 +3.000 mães e professoras</span>
+    <span class="hidden sm:block text-white/30">|</span>
+    <span>🃏 10 baralhos completos</span>
+    <span class="hidden sm:block text-white/30">|</span>
+    <span>💸 Garantia de 7 dias</span>
+  </div>
+</div>
+
+<!-- DORES -->
+<section class="bg-gradient-to-br from-cream to-offwhite py-20 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="text-rose text-xs font-semibold uppercase tracking-widest">Você se identifica?</span>
+      <h2 class="font-serif text-3xl md:text-4xl text-dark mt-3">Você já passou por alguma dessas situações?</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-5">
+      <div class="card-lift bg-white rounded-2xl p-6 border-l-4 border-rose shadow-sm">
+        <p class="text-dark/80 text-sm leading-relaxed">😰 Seu filho <strong>foge na hora de estudar</strong> as letras e sílabas — é uma batalha diária</p>
+      </div>
+      <div class="card-lift bg-white rounded-2xl p-6 border-l-4 border-brown shadow-sm">
+        <p class="text-dark/80 text-sm leading-relaxed">📚 Já tentou mil métodos e <strong>nada "gruda"</strong> por mais de 10 minutos</p>
+      </div>
+      <div class="card-lift bg-white rounded-2xl p-6 border-l-4 border-sage shadow-sm">
+        <p class="text-dark/80 text-sm leading-relaxed">💸 Gastou dinheiro com materiais caros que ficaram <strong>guardados na gaveta</strong> sem uso</p>
+      </div>
+      <div class="card-lift bg-white rounded-2xl p-6 border-l-4 border-rose shadow-sm">
+        <p class="text-dark/80 text-sm leading-relaxed">🏫 A escola cobra, você se desespera, e a criança <strong>só quer brincar</strong> — e não aprende</p>
+      </div>
+    </div>
+    <div class="mt-10 text-center bg-gradient-to-br from-cream to-blush/20 rounded-3xl p-8 border border-blush/30">
+      <p class="text-lg text-dark/80 leading-relaxed max-w-2xl mx-auto">O problema <strong class="text-rose">NÃO é a criança</strong>. O problema é o <strong>MÉTODO</strong>. <br/><br/>Crianças aprendem <strong class="text-brown">BRINCANDO</strong>. Sempre foi assim, sempre será. E se existisse um jeito de ensinar tudo que a escola exige através de <em>jogos que a criança vai implorar para jogar?</em> 💕</p>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUÇÃO -->
+<section class="bg-offwhite py-20 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="text-sage text-xs font-semibold uppercase tracking-widest">Por que funciona</span>
+      <h2 class="font-serif text-3xl md:text-4xl text-dark mt-3 mb-4">Por Que Jogar Ensina Mais do que Estudar</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6 mb-10">
+      <div class="card-lift glass rounded-2xl p-6 text-center">
+        <div class="w-12 h-12 rounded-full bg-rose/15 flex items-center justify-center text-2xl mx-auto mb-4">🧠</div>
+        <h3 class="font-semibold text-brown mb-2">Aprendizado Natural</h3>
+        <p class="text-sm text-dark/60 leading-relaxed">Brincando, o cérebro infantil absorve informação <strong>de forma orgânica</strong>, sem resistência nem ansiedade.</p>
+      </div>
+      <div class="card-lift glass rounded-2xl p-6 text-center">
+        <div class="w-12 h-12 rounded-full bg-brown/15 flex items-center justify-center text-2xl mx-auto mb-4">🎯</div>
+        <h3 class="font-semibold text-brown mb-2">10 Baralhos Progressivos</h3>
+        <p class="text-sm text-dark/60 leading-relaxed">Cada baralho trabalha uma habilidade essencial. Juntos formam o <strong>sistema completo</strong> de alfabetização lúdica.</p>
+      </div>
+      <div class="card-lift glass rounded-2xl p-6 text-center">
+        <div class="w-12 h-12 rounded-full bg-sage/20 flex items-center justify-center text-2xl mx-auto mb-4">🏠</div>
+        <h3 class="font-semibold text-brown mb-2">Em Casa ou na Escola</h3>
+        <p class="text-sm text-dark/60 leading-relaxed">Funciona para mães em casa <strong>e professoras em sala de aula</strong>. Imprima para toda a turma!</p>
+      </div>
+    </div>
+    <div class="bg-gradient-to-br from-brown/5 to-sage/10 rounded-2xl p-6 border border-brown/20 text-center">
+      <p class="text-brown font-semibold text-sm mb-2">✅ Método testado por mais de 3.000 mães e professoras</p>
+      <p class="text-dark/60 text-sm">Crianças de 4 a 8 anos · funciona até com as "difíceis" · PDF pronto para imprimir hoje</p>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section class="bg-gradient-to-br from-dark via-dark to-brown/80 py-20 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="text-blush text-xs font-semibold uppercase tracking-widest">Resultados reais</span>
+      <h2 class="font-serif text-3xl md:text-4xl text-white mt-3">Mães e Professoras que Já Usaram</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="card-lift glass rounded-2xl p-6">
+        <p class="text-white/80 text-sm leading-relaxed mb-5 italic">"Minha filha de 5 anos chorava na hora de estudar. Depois que comecei com os baralhos, <strong>ELA me chama</strong> para jogar! Em 3 semanas já estava lendo palavras simples."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-rose/30 flex items-center justify-center text-white font-bold text-sm">F</div>
+          <div><p class="text-white font-semibold text-sm">Fernanda M.</p><p class="text-white/40 text-xs">Mãe da Sophia</p></div>
+        </div>
+      </div>
+      <div class="card-lift bg-gradient-to-br from-rose/20 to-brown/20 rounded-2xl p-6 border border-rose/30">
+        <p class="text-white/80 text-sm leading-relaxed mb-5 italic">"Sou professora há 15 anos e <strong>NUNCA vi material tão eficiente</strong>. Meus alunos brigam pra ver quem vai jogar primeiro!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-brown/30 flex items-center justify-center text-white font-bold text-sm">C</div>
+          <div><p class="text-white font-semibold text-sm">Professora Carla</p><p class="text-white/40 text-xs">Escola Municipal de SP</p></div>
+        </div>
+      </div>
+      <div class="card-lift glass rounded-2xl p-6">
+        <p class="text-white/80 text-sm leading-relaxed mb-5 italic">"Gastei mais de R$300 em materiais que não funcionaram. Esse kit de R$37 fez mais resultado que <strong>TUDO junto</strong>."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-9 h-9 rounded-full bg-sage/30 flex items-center justify-center text-white font-bold text-sm">A</div>
+          <div><p class="text-white font-semibold text-sm">Amanda R.</p><p class="text-white/40 text-xs">Mãe de 2 filhos</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- O QUE VOCÊ RECEBE -->
+<section class="bg-gradient-to-br from-offwhite to-cream py-20 px-6">
+  <div class="max-w-4xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="text-brown text-xs font-semibold uppercase tracking-widest">Conteúdo completo</span>
+      <h2 class="font-serif text-3xl md:text-4xl text-dark mt-3">Tudo que Você Recebe no Kit</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-5 mb-8">
+      <div class="card-lift bg-white rounded-2xl p-5 border border-blush/20 shadow-sm flex items-start gap-4">
+        <span class="text-3xl">🃏</span>
+        <div><h4 class="font-semibold text-brown mb-1">10 Baralhos Completos de Alfabetização</h4><p class="text-sm text-dark/60">Cada baralho trabalha uma habilidade essencial da leitura. <span class="line-through text-dark/30">R$197</span></p></div>
+      </div>
+      <div class="card-lift bg-white rounded-2xl p-5 border border-blush/20 shadow-sm flex items-start gap-4">
+        <span class="text-3xl">🔢</span>
+        <div><h4 class="font-semibold text-brown mb-1">Kit Baralho dos Números</h4><p class="text-sm text-dark/60">Matemática básica de forma lúdica e progressiva. <span class="line-through text-dark/30">R$67</span></p></div>
+      </div>
+      <div class="card-lift bg-white rounded-2xl p-5 border border-blush/20 shadow-sm flex items-start gap-4">
+        <span class="text-3xl">🎧</span>
+        <div><h4 class="font-semibold text-brown mb-1">Áudios das Sílabas</h4><p class="text-sm text-dark/60">Reforço auditivo para fixar cada sílaba com música e diversão. <span class="line-through text-dark/30">R$47</span></p></div>
+      </div>
+      <div class="card-lift bg-white rounded-2xl p-5 border border-blush/20 shadow-sm flex items-start gap-4">
+        <span class="text-3xl">📅</span>
+        <div><h4 class="font-semibold text-brown mb-1">Cronograma de 30 Dias</h4><p class="text-sm text-dark/60">Plano de uso diário com metas realistas e progressivas. <span class="line-through text-dark/30">R$37</span></p></div>
+      </div>
+    </div>
+    <div class="text-center text-sm text-dark/50">Valor total: <span class="line-through">R$348</span></div>
+  </div>
+</section>
+
+<!-- OFERTA -->
+<section id="oferta" class="bg-gradient-to-br from-cream via-offwhite to-blush/20 py-20 px-6">
+  <div class="max-w-lg mx-auto">
+    <div class="card-glow bg-gradient-to-br from-cream via-offwhite to-blush/30 rounded-3xl p-10 border border-rose/40 text-center">
+      <span class="inline-block bg-rose/10 text-rose text-xs font-semibold uppercase tracking-widest px-4 py-1.5 rounded-full mb-5">Oferta especial</span>
+      <h2 class="font-serif text-3xl font-bold text-dark mb-2">Jogando e Lendo – Kit Completo</h2>
+      <p class="text-dark/50 text-sm mb-8">10 baralhos para transformar a alfabetização em brincadeira.</p>
+
+      <div class="bg-white/60 rounded-2xl py-7 px-6 border border-blush mb-8">
+        <p class="text-dark/40 text-sm line-through mb-1">De R$ 348,00</p>
+        <p class="text-dark/50 text-xs mb-2">por apenas</p>
+        <div class="flex items-start justify-center gap-1">
+          <span class="font-serif text-2xl text-rose font-bold mt-2">R$</span>
+          <span class="font-serif text-7xl font-bold text-dark leading-none">37</span>
+        </div>
+        <p class="text-dark/50 text-sm mt-2">pagamento único · acesso vitalício · sem mensalidades NUNCA</p>
+      </div>
+
+      <ul class="space-y-3 mb-8 text-left">
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full bg-rose/20 text-rose flex-shrink-0 flex items-center justify-center font-bold text-xs">✓</span>10 Baralhos Completos de Alfabetização</li>
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full bg-rose/20 text-rose flex-shrink-0 flex items-center justify-center font-bold text-xs">✓</span>Kit Baralho dos Números</li>
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full bg-brown/15 text-brown flex-shrink-0 flex items-center justify-center font-bold text-xs">✓</span>Áudios das Sílabas</li>
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full bg-brown/15 text-brown flex-shrink-0 flex items-center justify-center font-bold text-xs">✓</span>Cronograma de 30 Dias</li>
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full bg-sage/20 text-teal-600 flex-shrink-0 flex items-center justify-center font-bold text-xs">✓</span>Use em casa OU na sala de aula</li>
+        <li class="flex items-center gap-3 text-sm text-dark/80"><span class="w-5 h-5 rounded-full bg-sage/20 text-teal-600 flex-shrink-0 flex items-center justify-center font-bold text-xs">✓</span>Imprima para todos os filhos e alunos</li>
+      </ul>
+
+      <a href="#" class="btn-shimmer btn-pulse block text-center text-white font-bold text-base py-5 rounded-2xl shadow-lg hover:scale-105 transition-transform duration-200 mb-4">Garantir o Kit Agora ✨</a>
+      <p class="text-xs text-dark/40">🔒 Compra segura · ✅ Acesso imediato · 💸 Garantia de 7 dias</p>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTIA -->
+<section class="bg-offwhite py-20 px-6">
+  <div class="max-w-3xl mx-auto flex flex-col md:flex-row items-center gap-10">
+    <div class="text-center flex-shrink-0">
+      <div class="w-28 h-28 rounded-full bg-gradient-to-br from-rose/20 to-brown/20 border-4 border-rose/30 flex items-center justify-center text-5xl mx-auto">🛡️</div>
+    </div>
+    <div>
+      <h2 class="font-serif text-3xl font-bold text-dark mb-4">Garantia Blindada de 7 Dias</h2>
+      <p class="text-dark/70 leading-relaxed text-sm mb-4">Baixe o material, imprima, jogue com seu filho. Se em 7 dias você não perceber:</p>
+      <ul class="space-y-2 mb-5">
+        <li class="flex items-center gap-2 text-sm text-dark/70"><span class="text-sage font-bold">✅</span>Criança mais interessada nas letras</li>
+        <li class="flex items-center gap-2 text-sm text-dark/70"><span class="text-sage font-bold">✅</span>Momentos de aprendizado sem choro</li>
+        <li class="flex items-center gap-2 text-sm text-dark/70"><span class="text-sage font-bold">✅</span>Evolução visível nas habilidades</li>
+      </ul>
+      <p class="text-dark/70 text-sm leading-relaxed">Devolvemos <strong class="text-rose">100% do seu dinheiro</strong>. Sem perguntas, sem burocracia. O risco é TODO nosso. A transformação é TODA sua.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="bg-gradient-to-br from-cream to-offwhite py-20 px-6">
+  <div class="max-w-2xl mx-auto">
+    <div class="text-center mb-12">
+      <span class="text-rose text-xs font-semibold uppercase tracking-widest">Dúvidas?</span>
+      <h2 class="font-serif text-3xl text-dark mt-3">Perguntas Frequentes</h2>
+    </div>
+    <div class="space-y-4">
+      <details class="bg-white rounded-2xl border border-blush/20 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-medium text-dark hover:text-rose transition-colors">
+          Funciona para qual idade?<span class="faq-icon text-rose font-bold text-xl">+</span>
+        </summary>
+        <p class="px-6 pb-5 text-dark/70 text-sm leading-relaxed">De 4 a 8 anos. Os baralhos têm níveis diferentes de dificuldade, funcionando desde a fase pré-silábica até a alfabetização completa.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-blush/20 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-medium text-dark hover:text-rose transition-colors">
+          Professoras podem usar em sala de aula?<span class="faq-icon text-rose font-bold text-xl">+</span>
+        </summary>
+        <p class="px-6 pb-5 text-dark/70 text-sm leading-relaxed">SIM! Professoras adoram porque podem imprimir para toda a turma. O Bingo das Sílabas é perfeito para grupos. A licença é vitalícia.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-blush/20 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-medium text-dark hover:text-rose transition-colors">
+          O acesso é para sempre?<span class="faq-icon text-rose font-bold text-xl">+</span>
+        </summary>
+        <p class="px-6 pb-5 text-dark/70 text-sm leading-relaxed">Sim! Uma vez baixado, é seu para sempre. Imprima para todos os filhos, sobrinhos, alunos… sem nenhum custo adicional.</p>
+      </details>
+      <details class="bg-white rounded-2xl border border-blush/20 overflow-hidden">
+        <summary class="flex items-center justify-between gap-4 px-6 py-5 cursor-pointer font-medium text-dark hover:text-rose transition-colors">
+          E se minha criança não se interessar por algum baralho?<span class="faq-icon text-rose font-bold text-xl">+</span>
+        </summary>
+        <p class="px-6 pb-5 text-dark/70 text-sm leading-relaxed">Por isso temos 10 baralhos diferentes! Cada criança se identifica mais com alguns jogos. E se mesmo assim não funcionar, existe a garantia de 7 dias.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="relative overflow-hidden bg-gradient-to-br from-dark via-brown/80 to-dark py-24 px-6 text-center">
+  <div class="max-w-2xl mx-auto relative z-10">
+    <h2 class="font-serif text-3xl md:text-4xl font-bold text-white mb-6">A Infância Passa Rápido. <span class="text-blush">Não Perca Esse Momento.</span></h2>
+    <p class="text-white/70 text-base leading-relaxed mb-10">Invista <strong class="text-blush">R$37</strong> — menos que uma pizza — e comece HOJE a transformar a alfabetização do seu filho em momentos de diversão e conexão.</p>
+    <a href="#oferta" class="btn-shimmer btn-pulse inline-block text-white font-bold text-base px-12 py-5 rounded-full shadow-2xl hover:scale-105 transition-transform duration-200">Garantir o Kit Agora ✨</a>
+    <p class="text-white/40 text-xs mt-5">🔒 Compra segura · Acesso imediato · Garantia de 7 dias</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white/60 py-10 px-6 text-center text-sm">
+  <p class="font-serif text-xl text-rose mb-3 font-bold">Colo de Mae</p>
+  <p class="text-white/40 text-xs mb-5">Mais do que dicas, um colo para maes reais.</p>
+  <a href="index.html" class="text-blush/70 hover:text-blush transition-colors text-xs">← Voltar à loja</a>
+  <p class="text-white/25 text-xs mt-4">2026 Colo de Mae. Todos os direitos reservados.</p>
+</footer>
+
+<script>
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => { navbar.classList.toggle('nav-scrolled', window.scrollY > 10); });
+  document.querySelectorAll('details').forEach(d => { d.addEventListener('toggle', () => { const ic = d.querySelector('.faq-icon'); if(ic) ic.textContent = d.open ? '−' : '+'; }); });
+</script>
+</body>
+</html>

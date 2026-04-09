@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lancheiras Inteligentes – 15 Receitas Prontas | Colo de Mae</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { cream:'#FFF0F6', blush:'#FF85C2', rose:'#E8197D', sage:'#00C4A7', brown:'#7B2FBE', offwhite:'#FFFAFC', dark:'#1A0A2E' },
+          fontFamily: { serif:['"Playfair Display"','Georgia','serif'], sans:['Poppins','sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    html{scroll-behavior:smooth}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes shimmer{0%{background-position:-200% center}100%{background-position:200% center}}
+    @keyframes pulseBorder{0%,100%{box-shadow:0 0 0 0 rgba(232,25,125,.5)}50%{box-shadow:0 0 0 14px rgba(232,25,125,0)}}
+    .animate-fade-up{animation:fadeUp .7s ease both}
+    .delay-100{animation-delay:.1s}.delay-200{animation-delay:.2s}.delay-300{animation-delay:.3s}
+    .gradient-text{background:linear-gradient(135deg,#E8197D 0%,#7B2FBE 55%,#00C4A7 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .btn-shimmer{background:linear-gradient(270deg,#E8197D,#7B2FBE,#C4186A,#FF85C2,#E8197D);background-size:400% 400%;animation:shimmer 4s linear infinite}
+    .btn-pulse{animation:pulseBorder 2s ease-in-out infinite}
+    .glass{background:rgba(255,255,255,.55);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.35)}
+    .card-lift{transition:transform .25s ease,box-shadow .25s ease}
+    .card-lift:hover{transform:translateY(-6px);box-shadow:0 20px 48px rgba(58,46,46,.12)}
+    details>summary{list-style:none}details>summary::-webkit-details-marker{display:none}
+  </style>
+</head>
+<body class="bg-offwhite text-dark font-sans antialiased">
+
+<!-- NAVBAR -->
+<header class="sticky top-0 z-50 bg-offwhite/90 backdrop-blur-md border-b border-blush">
+  <nav class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 text-brown/70 hover:text-brown text-sm font-medium">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+      Voltar à loja
+    </a>
+    <a href="#" class="font-serif text-xl font-bold text-brown">Colo de <span class="text-rose">Mae</span></a>
+    <a href="#oferta" class="btn-shimmer btn-pulse text-white text-sm font-semibold px-6 py-2.5 rounded-full shadow-lg hover:scale-105 transition-transform">Quero este produto</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="relative min-h-[92vh] flex items-center justify-center overflow-hidden">
+  <div class="absolute inset-0 bg-cover bg-center" style="background-image:url('https://patriciaroberta.com.br/wp-content/uploads/2025/04/background-1-1.webp')"></div>
+  <div class="absolute inset-0 bg-gradient-to-br from-dark/75 via-dark/50 to-rose/30"></div>
+  <div class="relative z-10 max-w-5xl mx-auto px-6 py-20 flex flex-col lg:flex-row items-center gap-12">
+    <div class="flex-1 text-center lg:text-left">
+      <span class="inline-block bg-sage/20 text-sage border border-sage/40 text-sm font-semibold px-4 py-1.5 rounded-full mb-6 animate-fade-up">🥗 Alimentação</span>
+      <h1 class="font-serif text-4xl lg:text-5xl font-bold text-white leading-tight mb-6 animate-fade-up delay-100">
+        15 LANCHEIRAS PRONTAS: <span class="text-blush">Nunca Mais Perca Tempo</span> Pensando No Que Mandar Para Escola
+      </h1>
+      <p class="text-white/80 text-lg lg:text-xl mb-8 animate-fade-up delay-200 max-w-xl">
+        Guia completo com receitas testadas e aprovadas por crianças exigentes. Do cardápio à lista de compras — tudo pronto!
+      </p>
+      <div class="flex flex-wrap gap-3 justify-center lg:justify-start mb-10 animate-fade-up delay-200">
+        <span class="glass text-white text-sm px-4 py-2 rounded-full">✅ Receitas práticas</span>
+        <span class="glass text-white text-sm px-4 py-2 rounded-full">✅ Crianças exigentes</span>
+        <span class="glass text-white text-sm px-4 py-2 rounded-full">✅ Acesso imediato</span>
+      </div>
+      <a href="#oferta" class="btn-shimmer btn-pulse text-white font-bold px-10 py-4 rounded-2xl shadow-xl hover:scale-105 transition-transform inline-block animate-fade-up delay-300">
+        QUERO AS 15 LANCHEIRAS AGORA 🥗
+      </a>
+    </div>
+    <div class="flex-shrink-0 animate-fade-up delay-200">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/04/mockup-1-1.webp" alt="Lancheiras Inteligentes mockup" class="w-72 lg:w-96 drop-shadow-2xl" />
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF STRIP -->
+<section class="bg-dark text-white py-5">
+  <div class="max-w-5xl mx-auto px-6 flex flex-wrap items-center justify-center gap-6 text-sm font-medium">
+    <span class="flex items-center gap-2">⭐ <strong>4.9/5</strong> de avaliação</span>
+    <span class="text-white/30">|</span>
+    <span class="flex items-center gap-2">👩‍👧 <strong>+6.000 mães</strong> satisfeitas</span>
+    <span class="text-white/30">|</span>
+    <span class="flex items-center gap-2">🥪 <strong>15 lancheiras</strong> prontas</span>
+    <span class="text-white/30">|</span>
+    <span class="flex items-center gap-2">✅ Garantia de <strong>7 dias</strong></span>
+  </div>
+</section>
+
+<!-- PAIN POINTS -->
+<section class="py-20 bg-cream">
+  <div class="max-w-3xl mx-auto px-6 text-center">
+    <h2 class="font-serif text-3xl lg:text-4xl font-bold mb-12">Toda manhã é <span class="gradient-text">assim com você?</span></h2>
+    <div class="grid gap-4 text-left">
+      <div class="bg-white rounded-2xl p-5 shadow-sm flex items-start gap-4 card-lift">
+        <span class="text-2xl">😩</span>
+        <p class="text-dark/80">Acordou atrasada e ficou em pânico sem saber o que mandar</p>
+      </div>
+      <div class="bg-white rounded-2xl p-5 shadow-sm flex items-start gap-4 card-lift">
+        <span class="text-2xl">💔</span>
+        <p class="text-dark/80">Preparou algo com carinho e a lancheira voltou intacta</p>
+      </div>
+      <div class="bg-white rounded-2xl p-5 shadow-sm flex items-start gap-4 card-lift">
+        <span class="text-2xl">🔁</span>
+        <p class="text-dark/80">Repetiu o mesmo lanche 3 dias seguidos por falta de ideias</p>
+      </div>
+      <div class="bg-white rounded-2xl p-5 shadow-sm flex items-start gap-4 card-lift">
+        <span class="text-2xl">💸</span>
+        <p class="text-dark/80">Gastou dinheiro em ingredientes caros que estragaram</p>
+      </div>
+      <div class="bg-white rounded-2xl p-5 shadow-sm flex items-start gap-4 card-lift">
+        <span class="text-2xl">😔</span>
+        <p class="text-dark/80">Sentiu culpa por mandar opções industrializadas</p>
+      </div>
+    </div>
+    <p class="mt-10 text-dark/60 text-lg">Se você marcou pelo menos <strong class="text-rose">um</strong> desses itens, este guia é para você.</p>
+  </div>
+</section>
+
+<!-- PRODUCT SECTION -->
+<section class="py-20 bg-offwhite">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="text-center mb-14">
+      <h2 class="font-serif text-3xl lg:text-4xl font-bold mb-4">Veja <span class="gradient-text">exemplos de lancheiras</span> que você vai montar</h2>
+      <p class="text-dark/60 text-lg">Receitas completas, gostosas e que as crianças realmente comem</p>
+    </div>
+    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-16">
+      <div class="card-lift rounded-2xl overflow-hidden shadow-md">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/04/lancheira-3.webp" alt="Lancheira 3" class="w-full h-48 object-cover" />
+      </div>
+      <div class="card-lift rounded-2xl overflow-hidden shadow-md">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/04/lancheira-7.webp" alt="Lancheira 7" class="w-full h-48 object-cover" />
+      </div>
+      <div class="card-lift rounded-2xl overflow-hidden shadow-md">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/04/lancheira-12.webp" alt="Lancheira 12" class="w-full h-48 object-cover" />
+      </div>
+      <div class="card-lift rounded-2xl overflow-hidden shadow-md">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/04/exemplo-2.webp" alt="Exemplo lancheira" class="w-full h-48 object-cover" />
+      </div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl p-6 shadow-sm border border-blush/20 card-lift">
+        <div class="w-12 h-12 bg-sage/10 rounded-xl flex items-center justify-center text-2xl mb-4">🥙</div>
+        <h3 class="font-semibold text-lg mb-2">15 combinações completas</h3>
+        <p class="text-dark/60 text-sm">Cada lancheira inclui todos os grupos alimentares em proporções ideais para crianças</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm border border-blush/20 card-lift">
+        <div class="w-12 h-12 bg-rose/10 rounded-xl flex items-center justify-center text-2xl mb-4">⚡</div>
+        <h3 class="font-semibold text-lg mb-2">Receitas simplificadas</h3>
+        <p class="text-dark/60 text-sm">Passo a passo descomplicado para qualquer mãe preparar, mesmo sem experiência culinária</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm border border-blush/20 card-lift">
+        <div class="w-12 h-12 bg-brown/10 rounded-xl flex items-center justify-center text-2xl mb-4">⏱️</div>
+        <h3 class="font-semibold text-lg mb-2">Economize até 5h/semana</h3>
+        <p class="text-dark/60 text-sm">Sistema de preparação antecipada para montar as lancheiras da semana toda em uma tarde</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm border border-blush/20 card-lift">
+        <div class="w-12 h-12 bg-sage/10 rounded-xl flex items-center justify-center text-2xl mb-4">🛒</div>
+        <h3 class="font-semibold text-lg mb-2">Lista de compras incluída</h3>
+        <p class="text-dark/60 text-sm">Lista semanal completa para você chegar no mercado e sair em minutos sem esquecer nada</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm border border-blush/20 card-lift">
+        <div class="w-12 h-12 bg-rose/10 rounded-xl flex items-center justify-center text-2xl mb-4">❄️</div>
+        <h3 class="font-semibold text-lg mb-2">Dicas de congelamento</h3>
+        <p class="text-dark/60 text-sm">Aprenda quais alimentos congelar e como descongelar mantendo sabor, textura e nutrição</p>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm border border-blush/20 card-lift">
+        <div class="w-12 h-12 bg-brown/10 rounded-xl flex items-center justify-center text-2xl mb-4">✅</div>
+        <h3 class="font-semibold text-lg mb-2">Testado e aprovado</h3>
+        <p class="text-dark/60 text-sm">Todas as receitas foram testadas com crianças exigentes — inclusive as mais difíceis de agradar!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="py-20 bg-gradient-to-br from-cream to-offwhite">
+  <div class="max-w-5xl mx-auto px-6">
+    <h2 class="font-serif text-3xl lg:text-4xl font-bold text-center mb-14">O que as mães estão <span class="gradient-text">dizendo</span></h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl p-7 shadow-sm border border-blush/20 card-lift">
+        <div class="flex gap-1 mb-4">
+          <span class="text-amber-400">★★★★★</span>
+        </div>
+        <p class="text-dark/70 italic mb-6">"Acabou a guerra da lancheira aqui em casa! Minha filha come tudo agora. Não acreditei que fosse funcionar, mas funcionou de verdade!"</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-rose/20 flex items-center justify-center text-rose font-bold">A</div>
+          <div>
+            <p class="font-semibold text-sm">Ana Paula</p>
+            <p class="text-dark/50 text-xs">Mãe da Júlia, 7 anos</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-7 shadow-sm border border-blush/20 card-lift">
+        <div class="flex gap-1 mb-4">
+          <span class="text-amber-400">★★★★★</span>
+        </div>
+        <p class="text-dark/70 italic mb-6">"Economizei mais de R$200 no primeiro mês seguindo as dicas de organização. Compro mais inteligente e desperdício muito menos."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-sage/20 flex items-center justify-center text-sage font-bold">C</div>
+          <div>
+            <p class="font-semibold text-sm">Carla</p>
+            <p class="text-dark/50 text-xs">Mãe do Pedro, 9 anos</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-7 shadow-sm border border-blush/20 card-lift">
+        <div class="flex gap-1 mb-4">
+          <span class="text-amber-400">★★★★★</span>
+        </div>
+        <p class="text-dark/70 italic mb-6">"Monto 5 lancheiras em 20 minutos no domingo. Semana resolvida! Jamais imaginei que fosse possível ser tão prática."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-brown/20 flex items-center justify-center text-brown font-bold">M</div>
+          <div>
+            <p class="font-semibold text-sm">Mariana</p>
+            <p class="text-dark/50 text-xs">Mãe de 3 filhos</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BONUSES -->
+<section class="py-20 bg-dark text-white">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="text-center mb-14">
+      <span class="inline-block bg-rose/20 text-rose border border-rose/30 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">🎁 Bônus Exclusivos</span>
+      <h2 class="font-serif text-3xl lg:text-4xl font-bold">Você ainda ganha <span class="text-blush">4 bônus</span> incríveis</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="glass rounded-2xl p-6 flex gap-5 card-lift">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/04/bonus-1-1.webp" alt="Bonus 1" class="w-24 h-24 rounded-xl object-cover flex-shrink-0" />
+        <div>
+          <p class="text-blush text-xs font-semibold uppercase tracking-wide mb-1">Bônus #1</p>
+          <h3 class="font-semibold text-lg leading-tight mb-2">Guia do Congelamento Inteligente</h3>
+          <p class="text-white/60 text-sm">Aprenda a congelar lanches corretamente e economize horas toda semana</p>
+          <p class="text-sage font-semibold text-sm mt-2">Valor: <s class="text-white/40">R$37</s> → GRÁTIS</p>
+        </div>
+      </div>
+      <div class="glass rounded-2xl p-6 flex gap-5 card-lift">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/04/bonus-4-1.webp" alt="Bonus 2" class="w-24 h-24 rounded-xl object-cover flex-shrink-0" />
+        <div>
+          <p class="text-blush text-xs font-semibold uppercase tracking-wide mb-1">Bônus #2</p>
+          <h3 class="font-semibold text-lg leading-tight mb-2">50 Receitas de Bebidas Nutritivas</h3>
+          <p class="text-white/60 text-sm">Sucos, vitaminas e águas saborizadas para complementar a lancheira</p>
+          <p class="text-sage font-semibold text-sm mt-2">Valor: <s class="text-white/40">R$47</s> → GRÁTIS</p>
+        </div>
+      </div>
+      <div class="glass rounded-2xl p-6 flex gap-5 card-lift">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/04/bonus-2-1.webp" alt="Bonus 3" class="w-24 h-24 rounded-xl object-cover flex-shrink-0" />
+        <div>
+          <p class="text-blush text-xs font-semibold uppercase tracking-wide mb-1">Bônus #3</p>
+          <h3 class="font-semibold text-lg leading-tight mb-2">Lista de Compras Semanal</h3>
+          <p class="text-white/60 text-sm">Planilha editável para organizar suas compras e nunca faltar nada em casa</p>
+          <p class="text-sage font-semibold text-sm mt-2">Valor: <s class="text-white/40">R$27</s> → GRÁTIS</p>
+        </div>
+      </div>
+      <div class="glass rounded-2xl p-6 flex gap-5 card-lift">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/04/bonus-3-1.webp" alt="Bonus 4" class="w-24 h-24 rounded-xl object-cover flex-shrink-0" />
+        <div>
+          <p class="text-blush text-xs font-semibold uppercase tracking-wide mb-1">Bônus #4</p>
+          <h3 class="font-semibold text-lg leading-tight mb-2">Etiquetas para Lancheira</h3>
+          <p class="text-white/60 text-sm">Etiquetas fofas e personalizáveis para identificar os potes e lancheiras</p>
+          <p class="text-sage font-semibold text-sm mt-2">Valor: <s class="text-white/40">R$19</s> → GRÁTIS</p>
+        </div>
+      </div>
+    </div>
+    <p class="text-center text-white/50 mt-8 text-sm">Total dos bônus: <s>R$130</s> — incluídos gratuitamente com o guia</p>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section id="oferta" class="py-20 bg-gradient-to-br from-cream via-offwhite to-cream">
+  <div class="max-w-4xl mx-auto px-6">
+    <div class="text-center mb-12">
+      <span class="inline-block bg-rose/10 text-rose border border-rose/20 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">🔥 Oferta Especial</span>
+      <h2 class="font-serif text-3xl lg:text-4xl font-bold mb-4">Tudo isso por apenas <span class="gradient-text">R$19,90</span></h2>
+    </div>
+    <div class="bg-white rounded-3xl shadow-2xl overflow-hidden border border-blush/30">
+      <div class="flex flex-col lg:flex-row">
+        <div class="lg:w-1/2 p-8 flex flex-col justify-center">
+          <img src="https://patriciaroberta.com.br/wp-content/uploads/2025/04/mockup-geral.webp" alt="Produto completo" class="w-full max-w-xs mx-auto" />
+        </div>
+        <div class="lg:w-1/2 p-8 flex flex-col justify-center">
+          <h3 class="font-serif text-2xl font-bold mb-2">Lancheiras Inteligentes</h3>
+          <p class="text-dark/60 mb-6">Guia completo com 15 lancheiras + 4 bônus exclusivos</p>
+          <div class="mb-6">
+            <p class="text-dark/40 text-sm mb-1">Valor total do kit:</p>
+            <p class="text-dark/40 text-xl line-through">R$177,00</p>
+            <p class="text-rose text-4xl font-bold mt-1">R$19,90</p>
+            <p class="text-sage text-sm font-medium mt-1">Você economiza R$157,10 hoje!</p>
+          </div>
+          <a href="#" class="btn-shimmer btn-pulse text-white font-bold px-10 py-4 rounded-2xl shadow-xl hover:scale-105 transition-transform inline-block text-center text-lg mb-6">
+            QUERO AS 15 LANCHEIRAS AGORA 🥗
+          </a>
+          <div class="flex flex-col gap-2">
+            <div class="flex items-center gap-2 text-sm text-dark/60">
+              <svg class="w-4 h-4 text-sage flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Acesso imediato após pagamento
+            </div>
+            <div class="flex items-center gap-2 text-sm text-dark/60">
+              <svg class="w-4 h-4 text-sage flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              15 receitas de lancheiras prontas
+            </div>
+            <div class="flex items-center gap-2 text-sm text-dark/60">
+              <svg class="w-4 h-4 text-sage flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              4 bônus exclusivos incluídos
+            </div>
+            <div class="flex items-center gap-2 text-sm text-dark/60">
+              <svg class="w-4 h-4 text-sage flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              Garantia de 7 dias sem perguntas
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GUARANTEE -->
+    <div class="mt-12 bg-white rounded-2xl p-8 shadow-sm border border-sage/20 flex flex-col md:flex-row items-center gap-8">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/12/garantia_reels-1.png" alt="Garantia 7 dias" class="w-32 h-32 flex-shrink-0" />
+      <div>
+        <h3 class="font-serif text-2xl font-bold mb-3">Garantia de 7 dias</h3>
+        <p class="text-dark/70">Se você não montar uma lancheira incrível nos primeiros 7 dias, devolvemos cada centavo sem burocracia e sem questionamentos. O risco é todo nosso — o benefício é todo seu.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-20 bg-cream">
+  <div class="max-w-2xl mx-auto px-6">
+    <h2 class="font-serif text-3xl font-bold text-center mb-12">Dúvidas <span class="gradient-text">frequentes</span></h2>
+    <div class="space-y-4">
+      <details class="bg-white rounded-2xl shadow-sm p-6 card-lift group">
+        <summary class="flex items-center justify-between cursor-pointer font-semibold">
+          As receitas são práticas?
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <p class="text-dark/60 mt-4">Sim! Máximo 15 minutos de preparo por lancheira. Selecionamos apenas receitas que qualquer mãe, mesmo sem experiência culinária, consegue fazer.</p>
+      </details>
+      <details class="bg-white rounded-2xl shadow-sm p-6 card-lift group">
+        <summary class="flex items-center justify-between cursor-pointer font-semibold">
+          Serve para crianças exigentes?
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <p class="text-dark/60 mt-4">Especialmente para elas! Todas as receitas foram testadas e aprovadas por crianças seletivas. Focamos em sabor, apresentação e textura para conquistar até os paladares mais difíceis.</p>
+      </details>
+      <details class="bg-white rounded-2xl shadow-sm p-6 card-lift group">
+        <summary class="flex items-center justify-between cursor-pointer font-semibold">
+          Posso preparar com antecedência?
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <p class="text-dark/60 mt-4">Sim! O guia ensina exatamente o sistema de preparo antecipado para montar todas as lancheiras da semana em menos de 2 horas no domingo.</p>
+      </details>
+      <details class="bg-white rounded-2xl shadow-sm p-6 card-lift group">
+        <summary class="flex items-center justify-between cursor-pointer font-semibold">
+          Inclui opções sem glúten/lactose?
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <p class="text-dark/60 mt-4">Sim! Temos opções para várias restrições alimentares, incluindo sem glúten, sem lactose e opções veganas. Cada receita indica claramente as restrições que atende.</p>
+      </details>
+      <details class="bg-white rounded-2xl shadow-sm p-6 card-lift group">
+        <summary class="flex items-center justify-between cursor-pointer font-semibold">
+          Como recebo o guia?
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <p class="text-dark/60 mt-4">Você recebe um link de download imediato após o pagamento. É digital, então não há envio físico nem prazo de entrega — acesso na hora!</p>
+      </details>
+    </div>
+
+    <!-- Final CTA -->
+    <div class="text-center mt-14">
+      <a href="#oferta" class="btn-shimmer btn-pulse text-white font-bold px-10 py-4 rounded-2xl shadow-xl hover:scale-105 transition-transform inline-block text-lg">
+        QUERO AS 15 LANCHEIRAS AGORA 🥗
+      </a>
+      <p class="text-dark/50 text-sm mt-4">Apenas R$19,90 · Acesso imediato · Garantia de 7 dias</p>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-dark text-white/50 text-center py-10 text-sm"><p>© 2025 Colo de Mae. Todos os direitos reservados.</p></footer>
+
+</body>
+</html>

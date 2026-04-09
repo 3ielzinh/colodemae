@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kit Mães de Primeira Viagem – Guias Essenciais | Colo de Mae</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { cream:'#FFF0F6', blush:'#FF85C2', rose:'#E8197D', sage:'#00C4A7', brown:'#7B2FBE', offwhite:'#FFFAFC', dark:'#1A0A2E' },
+          fontFamily: { serif:['"Playfair Display"','Georgia','serif'], sans:['Poppins','sans-serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    html{scroll-behavior:smooth}
+    @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes shimmer{0%{background-position:-200% center}100%{background-position:200% center}}
+    @keyframes pulseBorder{0%,100%{box-shadow:0 0 0 0 rgba(232,25,125,.5)}50%{box-shadow:0 0 0 14px rgba(232,25,125,0)}}
+    .animate-fade-up{animation:fadeUp .7s ease both}
+    .delay-100{animation-delay:.1s}.delay-200{animation-delay:.2s}.delay-300{animation-delay:.3s}
+    .gradient-text{background:linear-gradient(135deg,#E8197D 0%,#7B2FBE 55%,#00C4A7 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .btn-shimmer{background:linear-gradient(270deg,#E8197D,#7B2FBE,#C4186A,#FF85C2,#E8197D);background-size:400% 400%;animation:shimmer 4s linear infinite}
+    .btn-pulse{animation:pulseBorder 2s ease-in-out infinite}
+    .glass{background:rgba(255,255,255,.55);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.35)}
+    .card-lift{transition:transform .25s ease,box-shadow .25s ease}
+    .card-lift:hover{transform:translateY(-6px);box-shadow:0 20px 48px rgba(58,46,46,.12)}
+    details>summary{list-style:none}details>summary::-webkit-details-marker{display:none}
+  </style>
+</head>
+<body class="bg-offwhite text-dark font-sans antialiased">
+
+<!-- NAVBAR -->
+<header class="sticky top-0 z-50 bg-offwhite/90 backdrop-blur-md border-b border-blush">
+  <nav class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-2 text-brown/70 hover:text-brown text-sm font-medium">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/></svg>
+      Voltar à loja
+    </a>
+    <a href="#" class="font-serif text-xl font-bold text-brown">Colo de <span class="text-rose">Mae</span></a>
+    <a href="#oferta" class="btn-shimmer btn-pulse text-white text-sm font-semibold px-6 py-2.5 rounded-full shadow-lg hover:scale-105 transition-transform">Quero este produto</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="relative min-h-[92vh] flex items-center justify-center overflow-hidden">
+  <div class="absolute inset-0 bg-cover bg-center" style="background-image:url('https://patriciaroberta.com.br/wp-content/uploads/2024/07/BACKGROUND-2.webp')"></div>
+  <div class="absolute inset-0 bg-gradient-to-br from-dark/70 via-rose/20 to-cream/30"></div>
+  <div class="relative z-10 max-w-5xl mx-auto px-6 py-20 flex flex-col lg:flex-row items-center gap-12">
+    <div class="flex-1 text-center lg:text-left">
+      <span class="inline-block bg-blush/20 text-white border border-blush/40 text-sm font-semibold px-4 py-1.5 rounded-full mb-6 animate-fade-up">👶 Maternidade</span>
+      <h1 class="font-serif text-3xl lg:text-5xl font-bold text-white leading-tight mb-6 animate-fade-up delay-100">
+        O MELHOR KIT COM TUDO QUE UMA <span class="text-blush">MÃE DE PRIMEIRA VIAGEM</span> TEM QUE TER: Guias Práticos e Essenciais na Palma da Sua Mão!
+      </h1>
+      <p class="text-white/80 text-lg lg:text-xl mb-8 animate-fade-up delay-200 max-w-xl">
+        Do primeiro dia com o bebê até os 2 anos — tudo que você precisa saber em guias práticos e confiáveis.
+      </p>
+      <div class="flex flex-wrap gap-3 justify-center lg:justify-start mb-10 animate-fade-up delay-200">
+        <span class="glass text-white text-sm px-4 py-2 rounded-full">✅ 0 a 2 anos</span>
+        <span class="glass text-white text-sm px-4 py-2 rounded-full">✅ 6 guias completos</span>
+        <span class="glass text-white text-sm px-4 py-2 rounded-full">✅ Acesso imediato</span>
+      </div>
+      <a href="#oferta" class="btn-shimmer btn-pulse text-white font-bold px-10 py-4 rounded-2xl shadow-xl hover:scale-105 transition-transform inline-block animate-fade-up delay-300">
+        QUERO O KIT EMERGENCIAL AGORA 👶
+      </a>
+    </div>
+    <div class="flex-shrink-0 animate-fade-up delay-200">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/08/mockup-geral-3.webp" alt="Kit Mães de Primeira Viagem mockup" class="w-72 lg:w-96 drop-shadow-2xl" />
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF STRIP -->
+<section class="bg-dark text-white py-5">
+  <div class="max-w-5xl mx-auto px-6 flex flex-wrap items-center justify-center gap-6 text-sm font-medium">
+    <span class="flex items-center gap-2">⭐ <strong>4.9/5</strong> de avaliação</span>
+    <span class="text-white/30">|</span>
+    <span class="flex items-center gap-2">👶 <strong>+10.000 mães</strong> atendidas</span>
+    <span class="text-white/30">|</span>
+    <span class="flex items-center gap-2">📚 <strong>6 guias</strong> essenciais</span>
+    <span class="text-white/30">|</span>
+    <span class="flex items-center gap-2">✅ <strong>7 dias</strong> de garantia</span>
+  </div>
+</section>
+
+<!-- PAIN POINTS -->
+<section class="py-20 bg-cream">
+  <div class="max-w-3xl mx-auto px-6 text-center">
+    <h2 class="font-serif text-3xl lg:text-4xl font-bold mb-4">O medo de errar é <span class="gradient-text">real, não é?</span></h2>
+    <p class="text-dark/60 mb-12 text-lg">Toda mãe de primeira viagem já sentiu isso…</p>
+    <div class="grid gap-4 text-left">
+      <div class="bg-white rounded-2xl p-5 shadow-sm flex items-start gap-4 card-lift">
+        <span class="text-2xl">😰</span>
+        <p class="text-dark/80">Medo constante e falta de informações práticas e confiáveis</p>
+      </div>
+      <div class="bg-white rounded-2xl p-5 shadow-sm flex items-start gap-4 card-lift">
+        <span class="text-2xl">📱</span>
+        <p class="text-dark/80">Horas pesquisando na internet por informações desencontradas e contraditórias</p>
+      </div>
+      <div class="bg-white rounded-2xl p-5 shadow-sm flex items-start gap-4 card-lift">
+        <span class="text-2xl">😟</span>
+        <p class="text-dark/80">Insegurança na hora de cuidar do bebê — e medo de fazer algo errado</p>
+      </div>
+      <div class="bg-white rounded-2xl p-5 shadow-sm flex items-start gap-4 card-lift">
+        <span class="text-2xl">🆘</span>
+        <p class="text-dark/80">Quando o bebê engasgou — você sabia exatamente o que fazer?</p>
+      </div>
+      <div class="bg-white rounded-2xl p-5 shadow-sm flex items-start gap-4 card-lift">
+        <span class="text-2xl">💭</span>
+        <p class="text-dark/80">"Será que estou fazendo certo?" — o questionamento constante que drena sua energia</p>
+      </div>
+    </div>
+    <p class="mt-10 text-dark/60 text-lg">Você merece se sentir <strong class="text-rose">segura e preparada</strong> para cuidar bem do seu bebê.</p>
+  </div>
+</section>
+
+<!-- PRODUCT SECTION — 6 GUIDES -->
+<section class="py-20 bg-offwhite">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="text-center mb-14">
+      <h2 class="font-serif text-3xl lg:text-4xl font-bold mb-4"><span class="gradient-text">6 Guias Essenciais</span> Incluídos</h2>
+      <p class="text-dark/60 text-lg">Tudo o que você precisa saber — de forma prática e confiável</p>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6 mb-16">
+      <div class="bg-white rounded-2xl p-6 shadow-sm border-l-4 border-rose card-lift">
+        <div class="flex items-start gap-4">
+          <span class="text-2xl">💜</span>
+          <div>
+            <p class="text-rose text-xs font-semibold uppercase tracking-wide mb-1">Guia 1</p>
+            <h3 class="font-semibold text-lg leading-tight mb-2">Diga Não à Depressão Pós-Parto</h3>
+            <p class="text-dark/60 text-sm">Como identificar os sinais, entender o que está acontecendo e buscar ajuda de forma correta e sem culpa</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm border-l-4 border-sage card-lift">
+        <div class="flex items-start gap-4">
+          <span class="text-2xl">🚑</span>
+          <div>
+            <p class="text-sage text-xs font-semibold uppercase tracking-wide mb-1">Guia 2</p>
+            <h3 class="font-semibold text-lg leading-tight mb-2">Primeiros Socorros para Bebês</h3>
+            <p class="text-dark/60 text-sm">O que fazer nas emergências mais comuns — passo a passo claro e direto nas situações que precisam de ação imediata</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm border-l-4 border-blush card-lift">
+        <div class="flex items-start gap-4">
+          <span class="text-2xl">🫁</span>
+          <div>
+            <p class="text-blush text-xs font-semibold uppercase tracking-wide mb-1">Guia 3</p>
+            <h3 class="font-semibold text-lg leading-tight mb-2">Guia de Engasgo</h3>
+            <p class="text-dark/60 text-sm">Protocolo exato de como agir se o bebê engasgar — sem pânico e com a técnica correta para cada idade</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm border-l-4 border-brown card-lift">
+        <div class="flex items-start gap-4">
+          <span class="text-2xl">🍼</span>
+          <div>
+            <p class="text-brown text-xs font-semibold uppercase tracking-wide mb-1">Guia 4</p>
+            <h3 class="font-semibold text-lg leading-tight mb-2">Salvando dos Refluxos</h3>
+            <p class="text-dark/60 text-sm">Técnicas humanizadas para ajudar a reduzir o refluxo e dar mais conforto ao bebê (e à mamãe!)</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm border-l-4 border-rose card-lift">
+        <div class="flex items-start gap-4">
+          <span class="text-2xl">🌸</span>
+          <div>
+            <p class="text-rose text-xs font-semibold uppercase tracking-wide mb-1">Guia 5</p>
+            <h3 class="font-semibold text-lg leading-tight mb-2">Não Se Perca de Si Mesma</h3>
+            <p class="text-dark/60 text-sm">Sua identidade além da maternidade — como continuar sendo você mesma enquanto é a melhor mãe que pode ser</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-6 shadow-sm border-l-4 border-sage card-lift">
+        <div class="flex items-start gap-4">
+          <span class="text-2xl">🧴</span>
+          <div>
+            <p class="text-sage text-xs font-semibold uppercase tracking-wide mb-1">Guia 6</p>
+            <h3 class="font-semibold text-lg leading-tight mb-2">Autocuidado Caseiro</h3>
+            <p class="text-dark/60 text-sm">Cuide da sua pele e corpo de forma natural e econômica — porque você também precisa de cuidado</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mockup showcase -->
+    <div class="grid md:grid-cols-2 gap-6 mb-16">
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/08/mockup-geral-1.webp" alt="Kit mockup 1" class="rounded-2xl shadow-lg w-full object-cover card-lift" />
+      <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/08/mockup-geral-2.webp" alt="Kit mockup 2" class="rounded-2xl shadow-lg w-full object-cover card-lift" />
+    </div>
+
+    <!-- Benefits -->
+    <div class="grid md:grid-cols-3 gap-6 text-center">
+      <div class="bg-white rounded-2xl p-7 shadow-sm border border-blush/20 card-lift">
+        <div class="w-14 h-14 bg-rose/10 rounded-2xl flex items-center justify-center text-3xl mx-auto mb-4">💪</div>
+        <h3 class="font-bold text-lg mb-2">Menos Trabalho</h3>
+        <p class="text-dark/60 text-sm">Não precisa pesquisar horas na internet — tudo que você precisa está num só lugar</p>
+      </div>
+      <div class="bg-white rounded-2xl p-7 shadow-sm border border-blush/20 card-lift">
+        <div class="w-14 h-14 bg-sage/10 rounded-2xl flex items-center justify-center text-3xl mx-auto mb-4">🎯</div>
+        <h3 class="font-bold text-lg mb-2">Menos Esforço</h3>
+        <p class="text-dark/60 text-sm">Solução na palma da mão na hora da crise — quando você mais precisa de orientação rápida</p>
+      </div>
+      <div class="bg-white rounded-2xl p-7 shadow-sm border border-blush/20 card-lift">
+        <div class="w-14 h-14 bg-brown/10 rounded-2xl flex items-center justify-center text-3xl mx-auto mb-4">😌</div>
+        <h3 class="font-bold text-lg mb-2">Menos Suor</h3>
+        <p class="text-dark/60 text-sm">Guias práticos e fáceis de entender — sem linguagem técnica, sem complicação</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="py-20 bg-gradient-to-br from-cream to-offwhite">
+  <div class="max-w-5xl mx-auto px-6">
+    <h2 class="font-serif text-3xl lg:text-4xl font-bold text-center mb-14">Mães que transformaram <span class="gradient-text">sua maternidade</span></h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white rounded-2xl p-7 shadow-sm border border-blush/20 card-lift">
+        <div class="flex gap-1 mb-4">
+          <span class="text-amber-400">★★★★★</span>
+        </div>
+        <p class="text-dark/70 italic mb-6">"O guia de engasgo me salvou! Sabia exatamente o que fazer quando aconteceu. Mantive a calma graças a ter praticado o protocolo antes."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-rose/20 flex items-center justify-center text-rose font-bold">J</div>
+          <div>
+            <p class="font-semibold text-sm">Juliana</p>
+            <p class="text-dark/50 text-xs">Mãe do Noah, 4 meses</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-7 shadow-sm border border-blush/20 card-lift">
+        <div class="flex gap-1 mb-4">
+          <span class="text-amber-400">★★★★★</span>
+        </div>
+        <p class="text-dark/70 italic mb-6">"Finalmente me senti preparada. Antes me sentia perdida em tudo, sem saber para onde correr quando o bebê chorava sem parar."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-blush/20 flex items-center justify-center text-blush font-bold">R</div>
+          <div>
+            <p class="font-semibold text-sm">Rafaela</p>
+            <p class="text-dark/50 text-xs">Mãe da Sofia, 1 ano</p>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-2xl p-7 shadow-sm border border-blush/20 card-lift">
+        <div class="flex gap-1 mb-4">
+          <span class="text-amber-400">★★★★★</span>
+        </div>
+        <p class="text-dark/70 italic mb-6">"O guia de refluxo foi um divisor de águas. Ela dorme muito melhor agora e eu também! Recomendo para toda mãe de primeira viagem."</p>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-full bg-sage/20 flex items-center justify-center text-sage font-bold">C</div>
+          <div>
+            <p class="font-semibold text-sm">Camila</p>
+            <p class="text-dark/50 text-xs">Mãe da Maria, 8 meses</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BONUSES -->
+<section class="py-20 bg-dark text-white">
+  <div class="max-w-5xl mx-auto px-6">
+    <div class="text-center mb-14">
+      <span class="inline-block bg-rose/20 text-rose border border-rose/30 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">🎁 Bônus Exclusivos</span>
+      <h2 class="font-serif text-3xl lg:text-4xl font-bold">Você ainda ganha <span class="text-blush">4 bônus</span> incríveis</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-6">
+      <div class="glass rounded-2xl p-6 flex gap-5 card-lift">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/07/Bonus-1_-Guia-de-Alimentacao-Saudavel-para-Maes-e-Bebes-1.webp" alt="Bonus 1" class="w-24 h-24 rounded-xl object-cover flex-shrink-0" />
+        <div>
+          <p class="text-blush text-xs font-semibold uppercase tracking-wide mb-1">Bônus #1</p>
+          <h3 class="font-semibold text-lg leading-tight mb-2">Guia de Alimentação Saudável para Mães e Bebês</h3>
+          <p class="text-white/60 text-sm">Nutrição completa para os dois nesta fase tão especial</p>
+          <p class="text-sage font-semibold text-sm mt-2">GRÁTIS</p>
+        </div>
+      </div>
+      <div class="glass rounded-2xl p-6 flex gap-5 card-lift">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/07/Bonus-2_-Ebook-de-Historias-Infantis-para-Ler-para-o-Bebe-1.webp" alt="Bonus 2" class="w-24 h-24 rounded-xl object-cover flex-shrink-0" />
+        <div>
+          <p class="text-blush text-xs font-semibold uppercase tracking-wide mb-1">Bônus #2</p>
+          <h3 class="font-semibold text-lg leading-tight mb-2">Ebook de Histórias Infantis para Ler para o Bebê</h3>
+          <p class="text-white/60 text-sm">Estimule o desenvolvimento do seu bebê com histórias encantadoras</p>
+          <p class="text-sage font-semibold text-sm mt-2">GRÁTIS</p>
+        </div>
+      </div>
+      <div class="glass rounded-2xl p-6 flex gap-5 card-lift">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/07/Bonus-3_-Calendario-de-Desenvolvimento-do-Bebe-1.webp" alt="Bonus 3" class="w-24 h-24 rounded-xl object-cover flex-shrink-0" />
+        <div>
+          <p class="text-blush text-xs font-semibold uppercase tracking-wide mb-1">Bônus #3</p>
+          <h3 class="font-semibold text-lg leading-tight mb-2">Calendário de Desenvolvimento do Bebê</h3>
+          <p class="text-white/60 text-sm">Acompanhe cada marco do seu bebê mês a mês com tranquilidade</p>
+          <p class="text-sage font-semibold text-sm mt-2">GRÁTIS</p>
+        </div>
+      </div>
+      <div class="glass rounded-2xl p-6 flex gap-5 card-lift">
+        <img src="https://patriciaroberta.com.br/wp-content/uploads/2024/07/bonus4.webp" alt="Bonus 4" class="w-24 h-24 rounded-xl object-cover flex-shrink-0" />
+        <div>
+          <p class="text-blush text-xs font-semibold uppercase tracking-wide mb-1">Bônus #4</p>
+          <h3 class="font-semibold text-lg leading-tight mb-2">Guia de Brincadeiras Estimulantes para Bebês</h3>
+          <p class="text-white/60 text-sm">Atividades simples que estimulam o desenvolvimento cognitivo e motor</p>
+          <p class="text-sage font-semibold text-sm mt-2">GRÁTIS</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section id="oferta" class="py-20 bg-gradient-to-br from-cream via-offwhite to-cream">
+  <div class="max-w-4xl mx-auto px-6">
+    <div class="text-center mb-12">
+      <span class="inline-block bg-rose/10 text-rose border border-rose/20 text-sm font-semibold px-4 py-1.5 rounded-full mb-4">🔥 Oferta Emergencial</span>
+      <h2 class="font-serif text-3xl lg:text-4xl font-bold mb-4">Poderíamos cobrar <s class="text-dark/40">R$597</s> por tudo isso</h2>
+      <p class="text-dark/60 text-lg mb-2">Mas pelo valor de um presente pequeno, você garante os 6 guias + 4 bônus:</p>
+      <p class="text-rose text-5xl font-bold mt-4">R$47</p>
+      <p class="text-sage text-base font-medium mt-2">Acesso imediato · Download via e-mail</p>
+    </div>
+    <div class="bg-white rounded-3xl shadow-2xl overflow-hidden border border-blush/30 p-8 md:p-12 text-center">
+      <h3 class="font-serif text-2xl font-bold mb-4">Kit Mães de Primeira Viagem</h3>
+      <p class="text-dark/60 mb-8">6 guias essenciais + 4 bônus que vão transformar sua maternidade</p>
+      <div class="flex flex-wrap justify-center gap-4 mb-8">
+        <span class="bg-sage/10 text-sage text-sm font-medium px-4 py-2 rounded-full">📚 6 guias completos</span>
+        <span class="bg-rose/10 text-rose text-sm font-medium px-4 py-2 rounded-full">🎁 4 bônus exclusivos</span>
+        <span class="bg-brown/10 text-brown text-sm font-medium px-4 py-2 rounded-full">⚡ Acesso imediato</span>
+        <span class="bg-sage/10 text-sage text-sm font-medium px-4 py-2 rounded-full">✅ Garantia 7 dias</span>
+      </div>
+      <a href="#" class="btn-shimmer btn-pulse text-white font-bold px-10 py-4 rounded-2xl shadow-xl hover:scale-105 transition-transform inline-block text-lg">
+        QUERO O KIT EMERGENCIAL AGORA 👶
+      </a>
+      <p class="text-dark/40 text-sm mt-4">Apenas R$47 · Pagamento seguro · Acesso por e-mail</p>
+    </div>
+
+    <!-- GUARANTEE -->
+    <div class="mt-12 bg-white rounded-2xl p-8 shadow-sm border border-sage/20 flex flex-col md:flex-row items-center gap-8 text-center md:text-left">
+      <div class="text-6xl flex-shrink-0">🛡️</div>
+      <div>
+        <h3 class="font-serif text-2xl font-bold mb-3">Garantia de 7 dias</h3>
+        <p class="text-dark/70">Se você não se sentir mais segura e preparada nos primeiros 7 dias, devolvemos cada centavo sem burocracia e sem questionamentos. Você não tem nada a perder — e tudo a ganhar.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="py-20 bg-cream">
+  <div class="max-w-2xl mx-auto px-6">
+    <h2 class="font-serif text-3xl font-bold text-center mb-12">Dúvidas <span class="gradient-text">frequentes</span></h2>
+    <div class="space-y-4">
+      <details class="bg-white rounded-2xl shadow-sm p-6 card-lift group">
+        <summary class="flex items-center justify-between cursor-pointer font-semibold">
+          Quem é o público-alvo deste kit?
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <p class="text-dark/60 mt-4">Mães grávidas e mães de bebês de 0 a 2 anos que querem se sentir preparadas e seguras para viver a maternidade com mais tranquilidade.</p>
+      </details>
+      <details class="bg-white rounded-2xl shadow-sm p-6 card-lift group">
+        <summary class="flex items-center justify-between cursor-pointer font-semibold">
+          O conteúdo é baseado em evidências?
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <p class="text-dark/60 mt-4">Sim! Todo o conteúdo foi revisado por especialistas em saúde materno-infantil e é baseado em protocolos e pesquisas científicas reconhecidas.</p>
+      </details>
+      <details class="bg-white rounded-2xl shadow-sm p-6 card-lift group">
+        <summary class="flex items-center justify-between cursor-pointer font-semibold">
+          Serve para segunda viagem também?
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <p class="text-dark/60 mt-4">Sim! Cada bebê é único, e sempre há algo novo a aprender. O conteúdo é valioso para qualquer fase da maternidade, independentemente de quantas experiências anteriores você tenha.</p>
+      </details>
+      <details class="bg-white rounded-2xl shadow-sm p-6 card-lift group">
+        <summary class="flex items-center justify-between cursor-pointer font-semibold">
+          Como recebo os guias?
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <p class="text-dark/60 mt-4">Após o pagamento, você recebe um e-mail com o link de download imediato. É digital — sem envio físico, sem prazo de espera.</p>
+      </details>
+      <details class="bg-white rounded-2xl shadow-sm p-6 card-lift group">
+        <summary class="flex items-center justify-between cursor-pointer font-semibold">
+          E se eu não gostar?
+          <svg class="w-5 h-5 text-rose transition-transform group-open:rotate-45 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/></svg>
+        </summary>
+        <p class="text-dark/60 mt-4">Você tem 7 dias de garantia total. Se por qualquer motivo não ficar satisfeita, basta solicitar o reembolso e devolvemos 100% do valor pago.</p>
+      </details>
+    </div>
+    <div class="text-center mt-14">
+      <a href="#oferta" class="btn-shimmer btn-pulse text-white font-bold px-10 py-4 rounded-2xl shadow-xl hover:scale-105 transition-transform inline-block text-lg">
+        QUERO O KIT EMERGENCIAL AGORA 👶
+      </a>
+      <p class="text-dark/50 text-sm mt-4">Apenas R$47 · Acesso imediato · Garantia de 7 dias</p>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-dark text-white/50 text-center py-10 text-sm"><p>© 2025 Colo de Mae. Todos os direitos reservados.</p></footer>
+
+</body>
+</html>
